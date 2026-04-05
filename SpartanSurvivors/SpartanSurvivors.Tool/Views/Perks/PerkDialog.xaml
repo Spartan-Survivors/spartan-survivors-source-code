@@ -1,0 +1,164 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.PerkDialog"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+             xmlns:conv="clr-namespace:SpartanSurvivors.Tool.Converters"
+             mc:Ignorable="d"
+             d:DesignHeight="600" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <conv:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+    </UserControl.Resources>
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <Grid Margin="0,0,10,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Orientation="Vertical">
+                    <controls:LabelTextBox Label="Id" Margin="0,0,0,12" Text="{Binding Perk.StringId}" IsReadOnly="True" />
+                    <controls:LabelTextBox Label="Name" Margin="0,0,0,12" Text="{Binding Perk.Name}" />
+                    <StackPanel Grid.Column="1" Margin="0,0,0,12">
+                        <TextBlock Text="Description" Margin="0,0,0,12" />
+                        <TextBox
+                             Text="{Binding Perk.Description}"
+                             Height="60"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Visible" />
+                    </StackPanel>
+                    <controls:LabelFileSelector Label="Icon" Text="{Binding Perk.Sprite}" Extension="png|*.png" />
+
+                    <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,20" />
+
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0" Text="Evolution" ToolTip="The next evolution of this perk" />
+                        <ComboBox Grid.Column="1" x:Name="EvolutionComboBox"
+                                  DisplayMemberPath="Name"
+                                  SelectedValuePath="StringId"
+                                  IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                  controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding Perks}"
+                                  SelectedValue="{Binding Perk.EvolutionPerkId, UpdateSourceTrigger=PropertyChanged}">
+                            <ComboBox.Resources>
+                                <Style BasedOn="{StaticResource {x:Type ComboBoxItem}}" TargetType="{x:Type ComboBoxItem}">
+                                    <Setter Property="Background" Value="{StaticResource ListBox.Static.Background}"></Setter>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding FirstLevel}" Value="True">
+                                            <Setter Property="Background" Value="{StaticResource ListView.GridView.Grip.Background}"></Setter>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ComboBox.Resources>
+                        </ComboBox>
+                    </Grid>
+
+                    <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,20" />
+
+                    <GroupBox Header="Flags">
+                        <StackPanel Margin="12">
+                            <controls:LabelCheckBox Label="First level" ToolTip="Is this a first level, not an evolution of an existing one ?" 
+                                                    IsChecked="{Binding Perk.FirstLevel}" Margin="0,0,0,12" />
+
+                            <controls:LabelCheckBox Label="Upgrade" ToolTip="Is this perk a upgrade perk? A upgrade perk is a perk the player can buy with points" 
+                                                    IsChecked="{Binding Perk.Upgrade}" Margin="0,0,0,12" />
+
+                            <controls:LabelCheckBox Label="Global" ToolTip="If global, properties apply to everything" 
+                                                    IsChecked="{Binding Perk.Global}" />
+                        </StackPanel>
+                    </GroupBox>
+
+                    <GroupBox Header="Upgrade" Visibility="{Binding Perk.Upgrade, Converter={StaticResource BoolToVisibilityConverter}}" Margin="0,10,0,0">
+                        <StackPanel Margin="6">
+                            <Grid VerticalAlignment="Center">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Grid.Column="0" Text="Upgrade Point Price" />
+                                <TextBox Grid.Column="1" x:Name="SPTextBox" Text="{Binding Perk.SP}" />
+                            </Grid>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <GroupBox Header="Player properties" Margin="0,10,0,0">
+                        <StackPanel Margin="6">
+                            <controls:LabelNumberBox Label="Health Amount" ToolTip="Influence in % of the player's health" Margin="0,0,0,12" Text="{Binding Perk.PlayerHealthAmountPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Shield Amount" ToolTip="Influence in % of the player's shield" Margin="0,0,0,12" Text="{Binding Perk.PlayerShieldAmountPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Shield Recuperation" ToolTip="Influence in % of shield points recovered by the player" Margin="0,0,0,12" Text="{Binding Perk.PlayerShieldRecuperationPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Shield Recuperation Speed" ToolTip="Influence in % of shield recovery speed" Margin="0,0,0,12" Text="{Binding Perk.PlayerShieldRecuperationSpeedPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Speed" ToolTip="Influence in % of player movements" Margin="0,0,0,12" Text="{Binding Perk.PlayerSpeedPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Magnetism" ToolTip="Multiple the radius to recover elements (XP, objects, etc.)" Margin="0,0,0,12" Text="{Binding Perk.PlayerMagnetism}" />
+                        </StackPanel>
+                    </GroupBox>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Orientation="Vertical">
+                    <GroupBox Header="Weapons properties">
+                        <StackPanel Margin="6">
+                            <controls:LabelNumberBox Label="Damage" ToolTip="Influence as a % of overall damage" Margin="0,0,0,12" Text="{Binding Perk.WeaponDamagePercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Speed" ToolTip="Influences projectile speed in %" Margin="0,0,0,12" Text="{Binding Perk.WeaponSpeedPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Knockback" ToolTip="Influence in % of the knockback effect" Margin="0,0,0,12" Text="{Binding Perk.WeaponKnockbackPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Projectile per activation" ToolTip="Influences the number of projectiles of weapons in units" Margin="0,0,0,12" Text="{Binding Perk.WeaponNumberOfProjectile}" />
+                            <controls:LabelNumberBox Label="Projectile per burst" ToolTip="Influences the number of projectiles per burst in units" Margin="0,0,0,12" Text="{Binding Perk.WeaponNumberOfProjectilePerBurst}" />
+                            <controls:LabelNumberBox Label="Additional burst" ToolTip="Influences the number of bursts" Margin="0,0,0,12" Text="{Binding Perk.WeaponNumberOfBurst}" />
+                            <controls:LabelNumberBox Label="AoE" ToolTip="Influence in % of the area of effect of explosive weapons" Margin="0,0,0,12" Text="{Binding Perk.WeaponAoEPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Cooldown" ToolTip="Influences in % the activation delay of each weapon" Margin="0,0,0,12" Text="{Binding Perk.WeaponCooldownPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Delay between projectile" ToolTip="Influences in % the delay between projectile of each weapon" Text="{Binding Perk.WeaponDelayBetweenProjectilePercentage}" Unit="%" />
+                        </StackPanel>
+                    </GroupBox>
+
+                    <GroupBox Header="Waves properties" Visibility="{Binding Perk.Global, Converter={StaticResource BoolToVisibilityConverter}}" Margin="0,10,0,0">
+                        <StackPanel Margin="6">
+                            <controls:LabelNumberBox Label="Health" ToolTip="Influence in % the health of enemies" Margin="0,0,0,12" Text="{Binding Perk.WaveHealthPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Damage" ToolTip="Influence in % of damage inflicted by enemies" Margin="0,0,0,12" Text="{Binding Perk.WaveDamagePercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Speed" ToolTip="Influences the movement speed of enemies in %" Margin="0,0,0,12" Text="{Binding Perk.WaveSpeedPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Knockback resistance" ToolTip="Influence in % of the knockback resistance effect" Margin="0,0,0,12" Text="{Binding Perk.WaveKnockbackResistancePercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Frequency (Spawn)" ToolTip="Influences in % the frequency of appearance of entities" Margin="0,0,0,12" Text="{Binding Perk.WaveFrequencySpawnPercentage}" Unit="%" />
+                            <controls:LabelNumberBox Label="Amount (Average and Max)" ToolTip="Influences the average and maximum number of enemies in a wave in units" Margin="0,0,0,12" Text="{Binding Perk.WaveAmountAverageAndMax}" />
+                            <controls:LabelNumberBox Label="Damage Cooldown" ToolTip="Influences in % the delay between damage inflicted by enemies" Margin="0,0,0,12" Text="{Binding Perk.WaveDamageCooldownPercentage}" Unit="%" />
+                            <controls:LabelSlider Label="Score value" Minimum="0" Maximum="100" IsSnapToTickEnabled="True" ToolTip="Influence in % the value of the score for the entity" Value="{Binding Perk.ScorePercentage}" Unit="%" />
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Header="XP properties" Visibility="{Binding Perk.Global, Converter={StaticResource BoolToVisibilityConverter}}" Margin="0,10,0,0">
+                        <StackPanel Margin="6">
+                            <controls:LabelSlider Label="XP value" Minimum="0" Maximum="100" IsSnapToTickEnabled="True" ToolTip="Influence in % the amount of XP dropped by an entity" Margin="0,0,0,12" Value="{Binding Perk.XPPercentage}" Unit="%" />
+                            <controls:LabelSlider Label="XP spawn rate" Minimum="0" Maximum="100" IsSnapToTickEnabled="True" ToolTip="Influence in % the chance for an entity to drop XP" Value="{Binding Perk.XPSpawnRatePercentage}" Unit="%" />
+                        </StackPanel>
+                    </GroupBox>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                        HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Ok" Width="64" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Save &amp; Continue" Margin="12,0" Click="OnSaveAndContinue_Button_Click" />
+                <Button Content="Cancel" Width="64" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

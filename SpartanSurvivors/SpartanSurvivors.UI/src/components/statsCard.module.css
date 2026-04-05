@@ -1,0 +1,144 @@
+
+            .stats_card_preview {
+                width: 800px;
+                height: 450px;
+                background-color: rgba(38, 149, 254, 0.7);;
+                background-image: url(/Card/background.jpg);
+                background-size: cover;
+                background-position: center;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                overflow: hidden;
+                border-radius: 20px;
+                text-shadow: 0px 2px rgba(2,14,26,0.4);
+                color: rgb(203, 203, 201);
+                font-family: handel_gothic;
+                letter-spacing: 1px;
+            }
+            .stats_card_preview > div {
+                display: flex;
+            }
+            .card_header, .card_footer, .card_scoring {
+                box-sizing: content-box;
+                min-height: 60px !important;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .card_header > div, .card_footer > div, .card_scoring > div {
+                    display: flex;
+                    flex-direction: row;
+                    flex-grow: 1;
+                    align-items: center;
+                    column-gap: 16px;
+                    margin: 0 24px 0 24px;
+            }
+
+             .card_header > :last-child, .card_footer > :last-child, .card_scoring > :last-child {
+                     justify-content: end;
+                    column-gap: 16px;
+            }
+
+            .card_scoring {
+                padding-top: 40px;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+            .difficulty_chest {
+                width: 42px;
+                height: 42px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+                .difficulty_chest > img {
+                    height: 100%;
+                    max-width: 100%;
+                }
+            .rank_icon {
+                width: 58px;
+                height: 58px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+
+                & > img {
+                    width: 100%;
+                    max-height: 100%;
+                }
+            }
+            .player_info {
+                display: flex;
+                flex-direction: column;
+            }
+             .player_info .player_gamertag {
+                    color: rgb(38, 149, 254);
+                    font-size: 32px;
+                    line-height: 120%;
+                }
+
+                .player_info .player_rank {
+                    font-size: 16px;
+                    line-height: 140%;
+                    color: rgb(178, 178, 174);
+                }
+            .score_section {
+                flex-direction: column !important;
+                align-content: flex-end;
+                align-items: flex-end !important;
+                flex-wrap: wrap;
+                color: rgb(178, 178, 174);
+            }
+            .score_section .score {
+                    font-size: 46px;
+                    color: rgb(238, 203, 32);
+                    letter-spacing: 4px;
+                    line-height: 100%;
+                }
+            .card_summary {
+                flex-direction: column;
+                row-gap: 16px;
+                align-items: center;
+                padding-top: 100px;
+            }
+             .card_summary > div {
+                    display: flex;
+                    flex-direction: row;
+                    width: 200px;
+                }
+                    .card_summary > div > span {
+                        display: inline-block;
+                        flex-grow: 1;
+                    }
+
+                    .card_summary > div > :last-child {
+                        text-align: right;
+                        color: rgb(38, 149, 254) !important;
+                    }
+            .weapons_list, .perks_list {
+                column-gap: 8px !important;
+            }
+            .weapons_list, .perks_list img {
+                    width: 100%;
+                    height: 100%;
+                }
+            .weapons_list > div, .perks_list > div {
+                height: 26px;
+                width: 26px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                background-color: black;
+            }
+
+            .weapons_list > div > img, .perks_list > div > img {
+                width: 100%;
+            }
+        

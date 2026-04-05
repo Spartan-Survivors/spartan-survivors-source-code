@@ -1,0 +1,56 @@
+.upgradeCard {
+    background-color: var(--background-90);
+    border-radius: var(--radius-l);
+    width: 23rem;
+}
+
+.upgradeCardContent {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 2.5rem var(--space-xl) auto var(--space-xl) auto;
+    width: 100%;
+    padding: var(--space-xl);
+    padding-right: var(--space-l);
+    padding-bottom: var(--space);
+    box-sizing: border-box;
+}
+    .upgradeCardContentImg {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+.upgradeCardAdd {
+    display: flex;
+    justify-content: end;
+    align-items: right;
+}
+
+.upgradeCardFooter {
+    border-top: 1px solid var(--ui-secondary-light-light);
+    padding: var(--space-l) var(--space-xl);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upgradeCardFooterDiv {
+    display: flex;
+    align-items: center;
+}
+
+.upgradeCardFooterMax {
+    color: var(--ui-primary-light) !important;
+}
+
+.levelIndicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 100%;
+    background-color: var(--ui-primary-light);
+    border: 1px solid var(--ui-border);
+}
+
+.levelIndicatorActive {
+    background-color: var(--primary);
+}

@@ -1,0 +1,1 @@
+{"textureAtlas":{"texture":"testing_assets\\flood_pod.png","regionWidth":64,"regionHeight":64},"cycles":{"idle":{"frames":[0,1,2,3,4,5],"isLooping":true,"frameDuration":0.12},"walk":{"frames":[6,7,8,9,10,11],"isLooping":true,"frameDuration":0.09},"death":{"frames":[6],"isLooping":false,"frameDuration":0.04}}}

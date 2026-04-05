@@ -1,0 +1,5 @@
+.settingsPartial {
+    border-radius: var(--radius-l);
+    padding: var(--space-xxl);
+    background: var(--background-90);
+}

@@ -1,0 +1,72 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.DifficultyDialog"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel Orientation="Vertical">
+                <controls:LabelTextBox Label="Id" Margin="0,0,0,12" Text="{Binding Difficulty.StringId}" IsReadOnly="True" />
+                <controls:LabelTextBox Label="Name" Margin="0,0,0,12" Text="{Binding Difficulty.Name}" />
+                <StackPanel Grid.Column="1" Margin="0,0,0,12">
+                    <TextBlock Text="Description" Margin="0,0,0,12" />
+                    <TextBox x:Name="NoteTextBox"
+                             Text="{Binding Difficulty.Description}"
+                             Height="60"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Visible" />
+                </StackPanel>
+                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="Associated Perk" />
+                    <ComboBox Grid.Column="1" x:Name="WeaponComboBox" 
+                              DisplayMemberPath="Name"
+                              SelectedValuePath="StringId"
+                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                              SelectedValue="{Binding Difficulty.Perk}"
+                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding Perks}">
+                        <ComboBox.Resources>
+                            <Style BasedOn="{StaticResource {x:Type ComboBoxItem}}" TargetType="{x:Type ComboBoxItem}">
+                                <Setter Property="Background" Value="{StaticResource ListBox.Static.Background}"></Setter>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding FirstLevel}" Value="True">
+                                        <Setter Property="Background" Value="{StaticResource ListView.GridView.Grip.Background}"></Setter>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </ComboBox.Resources>
+                    </ComboBox>
+                </Grid>
+                <controls:LabelFileSelector Label="Icon" Text="{Binding Difficulty.Sprite}" Margin="0,0,0,12" Extension="Image Files (PNG, GIF)|*.png;*.gif" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                        HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Ok" Width="64" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Save &amp; Continue" Margin="12,0" Click="OnSaveAndContinue_Button_Click" />
+                <Button Content="Cancel" Width="64" IsCancel="True" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

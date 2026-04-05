@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-android</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+    <ApplicationId>com.companyname.SpartanSurvivors.Android</ApplicationId>
+    <SupportedOSPlatformVersion>28.0</SupportedOSPlatformVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <Configurations>Debug;Release;Debug Dev;Release without mgcb</Configurations>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <Optimize>False</Optimize>
+    <JavaMaximumHeapSize>3G</JavaMaximumHeapSize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Dev|AnyCPU'">
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <Optimize>False</Optimize>
+    <JavaMaximumHeapSize>3G</JavaMaximumHeapSize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <DebugSymbols>False</DebugSymbols>
+    <RunAOTCompilation>False</RunAOTCompilation>
+    <PublishTrimmed>False</PublishTrimmed>
+    <JavaMaximumHeapSize>3G</JavaMaximumHeapSize>
+    <Optimize>True</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release without mgcb|AnyCPU'">
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <JavaMaximumHeapSize>3G</JavaMaximumHeapSize>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Resources\mipmap-anydpi-v26\appicon.xml" />
+    <None Remove="Resources\mipmap-hdpi\appicon.png" />
+    <None Remove="Resources\mipmap-hdpi\appicon_background.png" />
+    <None Remove="Resources\mipmap-hdpi\appicon_foreground.png" />
+    <None Remove="Resources\mipmap-hdpi\appicon_monochrome.png" />
+    <None Remove="Resources\mipmap-mdpi\appicon.png" />
+    <None Remove="Resources\mipmap-mdpi\appicon_background.png" />
+    <None Remove="Resources\mipmap-mdpi\appicon_foreground.png" />
+    <None Remove="Resources\mipmap-mdpi\appicon_monochrome.png" />
+    <None Remove="Resources\mipmap-xhdpi\appicon.png" />
+    <None Remove="Resources\mipmap-xhdpi\appicon_background.png" />
+    <None Remove="Resources\mipmap-xhdpi\appicon_foreground.png" />
+    <None Remove="Resources\mipmap-xhdpi\appicon_monochrome.png" />
+    <None Remove="Resources\mipmap-xxhdpi\appicon.png" />
+    <None Remove="Resources\mipmap-xxhdpi\appicon_background.png" />
+    <None Remove="Resources\mipmap-xxhdpi\appicon_foreground.png" />
+    <None Remove="Resources\mipmap-xxhdpi\appicon_monochrome.png" />
+    <None Remove="Resources\mipmap-xxxhdpi\appicon.png" />
+    <None Remove="Resources\mipmap-xxxhdpi\appicon_background.png" />
+    <None Remove="Resources\mipmap-xxxhdpi\appicon_foreground.png" />
+    <None Remove="Resources\mipmap-xxxhdpi\appicon_monochrome.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="nkast.Kni.Platform.Android.GL" Version="4.1.9001" />
+    <PackageReference Include="nkast.Xna.Framework.Content.Pipeline.Builder.Windows" Version="4.1.9001" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BathrobeCore\BathrobeCore.csproj" />
+  </ItemGroup>
+  <Target Name="RestoreDotnetTools" BeforeTargets="Restore">
+    <Message Text="Restoring dotnet tools" Importance="High" />
+    <Exec Command="dotnet tool restore" />
+  </Target>
+  <Import Project="..\SpartanSurvivors.Shared\SpartanSurvivors.Shared.projitems" Label="Shared" />
+</Project>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Reticles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2695fe;
+      }
+    </style>
+  </defs>
+  <g id="Assault_Rifle" data-name="Assault Rifle">
+    <g>
+      <rect class="cls-1" x="37" y="19" width="3" height="2"/>
+      <rect class="cls-1" x="19" y="37" width="2" height="3"/>
+      <rect class="cls-1" y="19" width="3" height="2"/>
+      <rect class="cls-1" x="19" width="2" height="3"/>
+    </g>
+    <path class="cls-1" d="M29.33,33.56c-5.65,3.92-13.17,3.96-18.77,.11l-1.33,1.33c6.36,4.55,15.03,4.52,21.43-.11l-1.33-1.33ZM6.44,10.67l-1.33-1.33C.48,15.74,.45,24.41,5,30.77l1.33-1.33c-3.85-5.61-3.82-13.12,.11-18.77Zm28.56-1.44l-1.33,1.33c3.85,5.61,3.82,13.12-.11,18.77l1.33,1.33c4.62-6.41,4.66-15.07,.11-21.43ZM9.34,5.11l1.33,1.33c5.65-3.92,13.17-3.96,18.77-.11l1.33-1.33C24.41,.45,15.74,.48,9.34,5.11Z"/>
+  </g>
+</svg>

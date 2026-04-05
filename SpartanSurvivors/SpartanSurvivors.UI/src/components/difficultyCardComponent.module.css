@@ -1,0 +1,50 @@
+.difficultyCard {
+    /* Override button style */
+    font-size: initial;
+	line-height: initial;
+	color: initial;
+	text-shadow: initial;
+	border: initial;
+	max-width: initial;
+	font-family: initial;
+    text-align: initial;
+
+    /* Style */
+    background-color: var(--background-90);
+    padding: var(--space-xl);
+    border-radius: var(--radius-l);
+    border: 2px solid transparent;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 13.25rem;
+    box-sizing: border-box;
+}
+
+.isActive {
+    background-color: var(--background-90);
+    border: 2px solid var(--primary);
+}
+
+.difficultyCard:focus {
+    border-color: initial;
+	outline: none;
+	background-color: var(--ui-secondary);
+    border: 2px solid var(--ui-border);
+}
+
+.difficultyCard:hover {
+    background-color: var(--ui-secondary);
+}
+
+.difficultyCardImg {
+    width: 4.375rem;
+}
+
+@media only screen and (max-width: 600px) {
+    .difficultyCard {
+        max-width: 20rem;
+    }
+}

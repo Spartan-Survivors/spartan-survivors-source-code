@@ -1,0 +1,36 @@
+.weaponCard {
+    /* Override button style */
+    font-size: initial;
+	line-height: initial;
+	color: initial;
+	text-shadow: initial;
+	border: initial;
+	max-width: initial;
+	font-family: initial;
+    text-align: initial;
+
+    /* Style */
+    background-color: var(--background-90);
+    padding: var(--space-xl);
+    border-radius: var(--radius-l);
+
+    display: grid;
+    align-items: center;
+    grid-template-columns: 60px var(--space-xl) auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.weaponCard:focus {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.weaponCard:hover {
+    background-color: var(--ui-primary-light);
+}
+
+.weaponCardImg {
+    width: 3.75rem;
+    height: 3.75rem;
+}

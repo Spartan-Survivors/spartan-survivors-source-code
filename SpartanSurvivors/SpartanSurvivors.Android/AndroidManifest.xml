@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.bathrobe.spartansurvivors" android:versionCode="81" android:versionName="1.0">
+	<uses-feature android:glEsVersion="0x00020000" android:required="true" />
+	<uses-feature android:name="android.hardware.gamepad" android:required="true" />
+	<uses-permission android:name="android.permission.INTERNET" />
+	<application android:label="Spartan Survivors" android:icon="@mipmap/ic_launcher" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"></application>
+</manifest>

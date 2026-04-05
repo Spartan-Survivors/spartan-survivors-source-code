@@ -1,0 +1,64 @@
+.gameOverPartial {
+    border-radius: var(--radius-l);
+    padding: var(--space-xxl);
+    background: var(--background-90);
+}
+
+.flexBetween {
+    display: flex;
+    justify-content: space-between;
+}
+
+.rankProgression {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+}
+
+.topBar, .bottomBar {
+    height: 3px;
+    background-color: var(--primary);
+    z-index: 999;
+}
+
+.topBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.bottomBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.cardWrapper {
+    width: 16.125rem;
+    height: 9.063rem;
+    overflow: hidden;
+}
+    .cardWrapper > div {
+        transform: scale(0.322);
+        transform-origin: top left;
+    }
+
+.cardButtons { 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+}
+.cardButtons  > * { 
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    height: 33px;
+}
+.cardDownload {
+    display: flex;
+    align-items: center;
+    line-height: initial;
+    padding: 8px 16px;
+}

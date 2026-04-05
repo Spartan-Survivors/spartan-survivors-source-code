@@ -1,0 +1,1 @@
+{"textureAtlas":{"texture":"Characters\\Grunt\\Weaponized\\grunt_needler_b1.png","regionWidth":64,"regionHeight":64},"cycles":{"idle":{"frames":[0,1,2,3],"isLooping":true,"frameDuration":0.2},"walk":{"frames":[12,13,14,15],"isLooping":true,"frameDuration":0.14},"death":{"frames":[24,25,26,27,28,29,30,31,32,33,34,35],"isLooping":false,"frameDuration":0.06}}}

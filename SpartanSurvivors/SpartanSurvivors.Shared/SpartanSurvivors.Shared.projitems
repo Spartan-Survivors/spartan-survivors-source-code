@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <SharedGUID>6efba8a9-a407-4029-bdd0-651d22a87386</SharedGUID>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration">
+    <Import_RootNamespace>SpartanSurvivors.Shared</Import_RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="$(MSBuildThisFileDirectory)Content\" />
+  </ItemGroup>
+  <ItemGroup>
+    <KniContentReference Include="$(MSBuildThisFileDirectory)Content\Content.mgcb" />
+    <None Include="$(MSBuildThisFileDirectory)Content\Content.mgcb" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)AnalyticsManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\CollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\DropCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\EnemyPlayerCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\EnemyPlayerEndCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\WeaponEnemyCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\WeaponPlayerCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\WeaponWeaponCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Collisions\XPOrbCollisionEvent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\AudioSourceEffectComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\AudioSourceEffectComponentManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\BossComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\DropComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\ScoreComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\CameraComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\EffectComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\EnemyComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\ExpiryComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\HealthComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\LevelComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\DecalComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\OpaqueEffectComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\PerkComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\PerkComponentManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\PlayerComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\RaindropComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)components\ShieldComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\TriggerAtPositionComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\WeaponAreaComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\WeaponComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\WeaponComponentManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\WeaponProjectileComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Components\XPOrbComponent.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Config.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)EntityFactory.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)GameBase.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)GameMain.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)GamePlatformAPI.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Global.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\DebugOverlay.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\Facing.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\GameData.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\GraphicsHelper.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\ImGuiHelper\DrawVertDeclaration.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\ImGuiHelper\ImGuiRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)helpers\KeyboardLayoutDetector.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\Settings.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\Level.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\Map.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\PhysicsSimulation.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\PlaySoundManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\Save.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\StatisticsCardGenerator.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Helpers\WeaponHelper.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ResourceManager.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\CareerScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\CharactersScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\CreditsScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\CustomGameScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\DifficultiesScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\InGameScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\InGame\GameOverVictory.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\InGame\LevelUp.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\InGame\Loadout.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\LevelsScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\MainScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\SplashScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Screens\Transitions\LoadingTransition.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)screens\UpgradesScreen.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)SSWebView.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Difficulty.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Enemy.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Garbage.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Perk.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Player.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Rank.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Scene.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\TakeDamage.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\Weapon.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Structs\XPOrb.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\BossSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\DropIndicatorSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\EnemySystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\ExpirySystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\OpaqueEffectSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\RainfallSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\DecalRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\HitboxRenderSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\DecalSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\PlayerSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\GlobalRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\PlayerOnlyRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\RenderRainfall.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\ScoreRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\Renderers\XPOrbRenderer.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\ScoreSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\SpawnSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\TriggerAtTargetPositionYSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\WeaponAreaProjectileSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\WeaponSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\WorldSystem.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Systems\XPOrbSystem.cs" />
+  </ItemGroup>
+</Project>

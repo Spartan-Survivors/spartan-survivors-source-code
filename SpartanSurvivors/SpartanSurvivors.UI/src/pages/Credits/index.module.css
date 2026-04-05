@@ -1,0 +1,105 @@
+.creditMenu {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: linear-gradient(180deg, #012343 0%, #020E1A 100%);
+}
+
+.creditListWrapper {
+    position: relative;
+    overflow: hidden; 
+    height: 100%;
+
+    overflow-y: auto;
+    padding: 0 var(--space-xl);
+    padding-top: var(--space-xl);
+
+    -webkit-overflow-scrolling: touch;
+    --scrollbar-width: 0px;
+    --mask-height: 25px;
+
+    padding-bottom: calc(var(--mask-height) + 40px);
+
+    --mask-image-content: linear-gradient(
+        to bottom,
+        transparent,
+        black var(--mask-height),
+        black calc(100% - var(--mask-height)),
+        transparent
+    );
+    --mask-size-content: calc(100% - var(--scrollbar-width)) 100%;
+    --mask-image-scrollbar: linear-gradient(black, black);
+    --mask-size-scrollbar: var(--scrollbar-width) 100%;
+
+    mask-image: var(--mask-image-content), var(--mask-image-scrollbar);
+    mask-size: var(--mask-size-content), var(--mask-size-scrollbar);
+
+    mask-position: 0 0, 100% 0;
+
+    mask-repeat: no-repeat, no-repeat;
+    overflow: hidden;
+}
+
+.creditList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    animation: scrollCredits 80s linear infinite; /* Adjust duration for speed */
+    position: absolute;
+
+    width: 100%;
+    max-width: 31.75rem;
+    
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100%; /* Start just below the screen */
+}
+
+@keyframes scrollCredits {
+    from {
+        transform: translateX(-50%) translateY(0);
+    }
+    to {
+        transform: translateX(-50%) translateY(-150%);
+    }
+}
+
+.logo {
+    max-width: 10.956rem;
+    width: 100%;
+}
+
+.topBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: var(--primary);
+    z-index: 999;
+}
+
+.bottomBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    background-color: var(--background-90);
+    padding: var(--space-m);
+
+    border-top: 3px solid var(--primary);
+}
+
+.backBtn {
+    background-color: var(--ui-primary-light);
+    border: none;
+}
+
+.license {
+  white-space: pre-wrap;
+}
+
+

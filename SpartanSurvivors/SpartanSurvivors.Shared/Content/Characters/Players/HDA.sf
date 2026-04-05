@@ -1,0 +1,1 @@
+{"textureAtlas":{"texture":"Characters\\Players\\HDA.png","regionWidth":64,"regionHeight":64},"cycles":{"idle":{"frames":[0,1,2,3],"isLooping":false,"frameDuration":0.2},"walk":{"frames":[4,5,6,7],"isLooping":false,"frameDuration":0.12},"death":{"frames":[0,1,2,3],"isLooping":false,"frameDuration":0.2}}}

@@ -1,0 +1,44 @@
+name: "Build Tool"
+
+on:
+  push:
+    tags:
+      - "release/v*"
+
+env:
+  PROJECT_PATH: SpartanSurvivors/SpartanSurvivors.Tool/SpartanSurvivors.Tool.csproj
+
+jobs:
+  deploy:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v2
+
+      - uses: actions/setup-dotnet@v1
+        with:
+          dotnet-version: 8.0.x
+
+      - run: dotnet restore ${{ env.PROJECT_PATH }}
+
+      - run: dotnet build ${{ env.PROJECT_PATH }} -c "Release without mgcb" --no-restore
+
+      - uses: actions/create-release@v1
+        id: create_release
+        env:
+          GITHUB_TOKEN: ${{ secrets.TOKEN }}
+        with:
+          tag_name: ${{ github.ref }}
+          release_name: ${{ github.ref }}
+
+      - uses: thedoctor0/zip-release@0.7.5
+        with:
+          type: 'zip'
+          filename: 'release.zip'
+          directory: 'SpartanSurvivors/SpartanSurvivors.Tool/bin/Release without mgcb'
+          path: 'net8.0-windows10.0.17763.0'
+
+      - uses: csexton/release-asset-action@v3
+        with:
+          github-token: ${{ secrets.TOKEN }}
+          pattern: 'SpartanSurvivors/SpartanSurvivors.Tool/bin/Release without mgcb/release.zip'
+          release-url: ${{ steps.create_release.outputs.upload_url }}

@@ -1,0 +1,78 @@
+.levelUpProgress {
+    overflow: visible;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: var(--space-xxl);
+}
+
+.rankProgression {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    opacity: 0;
+}
+
+.rankProgressionImg {
+    width: 100%;
+    max-width: 1.25rem;
+    max-height: 1.25rem;
+    display: block !important;
+    opacity: 0;
+    transition: opacity 0.5s;
+    object-fit: contain;
+}
+
+.rankProgressionImg[src]:not([src=""]) {
+    opacity: 1;
+    transition: opacity 0.5s;
+}
+
+.rankProgressionImgOut {
+    opacity: 0 !important;
+    transition: opacity 0.2s !important;
+}
+
+.rankProgressionImgDelay {
+    transition-delay: 220ms !important;
+}
+
+.rewardsContainer {
+    display: flex;
+    flex-direction: column;
+    
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    max-height: 130px;
+    grid-column: 1 / -1;
+    max-width: 280px;
+    width: 100%;
+}
+
+.rewardsContainerContent {
+    overflow-x: hidden;
+    overflow-y: auto;
+    height: 100%;
+    width: 100%;
+}
+
+.rewardsContainerSize2 {
+    height: 130px;
+    min-height: 130px;
+}
+
+.rewardBox {
+    display: flex;
+    align-items: center;
+
+    background-color: var(--ui-primary-light-light);
+    border-radius: var(--radius);
+    padding: var(--space-m);
+    margin-bottom: var(--space);
+}
+
+.rewardBoxImg {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+}

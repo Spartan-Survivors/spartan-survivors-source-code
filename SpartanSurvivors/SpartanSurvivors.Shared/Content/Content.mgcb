@@ -1,0 +1,5159 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:Windows
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+/reference:..\..\BathrobeCore.Content.Pipeline\bin\Release\net8.0\BathrobeCore.Content.Pipeline.dll
+
+#---------------------------------- Content ---------------------------------#
+
+#begin Audio/enemy_hit_organic.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/enemy_hit_organic.mp3
+
+#begin Audio/enemy_hit.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/enemy_hit.mp3
+
+#begin Audio/Musics/epic_larper_mix.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/epic_larper_mix.mp3
+
+#begin Audio/Musics/menu_old.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/menu_old.mp3
+
+#begin Audio/Musics/menu.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/menu.mp3
+
+#begin Audio/Musics/mission_objectives.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/mission_objectives.mp3
+
+#begin Audio/Musics/reach_mix.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/reach_mix.mp3
+
+#begin Audio/Musics/track_test_level.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Musics/track_test_level.mp3
+
+#begin Audio/Player/Characters/Flood/flood_hurt.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Player/Characters/Flood/flood_hurt.mp3
+
+#begin Audio/Player/hurt.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Player/hurt.mp3
+
+#begin Audio/Player/Player_Lose.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Player/Player_Lose.mp3
+
+#begin Audio/Player/shield_hurt.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Player/shield_hurt.mp3
+
+#begin Audio/Props/drops/drop_spawn.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/drop_spawn.mp3
+
+#begin Audio/Props/drops/fallout_explosion_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/fallout_explosion_2.mp3
+
+#begin Audio/Props/drops/fallout_explosion.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/fallout_explosion.mp3
+
+#begin Audio/Props/drops/health_pickup.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/health_pickup.mp3
+
+#begin Audio/Props/drops/magnet_grab.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/magnet_grab.mp3
+
+#begin Audio/Props/explosion/grenade_explosion.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/explosion/grenade_explosion.mp3
+
+#begin Audio/Props/game_over.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/game_over.mp3
+
+#begin Audio/Props/level_up.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/level_up.mp3
+
+#begin Audio/Props/rank_up.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/rank_up.mp3
+
+#begin Audio/Props/victory.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/victory.mp3
+
+#begin Audio/Props/weapons/assault_rifle/brown2_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/assault_rifle/brown2_1.mp3
+
+#begin Audio/Props/weapons/assault_rifle/brown2_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/assault_rifle/brown2_2.mp3
+
+#begin Audio/Props/weapons/assault_rifle/brown2_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/assault_rifle/brown2_3.mp3
+
+#begin Audio/Props/weapons/assault_rifle/brown2_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/assault_rifle/brown2_4.mp3
+
+#begin Audio/Props/weapons/grenade/throw.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/grenade/throw.mp3
+
+#begin Audio/Props/weapons/pistol/shoot.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/weapons/pistol/shoot.mp3
+
+#begin Audio/Props/XP_Gem/sound.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/XP_Gem/sound.mp3
+
+#begin Audio/Testing_Sounds/flush.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Testing_Sounds/flush.mp3
+
+#begin Audio/Testing_Sounds/frag5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Testing_Sounds/frag5.mp3
+
+#begin Audio/Testing_Sounds/rocket1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Testing_Sounds/rocket1.mp3
+
+#begin Audio/Testing_Sounds/xp_pick_up.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Testing_Sounds/xp_pick_up.mp3
+
+#begin Audio/UI/click.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/UI/click.mp3
+
+#begin Audio/UI/forward.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/UI/forward.mp3
+
+#begin Audio/UI/level_up_shield_loop.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/UI/level_up_shield_loop.mp3
+
+#begin Audio/UI/voices/game_over.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/UI/voices/game_over.mp3
+
+#begin Audio/UI/voices/hail_to_the_king.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/UI/voices/hail_to_the_king.mp3
+
+#begin Audio/Weapons/Assault_Rifle/assault_rifle_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/assault_rifle_fire_1.mp3
+
+#begin Audio/Weapons/Assault_Rifle/assault_rifle_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/assault_rifle_fire_2.mp3
+
+#begin Audio/Weapons/Assault_Rifle/assault_rifle_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/assault_rifle_fire_3.mp3
+
+#begin Audio/Weapons/Assault_Rifle/assault_rifle_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/assault_rifle_fire_4.mp3
+
+#begin Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_1.mp3
+
+#begin Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_2.mp3
+
+#begin Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_3.mp3
+
+#begin Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Assault_Rifle/Base/assault_rifle_fire_4.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Base/fire_burst_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Base/fire_burst_1.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Base/fire_burst_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Base/fire_burst_2.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Base/fire_burst_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Base/fire_burst_3.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Base/fire_burst_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Base/fire_burst_4.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire1.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire2.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire3.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire4.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire5.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire6.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire6.mp3
+
+#begin Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire7.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Battle_Rifle/Evolved/battle_rifle_fire7.mp3
+
+#begin Audio/Weapons/Double_SMG/Base/smg_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/Base/smg_fire_1.mp3
+
+#begin Audio/Weapons/Double_SMG/Base/smg_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/Base/smg_fire_2.mp3
+
+#begin Audio/Weapons/Double_SMG/Base/smg_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/Base/smg_fire_3.mp3
+
+#begin Audio/Weapons/Double_SMG/Base/smg_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/Base/smg_fire_4.mp3
+
+#begin Audio/Weapons/Double_SMG/smg_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/smg_fire_1.mp3
+
+#begin Audio/Weapons/Double_SMG/smg_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/smg_fire_2.mp3
+
+#begin Audio/Weapons/Double_SMG/smg_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/smg_fire_3.mp3
+
+#begin Audio/Weapons/Double_SMG/smg_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Double_SMG/smg_fire_4.mp3
+
+#begin Audio/Weapons/FlameThrower/Base/flamethrower_3sec.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/FlameThrower/Base/flamethrower_3sec.mp3
+
+#begin Audio/Weapons/FlameThrower/Base/flamethrower_4sec.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/FlameThrower/Base/flamethrower_4sec.mp3
+
+#begin Audio/Weapons/FlameThrower/Evolved/flamethrower_4sec.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/FlameThrower/Evolved/flamethrower_4sec.mp3
+
+#begin Audio/Weapons/FlameThrower/flamethrower_3sec.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/FlameThrower/flamethrower_3sec.mp3
+
+#begin Audio/Weapons/FlameThrower/flamethrower_4sec.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/FlameThrower/flamethrower_4sec.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_01.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_01.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_02.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_02.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_03.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_03.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_04.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_04.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_05.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_05.mp3
+
+#begin Audio/Weapons/Flood_Pod/spore_06.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/build:Audio/Weapons/Flood_Pod/spore_06.mp3
+
+#begin Audio/Weapons/Fuel_Rod_Gun/Base/fuel_rod_gun_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Fuel_Rod_Gun/Base/fuel_rod_gun_fire.mp3
+
+#begin Audio/Weapons/Fuel_Rod_Gun/fuel_rod_gun_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Fuel_Rod_Gun/fuel_rod_gun_fire.mp3
+
+#begin Audio/Weapons/Magnum/Base/pistol_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Magnum/Base/pistol_fire.mp3
+
+#begin Audio/Weapons/Magnum/Evolved/magnum_fire_02.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Magnum/Evolved/magnum_fire_02.mp3
+
+#begin Audio/Weapons/Magnum/Evolved/magnum_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Magnum/Evolved/magnum_fire.mp3
+
+#begin Audio/Weapons/Magnum/Evolved/pistol_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Magnum/Evolved/pistol_fire.mp3
+
+#begin Audio/Weapons/Magnum/pistol_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Magnum/pistol_fire.mp3
+
+#begin Audio/Weapons/Needler/Base/needler_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/Base/needler_fire_1.mp3
+
+#begin Audio/Weapons/Needler/Base/needler_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/Base/needler_fire_2.mp3
+
+#begin Audio/Weapons/Needler/Base/needler_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/Base/needler_fire_3.mp3
+
+#begin Audio/Weapons/Needler/needler_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/needler_fire_1.mp3
+
+#begin Audio/Weapons/Needler/needler_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/needler_fire_2.mp3
+
+#begin Audio/Weapons/Needler/needler_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Needler/needler_fire_3.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_1.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_2.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_3.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_4.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/Base/plasma_rifle_fire_5.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_1.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_2.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_3.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_4.mp3
+
+#begin Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Plasma_Rifle/plasma_rifle_fire_5.mp3
+
+#begin Audio/Weapons/Rocket_Launcher/Base/rocket_launcher_fire_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Rocket_Launcher/Base/rocket_launcher_fire_1.mp3
+
+#begin Audio/Weapons/Rocket_Launcher/Base/rocket_launcher_fire_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Rocket_Launcher/Base/rocket_launcher_fire_2.mp3
+
+#begin Audio/Weapons/Shotgun/Base/shotgun_fire_old.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Shotgun/Base/shotgun_fire_old.mp3
+
+#begin Audio/Weapons/Shotgun/Base/shotgun_fire.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Shotgun/Base/shotgun_fire.mp3
+
+#begin Audio/Weapons/Shotgun/Evolved/shotgun_fire_manual.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Shotgun/Evolved/shotgun_fire_manual.mp3
+
+#begin Audio/Weapons/Shotgun/Evolved/shotgun_fire_old.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Shotgun/Evolved/shotgun_fire_old.mp3
+
+#begin Audio/Weapons/Sniper/sniper_rifle_fire_ruger21.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Sniper/sniper_rifle_fire_ruger21.mp3
+
+#begin Audio/Weapons/Sniper/sniper_rifle_fire_ruger22.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Sniper/sniper_rifle_fire_ruger22.mp3
+
+#begin Audio/Weapons/Sniper/sniper_rifle_fire_ruger23.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Sniper/sniper_rifle_fire_ruger23.mp3
+
+#begin Audio/Weapons/Sniper/sniper_rifle_fire_ruger24.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Weapons/Sniper/sniper_rifle_fire_ruger24.mp3
+
+#begin BitmapFonts/HANDGOTN_0.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:BitmapFonts/HANDGOTN_0.png
+
+#begin BitmapFonts/HANDGOTN.fnt
+/importer:BitmapFontImporter
+/processor:BitmapFontProcessor
+/build:BitmapFonts/HANDGOTN.fnt
+
+#begin Characters/Elite/Base/elite_black.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_black.png
+
+#begin Characters/Elite/Base/elite_black.sf
+/copy:Characters/Elite/Base/elite_black.sf
+
+#begin Characters/Elite/Base/elite_blue.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_blue.png
+
+#begin Characters/Elite/Base/elite_blue.sf
+/copy:Characters/Elite/Base/elite_blue.sf
+
+#begin Characters/Elite/Base/elite_camo.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_camo.png
+
+#begin Characters/Elite/Base/elite_camo.sf
+/copy:Characters/Elite/Base/elite_camo.sf
+
+#begin Characters/Elite/Base/elite_golden.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_golden.png
+
+#begin Characters/Elite/Base/elite_golden.sf
+/copy:Characters/Elite/Base/elite_golden.sf
+
+#begin Characters/Elite/Base/elite_purple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_purple.png
+
+#begin Characters/Elite/Base/elite_purple.sf
+/copy:Characters/Elite/Base/elite_purple.sf
+
+#begin Characters/Elite/Base/elite_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_red.png
+
+#begin Characters/Elite/Base/elite_red.sf
+/copy:Characters/Elite/Base/elite_red.sf
+
+#begin Characters/Elite/Base/elite_white.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Base/elite_white.png
+
+#begin Characters/Elite/Base/elite_white.sf
+/copy:Characters/Elite/Base/elite_white.sf
+
+#begin Characters/Elite/Shield/elite_black_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_black_shield.png
+
+#begin Characters/Elite/Shield/elite_black_shield.sf
+/copy:Characters/Elite/Shield/elite_black_shield.sf
+
+#begin Characters/Elite/Shield/elite_blue_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_blue_shield.png
+
+#begin Characters/Elite/Shield/elite_blue_shield.sf
+/copy:Characters/Elite/Shield/elite_blue_shield.sf
+
+#begin Characters/Elite/Shield/elite_golden_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_golden_shield.png
+
+#begin Characters/Elite/Shield/elite_golden_shield.sf
+/copy:Characters/Elite/Shield/elite_golden_shield.sf
+
+#begin Characters/Elite/Shield/elite_purple_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_purple_shield.png
+
+#begin Characters/Elite/Shield/elite_purple_shield.sf
+/copy:Characters/Elite/Shield/elite_purple_shield.sf
+
+#begin Characters/Elite/Shield/elite_red_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_red_shield.png
+
+#begin Characters/Elite/Shield/elite_red_shield.sf
+/copy:Characters/Elite/Shield/elite_red_shield.sf
+
+#begin Characters/Elite/Shield/elite_white_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Shield/elite_white_shield.png
+
+#begin Characters/Elite/Shield/elite_white_shield.sf
+/copy:Characters/Elite/Shield/elite_white_shield.sf
+
+#begin Characters/Elite/Sword/elite_sword_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Sword/elite_sword_red.png
+
+#begin Characters/Elite/Sword/elite_sword_red.sf
+/copy:Characters/Elite/Sword/elite_sword_red.sf
+
+#begin Characters/Elite/Sword/elite_sword.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Sword/elite_sword.png
+
+#begin Characters/Elite/Sword/elite_sword.sf
+/copy:Characters/Elite/Sword/elite_sword.sf
+
+#begin Characters/Elite/Weaponized/elite_needler_blue.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Weaponized/elite_needler_blue.png
+
+#begin Characters/Elite/Weaponized/elite_needler_blue.sf
+/copy:Characters/Elite/Weaponized/elite_needler_blue.sf
+
+#begin Characters/Elite/Weaponized/elite_needler_white.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Weaponized/elite_needler_white.png
+
+#begin Characters/Elite/Weaponized/elite_needler_white.sf
+/copy:Characters/Elite/Weaponized/elite_needler_white.sf
+
+#begin Characters/Elite/Weaponized/elite_plasma_purple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Weaponized/elite_plasma_purple.png
+
+#begin Characters/Elite/Weaponized/elite_plasma_purple.sf
+/copy:Characters/Elite/Weaponized/elite_plasma_purple.sf
+
+#begin Characters/Elite/Weaponized/elite_plasma_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Elite/Weaponized/elite_plasma_red.png
+
+#begin Characters/Elite/Weaponized/elite_plasma_red.sf
+/copy:Characters/Elite/Weaponized/elite_plasma_red.sf
+
+#begin Characters/Engineer/engineer_armored.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Engineer/engineer_armored.png
+
+#begin Characters/Engineer/engineer_armored.sf
+/copy:Characters/Engineer/engineer_armored.sf
+
+#begin Characters/Engineer/engineer_base.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Engineer/engineer_base.png
+
+#begin Characters/Engineer/engineer_base.sf
+/copy:Characters/Engineer/engineer_base.sf
+
+#begin Characters/Engineer/engineer_flood_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Engineer/engineer_flood_v1.png
+
+#begin Characters/Engineer/engineer_flood_v1.sf
+/copy:Characters/Engineer/engineer_flood_v1.sf
+
+#begin Characters/Engineer/engineer_flood_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Engineer/engineer_flood_v2.png
+
+#begin Characters/Engineer/engineer_flood_v2.sf
+/copy:Characters/Engineer/engineer_flood_v2.sf
+
+#begin Characters/Flood_Carrier/flood_carrier_base.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Carrier/flood_carrier_base.png
+
+#begin Characters/Flood_Carrier/flood_carrier_base.sf
+/copy:Characters/Flood_Carrier/flood_carrier_base.sf
+
+#begin Characters/Flood_Carrier/flood_carrier_yellow.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Carrier/flood_carrier_yellow.png
+
+#begin Characters/Flood_Carrier/flood_carrier_yellow.sf
+/copy:Characters/Flood_Carrier/flood_carrier_yellow.sf
+
+#begin Characters/Flood_Combat/flood_assault_rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_assault_rifle.png
+
+#begin Characters/Flood_Combat/flood_assault_rifle.sf
+/copy:Characters/Flood_Combat/flood_assault_rifle.sf
+
+#begin Characters/Flood_Combat/flood_combat_black.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_combat_black.png
+
+#begin Characters/Flood_Combat/flood_combat_black.sf
+/copy:Characters/Flood_Combat/flood_combat_black.sf
+
+#begin Characters/Flood_Combat/flood_combat_blue.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_combat_blue.png
+
+#begin Characters/Flood_Combat/flood_combat_blue.sf
+/copy:Characters/Flood_Combat/flood_combat_blue.sf
+
+#begin Characters/Flood_Combat/flood_combat_purple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_combat_purple.png
+
+#begin Characters/Flood_Combat/flood_combat_purple.sf
+/copy:Characters/Flood_Combat/flood_combat_purple.sf
+
+#begin Characters/Flood_Combat/flood_combat_white.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_combat_white.png
+
+#begin Characters/Flood_Combat/flood_combat_white.sf
+/copy:Characters/Flood_Combat/flood_combat_white.sf
+
+#begin Characters/Flood_Combat/flood_needler.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_needler.png
+
+#begin Characters/Flood_Combat/flood_needler.sf
+/copy:Characters/Flood_Combat/flood_needler.sf
+
+#begin Characters/Flood_Combat/flood_plasma_rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_plasma_rifle.png
+
+#begin Characters/Flood_Combat/flood_plasma_rifle.sf
+/copy:Characters/Flood_Combat/flood_plasma_rifle.sf
+
+#begin Characters/Flood_Combat/flood_rocket_launcher.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_rocket_launcher.png
+
+#begin Characters/Flood_Combat/flood_rocket_launcher.sf
+/copy:Characters/Flood_Combat/flood_rocket_launcher.sf
+
+#begin Characters/Flood_Combat/flood_shotgun.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Combat/flood_shotgun.png
+
+#begin Characters/Flood_Combat/flood_shotgun.sf
+/copy:Characters/Flood_Combat/flood_shotgun.sf
+
+#begin Characters/Flood_Pod/flood_pod_base.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Pod/flood_pod_base.png
+
+#begin Characters/Flood_Pod/flood_pod_base.sf
+/copy:Characters/Flood_Pod/flood_pod_base.sf
+
+#begin Characters/Flood_Pod/flood_pod_darker.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Pod/flood_pod_darker.png
+
+#begin Characters/Flood_Pod/flood_pod_darker.sf
+/copy:Characters/Flood_Pod/flood_pod_darker.sf
+
+#begin Characters/Flood_Pod/flood_pod_lighter.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Flood_Pod/flood_pod_lighter.png
+
+#begin Characters/Flood_Pod/flood_pod_lighter.sf
+/copy:Characters/Flood_Pod/flood_pod_lighter.sf
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B1/grunt_black_b1_v1.png
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v1.sf
+/copy:Characters/Grunt/Black/B1/grunt_black_b1_v1.sf
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B1/grunt_black_b1_v2.png
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v2.sf
+/copy:Characters/Grunt/Black/B1/grunt_black_b1_v2.sf
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B1/grunt_black_b1_v3.png
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v3.sf
+/copy:Characters/Grunt/Black/B1/grunt_black_b1_v3.sf
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B1/grunt_black_b1_v4.png
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v4.sf
+/copy:Characters/Grunt/Black/B1/grunt_black_b1_v4.sf
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B1/grunt_black_b1_v5.png
+
+#begin Characters/Grunt/Black/B1/grunt_black_b1_v5.sf
+/copy:Characters/Grunt/Black/B1/grunt_black_b1_v5.sf
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B2/grunt_black_b2_v1.png
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v1.sf
+/copy:Characters/Grunt/Black/B2/grunt_black_b2_v1.sf
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B2/grunt_black_b2_v2.png
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v2.sf
+/copy:Characters/Grunt/Black/B2/grunt_black_b2_v2.sf
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B2/grunt_black_b2_v3.png
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v3.sf
+/copy:Characters/Grunt/Black/B2/grunt_black_b2_v3.sf
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B2/grunt_black_b2_v4.png
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v4.sf
+/copy:Characters/Grunt/Black/B2/grunt_black_b2_v4.sf
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Black/B2/grunt_black_b2_v5.png
+
+#begin Characters/Grunt/Black/B2/grunt_black_b2_v5.sf
+/copy:Characters/Grunt/Black/B2/grunt_black_b2_v5.sf
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B1/grunt_green_b1_v1.png
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v1.sf
+/copy:Characters/Grunt/Green/B1/grunt_green_b1_v1.sf
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B1/grunt_green_b1_v2.png
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v2.sf
+/copy:Characters/Grunt/Green/B1/grunt_green_b1_v2.sf
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B1/grunt_green_b1_v3.png
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v3.sf
+/copy:Characters/Grunt/Green/B1/grunt_green_b1_v3.sf
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B1/grunt_green_b1_v4.png
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v4.sf
+/copy:Characters/Grunt/Green/B1/grunt_green_b1_v4.sf
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B1/grunt_green_b1_v5.png
+
+#begin Characters/Grunt/Green/B1/grunt_green_b1_v5.sf
+/copy:Characters/Grunt/Green/B1/grunt_green_b1_v5.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b1_v1.sf
+/copy:Characters/Grunt/Green/B2/grunt_green_b1_v1.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b1_v2.sf
+/copy:Characters/Grunt/Green/B2/grunt_green_b1_v2.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b1_v3.sf
+/copy:Characters/Grunt/Green/B2/grunt_green_b1_v3.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b1_v4.sf
+/copy:Characters/Grunt/Green/B2/grunt_green_b1_v4.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b1_v5.sf
+/copy:Characters/Grunt/Green/B2/grunt_green_b1_v5.sf
+
+#begin Characters/Grunt/Green/B2/grunt_green_b2_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B2/grunt_green_b2_v1.png
+
+#begin Characters/Grunt/Green/B2/grunt_green_b2_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B2/grunt_green_b2_v2.png
+
+#begin Characters/Grunt/Green/B2/grunt_green_b2_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B2/grunt_green_b2_v3.png
+
+#begin Characters/Grunt/Green/B2/grunt_green_b2_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B2/grunt_green_b2_v4.png
+
+#begin Characters/Grunt/Green/B2/grunt_green_b2_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Green/B2/grunt_green_b2_v5.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B1/grunt_orange_b1_v1.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v1.sf
+/copy:Characters/Grunt/Orange/B1/grunt_orange_b1_v1.sf
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B1/grunt_orange_b1_v2.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v2.sf
+/copy:Characters/Grunt/Orange/B1/grunt_orange_b1_v2.sf
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B1/grunt_orange_b1_v3.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v3.sf
+/copy:Characters/Grunt/Orange/B1/grunt_orange_b1_v3.sf
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B1/grunt_orange_b1_v4.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v4.sf
+/copy:Characters/Grunt/Orange/B1/grunt_orange_b1_v4.sf
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B1/grunt_orange_b1_v5.png
+
+#begin Characters/Grunt/Orange/B1/grunt_orange_b1_v5.sf
+/copy:Characters/Grunt/Orange/B1/grunt_orange_b1_v5.sf
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B2/grunt_orange_b2_v1.png
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v1.sf
+/copy:Characters/Grunt/Orange/B2/grunt_orange_b2_v1.sf
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B2/grunt_orange_b2_v2.png
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v2.sf
+/copy:Characters/Grunt/Orange/B2/grunt_orange_b2_v2.sf
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B2/grunt_orange_b2_v3.png
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v3.sf
+/copy:Characters/Grunt/Orange/B2/grunt_orange_b2_v3.sf
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B2/grunt_orange_b2_v4.png
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v4.sf
+/copy:Characters/Grunt/Orange/B2/grunt_orange_b2_v4.sf
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/B2/grunt_orange_b2_v5.png
+
+#begin Characters/Grunt/Orange/B2/grunt_orange_b2_v5.sf
+/copy:Characters/Grunt/Orange/B2/grunt_orange_b2_v5.sf
+
+#begin Characters/Grunt/Orange/grunt_orange.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Orange/grunt_orange.png
+
+#begin Characters/Grunt/Orange/grunt_orange.sf
+/copy:Characters/Grunt/Orange/grunt_orange.sf
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B1/grunt_red_b1_v1.png
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v1.sf
+/copy:Characters/Grunt/Red/B1/grunt_red_b1_v1.sf
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B1/grunt_red_b1_v2.png
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v2.sf
+/copy:Characters/Grunt/Red/B1/grunt_red_b1_v2.sf
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B1/grunt_red_b1_v3.png
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v3.sf
+/copy:Characters/Grunt/Red/B1/grunt_red_b1_v3.sf
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B1/grunt_red_b1_v4.png
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v4.sf
+/copy:Characters/Grunt/Red/B1/grunt_red_b1_v4.sf
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B1/grunt_red_b1_v5.png
+
+#begin Characters/Grunt/Red/B1/grunt_red_b1_v5.sf
+/copy:Characters/Grunt/Red/B1/grunt_red_b1_v5.sf
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B2/grunt_red_b2_v1.png
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v1.sf
+/copy:Characters/Grunt/Red/B2/grunt_red_b2_v1.sf
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B2/grunt_red_b2_v2.png
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v2.sf
+/copy:Characters/Grunt/Red/B2/grunt_red_b2_v2.sf
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B2/grunt_red_b2_v3.png
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v3.sf
+/copy:Characters/Grunt/Red/B2/grunt_red_b2_v3.sf
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B2/grunt_red_b2_v4.png
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v4.sf
+/copy:Characters/Grunt/Red/B2/grunt_red_b2_v4.sf
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/B2/grunt_red_b2_v5.png
+
+#begin Characters/Grunt/Red/B2/grunt_red_b2_v5.sf
+/copy:Characters/Grunt/Red/B2/grunt_red_b2_v5.sf
+
+#begin Characters/Grunt/Red/grunt_red_var_1.sf
+/copy:Characters/Grunt/Red/grunt_red_var_1.sf
+
+#begin Characters/Grunt/Red/grunt_red.sf
+/copy:Characters/Grunt/Red/grunt_red.sf
+
+#begin Characters/Grunt/Red/red_grunt_base.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/red_grunt_base.png
+
+#begin Characters/Grunt/Red/red_grunt_var_1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Red/red_grunt_var_1.png
+
+#begin Characters/Grunt/Shielded/grunt_black_b2_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Shielded/grunt_black_b2_shielded.png
+
+#begin Characters/Grunt/Shielded/grunt_black_b2_shielded.sf
+/copy:Characters/Grunt/Shielded/grunt_black_b2_shielded.sf
+
+#begin Characters/Grunt/Shielded/grunt_white_b1_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Shielded/grunt_white_b1_shielded.png
+
+#begin Characters/Grunt/Shielded/grunt_white_b1_shielded.sf
+/copy:Characters/Grunt/Shielded/grunt_white_b1_shielded.sf
+
+#begin Characters/Grunt/Shielded/grunt_white_b2_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Shielded/grunt_white_b2_shielded.png
+
+#begin Characters/Grunt/Shielded/grunt_white_b2_shielded.sf
+/copy:Characters/Grunt/Shielded/grunt_white_b2_shielded.sf
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_b1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_fuel_rod_b1.png
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_b1.sf
+/copy:Characters/Grunt/Weaponized/grunt_fuel_rod_b1.sf
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_b2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_fuel_rod_b2.png
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_b2.sf
+/copy:Characters/Grunt/Weaponized/grunt_fuel_rod_b2.sf
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b1.png
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b1.sf
+/copy:Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b1.sf
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b2.png
+
+#begin Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b2.sf
+/copy:Characters/Grunt/Weaponized/grunt_fuel_rod_shield_b2.sf
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_b1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_grenade_b1.png
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_b1.sf
+/copy:Characters/Grunt/Weaponized/grunt_grenade_b1.sf
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_b2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_grenade_b2.png
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_b2.sf
+/copy:Characters/Grunt/Weaponized/grunt_grenade_b2.sf
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_shield_b1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_grenade_shield_b1.png
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_shield_b1.sf
+/copy:Characters/Grunt/Weaponized/grunt_grenade_shield_b1.sf
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_shield_b2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_grenade_shield_b2.png
+
+#begin Characters/Grunt/Weaponized/grunt_grenade_shield_b2.sf
+/copy:Characters/Grunt/Weaponized/grunt_grenade_shield_b2.sf
+
+#begin Characters/Grunt/Weaponized/grunt_needler_b1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/Weaponized/grunt_needler_b1.png
+
+#begin Characters/Grunt/Weaponized/grunt_needler_b1.sf
+/copy:Characters/Grunt/Weaponized/grunt_needler_b1.sf
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B1/grunt_white_b1_v1.png
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v1.sf
+/copy:Characters/Grunt/White/B1/grunt_white_b1_v1.sf
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B1/grunt_white_b1_v2.png
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v2.sf
+/copy:Characters/Grunt/White/B1/grunt_white_b1_v2.sf
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B1/grunt_white_b1_v3.png
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v3.sf
+/copy:Characters/Grunt/White/B1/grunt_white_b1_v3.sf
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B1/grunt_white_b1_v4.png
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v4.sf
+/copy:Characters/Grunt/White/B1/grunt_white_b1_v4.sf
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B1/grunt_white_b1_v5.png
+
+#begin Characters/Grunt/White/B1/grunt_white_b1_v5.sf
+/copy:Characters/Grunt/White/B1/grunt_white_b1_v5.sf
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B2/grunt_white_b2_v1.png
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v1.sf
+/copy:Characters/Grunt/White/B2/grunt_white_b2_v1.sf
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B2/grunt_white_b2_v2.png
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v2.sf
+/copy:Characters/Grunt/White/B2/grunt_white_b2_v2.sf
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B2/grunt_white_b2_v3.png
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v3.sf
+/copy:Characters/Grunt/White/B2/grunt_white_b2_v3.sf
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v4.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B2/grunt_white_b2_v4.png
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v4.sf
+/copy:Characters/Grunt/White/B2/grunt_white_b2_v4.sf
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v5.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Grunt/White/B2/grunt_white_b2_v5.png
+
+#begin Characters/Grunt/White/B2/grunt_white_b2_v5.sf
+/copy:Characters/Grunt/White/B2/grunt_white_b2_v5.sf
+
+#begin Characters/Guardian/guardian_green.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Guardian/guardian_green.png
+
+#begin Characters/Guardian/guardian_green.sf
+/copy:Characters/Guardian/guardian_green.sf
+
+#begin Characters/Guardian/guardian_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Guardian/guardian_red.png
+
+#begin Characters/Guardian/guardian_red.sf
+/copy:Characters/Guardian/guardian_red.sf
+
+#begin Characters/Guardian/protector_purple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Guardian/protector_purple.png
+
+#begin Characters/Guardian/protector_purple.sf
+/copy:Characters/Guardian/protector_purple.sf
+
+#begin Characters/Guardian/protector_yellow.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Guardian/protector_yellow.png
+
+#begin Characters/Guardian/protector_yellow.sf
+/copy:Characters/Guardian/protector_yellow.sf
+
+#begin Characters/Jackal/Basic/jackal_base_black_ops.sf
+/copy:Characters/Jackal/Basic/jackal_base_black_ops.sf
+
+#begin Characters/Jackal/Basic/jackal_base.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Basic/jackal_base.png
+
+#begin Characters/Jackal/Basic/jackal_base.sf
+/copy:Characters/Jackal/Basic/jackal_base.sf
+
+#begin Characters/Jackal/Basic/jackbal_base_black_ops.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Basic/jackbal_base_black_ops.png
+
+#begin Characters/Jackal/Shield/jackal_blue_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_blue_shield.png
+
+#begin Characters/Jackal/Shield/jackal_blue_shield.sf
+/copy:Characters/Jackal/Shield/jackal_blue_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_bo_blue_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_bo_blue_shield.png
+
+#begin Characters/Jackal/Shield/jackal_bo_blue_shield.sf
+/copy:Characters/Jackal/Shield/jackal_bo_blue_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_bo_green_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_bo_green_shield.png
+
+#begin Characters/Jackal/Shield/jackal_bo_green_shield.sf
+/copy:Characters/Jackal/Shield/jackal_bo_green_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_bo_red_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_bo_red_shield.png
+
+#begin Characters/Jackal/Shield/jackal_bo_red_shield.sf
+/copy:Characters/Jackal/Shield/jackal_bo_red_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_bo_yellow_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_bo_yellow_shield.png
+
+#begin Characters/Jackal/Shield/jackal_bo_yellow_shield.sf
+/copy:Characters/Jackal/Shield/jackal_bo_yellow_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_green_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_green_shield.png
+
+#begin Characters/Jackal/Shield/jackal_green_shield.sf
+/copy:Characters/Jackal/Shield/jackal_green_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_red_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_red_shield.png
+
+#begin Characters/Jackal/Shield/jackal_red_shield.sf
+/copy:Characters/Jackal/Shield/jackal_red_shield.sf
+
+#begin Characters/Jackal/Shield/jackal_yellow_shield.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shield/jackal_yellow_shield.png
+
+#begin Characters/Jackal/Shield/jackal_yellow_shield.sf
+/copy:Characters/Jackal/Shield/jackal_yellow_shield.sf
+
+#begin Characters/Jackal/Shielded/jackal_blue_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shielded/jackal_blue_shielded.png
+
+#begin Characters/Jackal/Shielded/jackal_blue_shielded.sf
+/copy:Characters/Jackal/Shielded/jackal_blue_shielded.sf
+
+#begin Characters/Jackal/Shielded/jackal_green_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shielded/jackal_green_shielded.png
+
+#begin Characters/Jackal/Shielded/jackal_green_shielded.sf
+/copy:Characters/Jackal/Shielded/jackal_green_shielded.sf
+
+#begin Characters/Jackal/Shielded/jackal_red_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shielded/jackal_red_shielded.png
+
+#begin Characters/Jackal/Shielded/jackal_red_shielded.sf
+/copy:Characters/Jackal/Shielded/jackal_red_shielded.sf
+
+#begin Characters/Jackal/Shielded/jackal_yellow_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Shielded/jackal_yellow_shielded.png
+
+#begin Characters/Jackal/Shielded/jackal_yellow_shielded.sf
+/copy:Characters/Jackal/Shielded/jackal_yellow_shielded.sf
+
+#begin Characters/Jackal/Weaponized/jackal_blue_shield_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_blue_shield_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_blue_shield_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_blue_shield_plasma_pistol.sf
+
+#begin Characters/Jackal/Weaponized/jackal_bo_green_shield_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_bo_green_shield_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_bo_green_shield_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_bo_green_shield_plasma_pistol.sf
+
+#begin Characters/Jackal/Weaponized/jackal_bo_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_bo_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_bo_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_bo_plasma_pistol.sf
+
+#begin Characters/Jackal/Weaponized/jackal_bo_yellow_shield_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_bo_yellow_shield_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_bo_yellow_shield_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_bo_yellow_shield_plasma_pistol.sf
+
+#begin Characters/Jackal/Weaponized/jackal_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_plasma_pistol.sf
+
+#begin Characters/Jackal/Weaponized/jackal_red_shield_plasma_pistol.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Jackal/Weaponized/jackal_red_shield_plasma_pistol.png
+
+#begin Characters/Jackal/Weaponized/jackal_red_shield_plasma_pistol.sf
+/copy:Characters/Jackal/Weaponized/jackal_red_shield_plasma_pistol.sf
+
+#begin Characters/Master_Chief/master_chief_1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Master_Chief/master_chief_1.png
+
+#begin Characters/Master_Chief/master_chief_glow.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Master_Chief/master_chief_glow.png
+
+#begin Characters/Master_Chief/master_chief.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Master_Chief/master_chief.png
+
+#begin Characters/Master_Chief/master_chief.sf
+/copy:Characters/Master_Chief/master_chief.sf
+
+#begin Characters/Players/aGoat.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/aGoat.png
+
+#begin Characters/Players/aGoat.sf
+/copy:Characters/Players/aGoat.sf
+
+#begin Characters/Players/Arbiter.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/Arbiter.png
+
+#begin Characters/Players/Arbiter.sf
+/copy:Characters/Players/Arbiter.sf
+
+#begin Characters/Players/Bathrobe_Spartan.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/Bathrobe_Spartan.png
+
+#begin Characters/Players/Bathrobe_Spartan.sf
+/copy:Characters/Players/Bathrobe_Spartan.sf
+
+#begin Characters/Players/HDA.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/HDA.png
+
+#begin Characters/Players/HDA.sf
+/copy:Characters/Players/HDA.sf
+
+#begin Characters/Players/Johnson.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/Johnson.png
+
+#begin Characters/Players/Johnson.sf
+/copy:Characters/Players/Johnson.sf
+
+#begin Characters/Players/Laper_Larden.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/Laper_Larden.png
+
+#begin Characters/Players/Laper_Larden.sf
+/copy:Characters/Players/Laper_Larden.sf
+
+#begin Characters/Players/master_chief.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/master_chief.png
+
+#begin Characters/Players/master_chief.sf
+/copy:Characters/Players/master_chief.sf
+
+#begin Characters/Players/ODST_Ace.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/ODST_Ace.png
+
+#begin Characters/Players/ODST_Ace.sf
+/copy:Characters/Players/ODST_Ace.sf
+
+#begin Characters/Players/Vico.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Players/Vico.png
+
+#begin Characters/Players/Vico.sf
+/copy:Characters/Players/Vico.sf
+
+#begin Characters/Sentinels/Alpha/sentinal_alpha_corrupted.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Alpha/sentinal_alpha_corrupted.png
+
+#begin Characters/Sentinels/Alpha/sentinel_alpha.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Alpha/sentinel_alpha.png
+
+#begin Characters/Sentinels/Alpha/sentinel_alpha.sf
+/copy:Characters/Sentinels/Alpha/sentinel_alpha.sf
+
+#begin Characters/Sentinels/Alpha/sentinel_corrupted.sf
+/copy:Characters/Sentinels/Alpha/sentinel_corrupted.sf
+
+#begin Characters/Sentinels/Base/sentinel_base_gold.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Base/sentinel_base_gold.png
+
+#begin Characters/Sentinels/Base/sentinel_base_gold.sf
+/copy:Characters/Sentinels/Base/sentinel_base_gold.sf
+
+#begin Characters/Sentinels/Base/sentinel_base_silver.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Base/sentinel_base_silver.png
+
+#begin Characters/Sentinels/Base/sentinel_base_silver.sf
+/copy:Characters/Sentinels/Base/sentinel_base_silver.sf
+
+#begin Characters/Sentinels/Base/sentinel_shield_gold.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Base/sentinel_shield_gold.png
+
+#begin Characters/Sentinels/Base/sentinel_shield_gold.sf
+/copy:Characters/Sentinels/Base/sentinel_shield_gold.sf
+
+#begin Characters/Sentinels/Base/sentinel_shield_silver.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Base/sentinel_shield_silver.png
+
+#begin Characters/Sentinels/Base/sentinel_shield_silver.sf
+/copy:Characters/Sentinels/Base/sentinel_shield_silver.sf
+
+#begin Characters/Sentinels/Enforcer/enforcer_base_gold.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Enforcer/enforcer_base_gold.png
+
+#begin Characters/Sentinels/Enforcer/enforcer_base_gold.sf
+/copy:Characters/Sentinels/Enforcer/enforcer_base_gold.sf
+
+#begin Characters/Sentinels/Enforcer/enforcer_base_silver.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Enforcer/enforcer_base_silver.png
+
+#begin Characters/Sentinels/Enforcer/enforcer_base_silver.sf
+/copy:Characters/Sentinels/Enforcer/enforcer_base_silver.sf
+
+#begin Characters/Sentinels/Enforcer/enforcer_shield_gold.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Enforcer/enforcer_shield_gold.png
+
+#begin Characters/Sentinels/Enforcer/enforcer_shield_gold.sf
+/copy:Characters/Sentinels/Enforcer/enforcer_shield_gold.sf
+
+#begin Characters/Sentinels/Enforcer/enforcer_shield_silver.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Sentinels/Enforcer/enforcer_shield_silver.png
+
+#begin Characters/Sentinels/Enforcer/enforcer_shield_silver.sf
+/copy:Characters/Sentinels/Enforcer/enforcer_shield_silver.sf
+
+#begin FX/00_Placeholders/Big_Bullet/ar_projectile.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Big_Bullet/ar_projectile.png
+
+#begin FX/00_Placeholders/Big_Bullet/projectile_test.sf
+/copy:FX/00_Placeholders/Big_Bullet/projectile_test.sf
+
+#begin FX/00_Placeholders/Explosion_Crater/crater.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Explosion_Crater/crater.png
+
+#begin FX/00_Placeholders/Explosion_Medium/Explosion_Medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Explosion_Medium/Explosion_Medium.png
+
+#begin FX/00_Placeholders/Explosion_Medium/Explosion_Medium.sf
+/copy:FX/00_Placeholders/Explosion_Medium/Explosion_Medium.sf
+
+#begin FX/00_Placeholders/Explosion_Medium/fx_bombsplosion_big_32.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Explosion_Medium/fx_bombsplosion_big_32.png
+
+#begin FX/00_Placeholders/Explosion_Medium/fx_bombsplosion_big_32.sf
+/copy:FX/00_Placeholders/Explosion_Medium/fx_bombsplosion_big_32.sf
+
+#begin FX/00_Placeholders/FlameParticles/FlameParticle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/FlameParticles/FlameParticle.png
+
+#begin FX/00_Placeholders/FlameParticles/FlameParticle.sf
+/copy:FX/00_Placeholders/FlameParticles/FlameParticle.sf
+
+#begin FX/00_Placeholders/grenade/grenade.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/grenade/grenade.png
+
+#begin FX/00_Placeholders/grenade/grenade.sf
+/copy:FX/00_Placeholders/grenade/grenade.sf
+
+#begin FX/00_Placeholders/Hit_Registration_Enemy/Enemy_hit.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Hit_Registration_Enemy/Enemy_hit.png
+
+#begin FX/00_Placeholders/Hit_Registration_Enemy/impact_anim_1.sf
+/copy:FX/00_Placeholders/Hit_Registration_Enemy/impact_anim_1.sf
+
+#begin FX/00_Placeholders/Hit_Registration_Enemy/impact_anim.sf
+/copy:FX/00_Placeholders/Hit_Registration_Enemy/impact_anim.sf
+
+#begin FX/00_Placeholders/Hit_Registration_Enemy/impact.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Hit_Registration_Enemy/impact.png
+
+#begin FX/00_Placeholders/medium_area_attack/medium_area_attack.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/medium_area_attack/medium_area_attack.png
+
+#begin FX/00_Placeholders/medium_area_attack/medium_area_attack.sf
+/copy:FX/00_Placeholders/medium_area_attack/medium_area_attack.sf
+
+#begin FX/00_Placeholders/Medium_Bullet/medium_bullet_test.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Medium_Bullet/medium_bullet_test.png
+
+#begin FX/00_Placeholders/Medium_Bullet/medium_bullet_test.sf
+/copy:FX/00_Placeholders/Medium_Bullet/medium_bullet_test.sf
+
+#begin FX/00_Placeholders/Medium_Bullet/medium_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Medium_Bullet/medium_bullet.png
+
+#begin FX/00_Placeholders/Medium_Bullet/medium_bullet.sf
+/copy:FX/00_Placeholders/Medium_Bullet/medium_bullet.sf
+
+#begin FX/00_Placeholders/Medium_Bullet/pump_shell.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Medium_Bullet/pump_shell.png
+
+#begin FX/00_Placeholders/Medium_Bullet/small_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Medium_Bullet/small_bullet.png
+
+#begin FX/00_Placeholders/Medium_Bullet/small_bullet.sf
+/copy:FX/00_Placeholders/Medium_Bullet/small_bullet.sf
+
+#begin FX/00_Placeholders/Minefield/mine_field.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Minefield/mine_field.png
+
+#begin FX/00_Placeholders/Minefield/mine_field.sf
+/copy:FX/00_Placeholders/Minefield/mine_field.sf
+
+#begin FX/00_Placeholders/Normal_Bullet/normal_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Normal_Bullet/normal_bullet.png
+
+#begin FX/00_Placeholders/Normal_Bullet/normal_bullet.sf
+/copy:FX/00_Placeholders/Normal_Bullet/normal_bullet.sf
+
+#begin FX/00_Placeholders/Repulsor/explosion_circle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Repulsor/explosion_circle.png
+
+#begin FX/00_Placeholders/Repulsor/explosion_circle.sf
+/copy:FX/00_Placeholders/Repulsor/explosion_circle.sf
+
+#begin FX/00_Placeholders/rocket/explosion_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/rocket/explosion_small.png
+
+#begin FX/00_Placeholders/rocket/explosion_small.sf
+/copy:FX/00_Placeholders/rocket/explosion_small.sf
+
+#begin FX/00_Placeholders/rocket/rocket_projectile_test.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/rocket/rocket_projectile_test.png
+
+#begin FX/00_Placeholders/rocket/rocket_projectile_test.sf
+/copy:FX/00_Placeholders/rocket/rocket_projectile_test.sf
+
+#begin FX/00_Placeholders/Small_Bullet/small_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/00_Placeholders/Small_Bullet/small_bullet.png
+
+#begin FX/00_Placeholders/Small_Bullet/small_bullet.sf
+/copy:FX/00_Placeholders/Small_Bullet/small_bullet.sf
+
+#begin FX/Blood_Decal/blood_decal.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Blood_Decal/blood_decal.png
+
+#begin FX/Blood_Splash/blood _splash_anim.sf
+/copy:FX/Blood_Splash/blood _splash_anim.sf
+
+#begin FX/Blood_Splash/blood _splash_big.sf
+/copy:FX/Blood_Splash/blood _splash_big.sf
+
+#begin FX/Blood_Splash/blood_splash (2).png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Blood_Splash/blood_splash (2).png
+
+#begin FX/Blood_Splash/blood_splash_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Blood_Splash/blood_splash_big.png
+
+#begin FX/Blood_Splash/blood_splash.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Blood_Splash/blood_splash.png
+
+#begin FX/Blood_Splash/death_splash.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Blood_Splash/death_splash.png
+
+#begin FX/Blood_Splash/death_splash.sf
+/copy:FX/Blood_Splash/death_splash.sf
+
+#begin FX/Explosion_Crater/crater.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion_Crater/crater.png
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_big.png
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_big.sf
+/copy:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_big.sf
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_medium.png
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_medium.sf
+/copy:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_medium.sf
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_small.png
+
+#begin FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_small.sf
+/copy:FX/Explosion/00 - Human/02 - Smoke/explosion_smoke_small.sf
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/00 - Plasma/explosion_big.png
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_big.sf
+/copy:FX/Explosion/01 - Covenant/00 - Plasma/explosion_big.sf
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/00 - Plasma/explosion_medium.png
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_medium.sf
+/copy:FX/Explosion/01 - Covenant/00 - Plasma/explosion_medium.sf
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/00 - Plasma/explosion_small.png
+
+#begin FX/Explosion/01 - Covenant/00 - Plasma/explosion_small.sf
+/copy:FX/Explosion/01 - Covenant/00 - Plasma/explosion_small.sf
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/01 - Needler/explosion_medium.png
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_medium.sf
+/copy:FX/Explosion/01 - Covenant/01 - Needler/explosion_medium.sf
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/01 - Needler/explosion_small.png
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_small.sf
+/copy:FX/Explosion/01 - Covenant/01 - Needler/explosion_small.sf
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_tiny.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/01 - Needler/explosion_tiny.png
+
+#begin FX/Explosion/01 - Covenant/01 - Needler/explosion_tiny.sf
+/copy:FX/Explosion/01 - Covenant/01 - Needler/explosion_tiny.sf
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_big.png
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_big.sf
+/copy:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_big.sf
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_medium.png
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_medium.sf
+/copy:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_medium.sf
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_small.png
+
+#begin FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_small.sf
+/copy:FX/Explosion/01 - Covenant/02 - Fuel Rod/explosion_smoke_small.sf
+
+#begin FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_big.png
+
+#begin FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_big.sf
+/copy:FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_big.sf
+
+#begin FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_medium.png
+
+#begin FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_medium.sf
+/copy:FX/Explosion/01 - Covenant/03 - Plasma Mine/explosion_medium.sf
+
+#begin FX/Explosion/02 - Forerunner/explosion_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/02 - Forerunner/explosion_big.png
+
+#begin FX/Explosion/02 - Forerunner/explosion_big.sf
+/copy:FX/Explosion/02 - Forerunner/explosion_big.sf
+
+#begin FX/Explosion/02 - Forerunner/explosion_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/02 - Forerunner/explosion_medium.png
+
+#begin FX/Explosion/02 - Forerunner/explosion_medium.sf
+/copy:FX/Explosion/02 - Forerunner/explosion_medium.sf
+
+#begin FX/Explosion/02 - Forerunner/explosion_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/02 - Forerunner/explosion_small.png
+
+#begin FX/Explosion/02 - Forerunner/explosion_small.sf
+/copy:FX/Explosion/02 - Forerunner/explosion_small.sf
+
+#begin FX/Explosion/03 - Flood/explosion_smoke_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/03 - Flood/explosion_smoke_medium.png
+
+#begin FX/Explosion/03 - Flood/explosion_smoke_medium.sf
+/copy:FX/Explosion/03 - Flood/explosion_smoke_medium.sf
+
+#begin FX/Explosion/03 - Flood/explosion_smoke_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/03 - Flood/explosion_smoke_small.png
+
+#begin FX/Explosion/03 - Flood/explosion_smoke_small.sf
+/copy:FX/Explosion/03 - Flood/explosion_smoke_small.sf
+
+#begin FX/Impact_Hit/impact.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Impact_Hit/impact.png
+
+#begin FX/Impact_Hit/impact.sf
+/copy:FX/Impact_Hit/impact.sf
+
+#begin FX/Shaders/OpaqueEffect.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/processorParam:DebugMode=Auto
+/build:FX/Shaders/OpaqueEffect.fx
+
+#begin Game.xml
+/copy:Game.xml
+
+#begin Props/Bomb/Bomb.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Bomb/Bomb.png
+
+#begin Props/Bomb/Bomb.sf
+/copy:Props/Bomb/Bomb.sf
+
+#begin Props/Magnet/Magnet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Magnet/Magnet.png
+
+#begin Props/Magnet/Magnet.sf
+/copy:Props/Magnet/Magnet.sf
+
+#begin Props/Medical_kit/Medical_kit.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Medical_kit/Medical_kit.png
+
+#begin Props/Medical_kit/Medical_kit.sf
+/copy:Props/Medical_kit/Medical_kit.sf
+
+#begin Props/Placeholders/XP_Gem/xp_gem_.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Placeholders/XP_Gem/xp_gem_.png
+
+#begin Props/Placeholders/XP_Gem/xp_gem_base.sf
+/copy:Props/Placeholders/XP_Gem/xp_gem_base.sf
+
+#begin Props/Placeholders/XP_Gem/xp_gem.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Placeholders/XP_Gem/xp_gem.png
+
+#begin Props/Placeholders/XP_Gem/xp_gem.sf
+/copy:Props/Placeholders/XP_Gem/xp_gem.sf
+
+#begin Props/Teleport/Teleport.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Teleport/Teleport.png
+
+#begin Props/Teleport/Teleport.sf
+/copy:Props/Teleport/Teleport.sf
+
+#begin Props/Weapons_Handle/Assault_Rifle_x05.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Assault_Rifle_x05.png
+
+#begin Props/Weapons_Handle/Flood_tentacle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Props/Weapons_Handle/Flood_tentacle.png
+
+#begin Props/Weapons_Handle/assault_rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/assault_rifle.png
+
+#begin Props/Weapons_Handle/Battle_Rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Battle_Rifle.png
+
+#begin Props/Weapons_Handle/FlameThrower.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/FlameThrower.png
+
+#begin Props/Weapons_Handle/fuel_rod_gun.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/fuel_rod_gun.png
+
+#begin Props/Weapons_Handle/Magnum.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Magnum.png
+
+#begin Props/Weapons_Handle/Needler_x1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Needler_x1.png
+
+#begin Props/Weapons_Handle/Needler.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Needler.png
+
+#begin Props/Weapons_Handle/Plasma_Rifle_Brute.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Plasma_Rifle_Brute.png
+
+#begin Props/Weapons_Handle/Plasma_Rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/Plasma_Rifle.png
+
+#begin Props/Weapons_Handle/shotgun.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/shotgun.png
+
+#begin Props/Weapons_Handle/smg_single.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Weapons_Handle/smg_single.png
+
+#begin Props/XP_Gems/XP_Big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/XP_Big.png
+
+#begin Props/XP_Gems/xp_big.sf
+/copy:Props/XP_Gems/xp_big.sf
+
+#begin Props/XP_Gems/XP_Drop.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/XP_Drop.png
+
+#begin Props/XP_Gems/xp_drop.sf
+/copy:Props/XP_Gems/xp_drop.sf
+
+#begin Props/XP_Gems/XP_Gem_Blue.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/XP_Gem_Blue.png
+
+#begin Props/XP_Gems/xp_gem_blue.sf
+/copy:Props/XP_Gems/xp_gem_blue.sf
+
+#begin Props/XP_Gems/XP_Gem_Crimson.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/XP_Gem_Crimson.png
+
+#begin Props/XP_Gems/xp_gem_crimson.sf
+/copy:Props/XP_Gems/xp_gem_crimson.sf
+
+#begin Props/XP_Gems/XP_Gem_Purple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/XP_Gem_Purple.png
+
+#begin Props/XP_Gems/xp_gem_purple.sf
+/copy:Props/XP_Gems/xp_gem_purple.sf
+
+#begin Props/XP_Gems/xp_gem.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/XP_Gems/xp_gem.png
+
+#begin Props/XP_Gems/xp_gem.sf
+/copy:Props/XP_Gems/xp_gem.sf
+
+#begin splash_screen.jpg
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:splash_screen.jpg
+
+#begin testing_assets/audio/assault_rifle/brown2_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/assault_rifle/brown2_1.mp3
+
+#begin testing_assets/audio/assault_rifle/brown2_2.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/assault_rifle/brown2_2.mp3
+
+#begin testing_assets/audio/assault_rifle/brown2_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/assault_rifle/brown2_3.mp3
+
+#begin testing_assets/audio/assault_rifle/brown2_4.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/assault_rifle/brown2_4.mp3
+
+#begin testing_assets/audio/dirt_impact.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/dirt_impact.mp3
+
+#begin testing_assets/audio/frag5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/frag5.mp3
+
+#begin testing_assets/audio/handgun2_5.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/handgun2_5.mp3
+
+#begin testing_assets/audio/musics/larper_test_mixage.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/musics/larper_test_mixage.mp3
+
+#begin testing_assets/audio/player/death_instant_3.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/player/death_instant_3.mp3
+
+#begin testing_assets/audio/player/player_hurt.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/player/player_hurt.mp3
+
+#begin testing_assets/audio/player/shield_impact_spartan.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/player/shield_impact_spartan.mp3
+
+#begin testing_assets/audio/player/xp_pick_up.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/player/xp_pick_up.mp3
+
+#begin testing_assets/audio/shotgun_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/shotgun_1.mp3
+
+#begin testing_assets/audio/ui/forward.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/ui/forward.mp3
+
+#begin testing_assets/audio/ui/level_up_shield_loop.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/ui/level_up_shield_loop.mp3
+
+#begin testing_assets/audio/voices/game_over.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/voices/game_over.mp3
+
+#begin testing_assets/audio/voices/hail_to_the_king.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:testing_assets/audio/voices/hail_to_the_king.mp3
+
+#begin testing_assets/big_grunt_test_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/big_grunt_test_shielded.png
+
+#begin testing_assets/big_grunt_test_shielded.sf
+/copy:testing_assets/big_grunt_test_shielded.sf
+
+#begin testing_assets/flood_carrier.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/flood_carrier.png
+
+#begin testing_assets/flood_carrier.sf
+/copy:testing_assets/flood_carrier.sf
+
+#begin testing_assets/flood_pod.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/flood_pod.png
+
+#begin testing_assets/flood_pod.sf
+/copy:testing_assets/flood_pod.sf
+
+#begin testing_assets/Grenade.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/Grenade.png
+
+#begin testing_assets/grunt_test_shielded.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/grunt_test_shielded.png
+
+#begin testing_assets/grunt_test_shielded.sf
+/copy:testing_assets/grunt_test_shielded.sf
+
+#begin testing_assets/mine_test_sprite.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/mine_test_sprite.png
+
+#begin testing_assets/mine_test_sprite.sf
+/copy:testing_assets/mine_test_sprite.sf
+
+#begin testing_assets/Mine.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/Mine.png
+
+#begin testing_assets/normal_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/normal_bullet.png
+
+#begin testing_assets/pistolet_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/pistolet_bullet.png
+
+#begin testing_assets/pump_shell.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/pump_shell.png
+
+#begin testing_assets/rocket.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/rocket.png
+
+#begin testing_assets/sniper_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:testing_assets/sniper_bullet.png
+
+#begin weapon_ar_element.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:weapon_ar_element.png
+
+#begin Weapons/Assault_Rifle/medium_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Assault_Rifle/medium_bullet.png
+
+#begin Weapons/Assault_Rifle/medium_bullet.sf
+/copy:Weapons/Assault_Rifle/medium_bullet.sf
+
+#begin Weapons/Double_SMG/double_smg_small.sf
+/copy:Weapons/Double_SMG/double_smg_small.sf
+
+#begin Weapons/Double_SMG/double_smg.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Double_SMG/double_smg.png
+
+#begin Weapons/Flame_Thrower/FlameThrower.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Flame_Thrower/FlameThrower.png
+
+#begin Weapons/Flame_Thrower/FlameThrower.sf
+/copy:Weapons/Flame_Thrower/FlameThrower.sf
+
+#begin Weapons/Flame_Thrower/FlameThrowerBig.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Flame_Thrower/FlameThrowerBig.png
+
+#begin Weapons/Flame_Thrower/FlameThrowerBig.sf
+/copy:Weapons/Flame_Thrower/FlameThrowerBig.sf
+
+#begin Weapons/Flood_Pod/flood_pod_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Weapons/Flood_Pod/flood_pod_medium.png
+
+#begin Weapons/Flood_Pod/flood_pod_medium.sf
+/copy:Weapons/Flood_Pod/flood_pod_medium.sf
+
+#begin Weapons/Flood_Pod/flood_pod_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:Weapons/Flood_Pod/flood_pod_small.png
+
+#begin Weapons/Flood_Pod/flood_pod_small.sf
+/copy:Weapons/Flood_Pod/flood_pod_small.sf
+
+#begin Weapons/Fuel_Rod/fuel_rod_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Fuel_Rod/fuel_rod_small.png
+
+#begin Weapons/Fuel_Rod/fuel_rod_small.sf
+/copy:Weapons/Fuel_Rod/fuel_rod_small.sf
+
+#begin Weapons/Fuel_Rod/fuel_rod.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Fuel_Rod/fuel_rod.png
+
+#begin Weapons/Fuel_Rod/fuel_rod.sf
+/copy:Weapons/Fuel_Rod/fuel_rod.sf
+
+#begin Weapons/Grenade_Forerunner/Grenade_Forerunner_Small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Forerunner/Grenade_Forerunner_Small.png
+
+#begin Weapons/Grenade_Forerunner/Grenade_Forerunner_Small.sf
+/copy:Weapons/Grenade_Forerunner/Grenade_Forerunner_Small.sf
+
+#begin Weapons/Grenade_Frag/Grenade_Big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Frag/Grenade_Big.png
+
+#begin Weapons/Grenade_Frag/Grenade_Big.sf
+/copy:Weapons/Grenade_Frag/Grenade_Big.sf
+
+#begin Weapons/Grenade_Frag/Grenade_Fire.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Frag/Grenade_Fire.png
+
+#begin Weapons/Grenade_Frag/Grenade_Fire.sf
+/copy:Weapons/Grenade_Frag/Grenade_Fire.sf
+
+#begin Weapons/Grenade_Frag/Grenade_Smoke.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Frag/Grenade_Smoke.png
+
+#begin Weapons/Grenade_Frag/Grenade_Smoke.sf
+/copy:Weapons/Grenade_Frag/Grenade_Smoke.sf
+
+#begin Weapons/Grenade_Plasma/Grenade_Big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Plasma/Grenade_Big.png
+
+#begin Weapons/Grenade_Plasma/Grenade_Big.sf
+/copy:Weapons/Grenade_Plasma/Grenade_Big.sf
+
+#begin Weapons/Grenade_Plasma/Grenade_Corrupted_Small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Plasma/Grenade_Corrupted_Small.png
+
+#begin Weapons/Grenade_Plasma/Grenade_Corrupted_Small.sf
+/copy:Weapons/Grenade_Plasma/Grenade_Corrupted_Small.sf
+
+#begin Weapons/Grenade_Plasma/Grenade_Medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Plasma/Grenade_Medium.png
+
+#begin Weapons/Grenade_Plasma/Grenade_Medium.sf
+/copy:Weapons/Grenade_Plasma/Grenade_Medium.sf
+
+#begin Weapons/Grenade_Plasma/Grenade_Small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Grenade_Plasma/Grenade_Small.png
+
+#begin Weapons/Grenade_Plasma/Grenade_Small.sf
+/copy:Weapons/Grenade_Plasma/Grenade_Small.sf
+
+#begin Weapons/Guardian/plasma_orange_alt_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/plasma_orange_alt_medium.png
+
+#begin Weapons/Guardian/plasma_orange_alt_medium.sf
+/copy:Weapons/Guardian/plasma_orange_alt_medium.sf
+
+#begin Weapons/Guardian/plasma_red_alt_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/plasma_red_alt_medium.png
+
+#begin Weapons/Guardian/plasma_red_alt_medium.sf
+/copy:Weapons/Guardian/plasma_red_alt_medium.sf
+
+#begin Weapons/Guardian/plasma_red_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/plasma_red_medium.png
+
+#begin Weapons/Guardian/plasma_red_medium.sf
+/copy:Weapons/Guardian/plasma_red_medium.sf
+
+#begin Weapons/Guardian/plasma_yellow_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/plasma_yellow_medium.png
+
+#begin Weapons/Guardian/plasma_yellow_medium.sf
+/copy:Weapons/Guardian/plasma_yellow_medium.sf
+
+#begin Weapons/Heretic_Rifle/heretic_plasma_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Heretic_Rifle/heretic_plasma_medium.png
+
+#begin Weapons/Heretic_Rifle/heretic_plasma_medium.sf
+/copy:Weapons/Heretic_Rifle/heretic_plasma_medium.sf
+
+#begin Weapons/Knife/bigger_knife.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Knife/bigger_knife.png
+
+#begin Weapons/Knife/bigger_knife.sf
+/copy:Weapons/Knife/bigger_knife.sf
+
+#begin Weapons/Knife/normal_knife.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Knife/normal_knife.png
+
+#begin Weapons/Knife/normal_knife.sf
+/copy:Weapons/Knife/normal_knife.sf
+
+#begin Weapons/Magnum/medium_bullet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Magnum/medium_bullet.png
+
+#begin Weapons/Magnum/medium_bullet.sf
+/copy:Weapons/Magnum/medium_bullet.sf
+
+#begin Weapons/Mine_Frag/Mine_Big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Mine_Frag/Mine_Big.png
+
+#begin Weapons/Mine_Frag/Mine_Big.sf
+/copy:Weapons/Mine_Frag/Mine_Big.sf
+
+#begin Weapons/Mine_Frag/Mine_Medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Mine_Frag/Mine_Medium.png
+
+#begin Weapons/Mine_Frag/Mine_Medium.sf
+/copy:Weapons/Mine_Frag/Mine_Medium.sf
+
+#begin Weapons/Needler/needler_crystal_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Needler/needler_crystal_medium.png
+
+#begin Weapons/Needler/needler_crystal_medium.sf
+/copy:Weapons/Needler/needler_crystal_medium.sf
+
+#begin Weapons/Needler/needler_crystal.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Needler/needler_crystal.png
+
+#begin Weapons/Needler/needler_crystal.sf
+/copy:Weapons/Needler/needler_crystal.sf
+
+#begin Weapons/Plasma_Mine/plasma_mine_normal.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Mine/plasma_mine_normal.png
+
+#begin Weapons/Plasma_Mine/plasma_mine_normal.sf
+/copy:Weapons/Plasma_Mine/plasma_mine_normal.sf
+
+#begin Weapons/Plasma_Pistol/plasma_pistol_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Pistol/plasma_pistol_medium.png
+
+#begin Weapons/Plasma_Pistol/plasma_pistol_medium.sf
+/copy:Weapons/Plasma_Pistol/plasma_pistol_medium.sf
+
+#begin Weapons/Plasma_Pistol/plasma_pistol_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Pistol/plasma_pistol_small.png
+
+#begin Weapons/Plasma_Pistol/plasma_pistol_small.sf
+/copy:Weapons/Plasma_Pistol/plasma_pistol_small.sf
+
+#begin Weapons/Plasma_Rifle/plasma_big_red.sf
+/copy:Weapons/Plasma_Rifle/plasma_big_red.sf
+
+#begin Weapons/Plasma_Rifle/plasma_big.sf
+/copy:Weapons/Plasma_Rifle/plasma_big.sf
+
+#begin Weapons/Plasma_Rifle/plasma_medium_red.sf
+/copy:Weapons/Plasma_Rifle/plasma_medium_red.sf
+
+#begin Weapons/Plasma_Rifle/plasma_medium.sf
+/copy:Weapons/Plasma_Rifle/plasma_medium.sf
+
+#begin Weapons/Plasma_Rifle/plasma_rifle_big_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Rifle/plasma_rifle_big_red.png
+
+#begin Weapons/Plasma_Rifle/plasma_rifle_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Rifle/plasma_rifle_big.png
+
+#begin Weapons/Plasma_Rifle/plasma_rifle_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Rifle/plasma_rifle_red.png
+
+#begin Weapons/Plasma_Rifle/plasma_rifle.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Plasma_Rifle/plasma_rifle.png
+
+#begin Weapons/Repulsor/repulsor_x1.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Repulsor/repulsor_x1.png
+
+#begin Weapons/Repulsor/repulsor_x1.sf
+/copy:Weapons/Repulsor/repulsor_x1.sf
+
+#begin Weapons/Repulsor/repulsor_x2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Repulsor/repulsor_x2.png
+
+#begin Weapons/Repulsor/repulsor_x2.sf
+/copy:Weapons/Repulsor/repulsor_x2.sf
+
+#begin Weapons/Repulsor/repulsor_x3_red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Repulsor/repulsor_x3_red.png
+
+#begin Weapons/Repulsor/repulsor_x3_red.sf
+/copy:Weapons/Repulsor/repulsor_x3_red.sf
+
+#begin Weapons/Repulsor/repulsor_x3.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Repulsor/repulsor_x3.png
+
+#begin Weapons/Repulsor/repulsor_x3.sf
+/copy:Weapons/Repulsor/repulsor_x3.sf
+
+#begin Weapons/Rocket_Launcher/Rocket.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Rocket_Launcher/Rocket.png
+
+#begin Weapons/Rocket_Launcher/Rocket.sf
+/copy:Weapons/Rocket_Launcher/Rocket.sf
+
+#begin Weapons/Shotgun/shotgun_big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Shotgun/shotgun_big.png
+
+#begin Weapons/Shotgun/shotgun_big.sf
+/copy:Weapons/Shotgun/shotgun_big.sf
+
+#begin Weapons/Shotgun/shotgun_large.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Shotgun/shotgun_large.png
+
+#begin Weapons/Shotgun/shotgun_large.sf
+/copy:Weapons/Shotgun/shotgun_large.sf
+
+#begin Weapons/Shotgun/shotgun_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Shotgun/shotgun_medium.png
+
+#begin Weapons/Shotgun/shotgun_medium.sf
+/copy:Weapons/Shotgun/shotgun_medium.sf
+
+#begin Weapons/Shotgun/shotgun_small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Shotgun/shotgun_small.png
+
+#begin Weapons/Shotgun/shotgun_small.sf
+/copy:Weapons/Shotgun/shotgun_small.sf
+
+#begin Weapons/Shotgun/shotgun6050_1.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Weapons/Shotgun/shotgun6050_1.mp3
+
+#begin Weapons/Sniper/Sniper_Round_Big.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sniper/Sniper_Round_Big.png
+
+#begin Weapons/Sniper/Sniper_Round_Big.sf
+/copy:Weapons/Sniper/Sniper_Round_Big.sf
+
+#begin Weapons/Sniper/Sniper_Round_Large.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sniper/Sniper_Round_Large.png
+
+#begin Weapons/Sniper/Sniper_Round_Large.sf
+/copy:Weapons/Sniper/Sniper_Round_Large.sf
+
+#begin Weapons/Sniper/Sniper_Round_Medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sniper/Sniper_Round_Medium.png
+
+#begin Weapons/Sniper/Sniper_Round_Medium.sf
+/copy:Weapons/Sniper/Sniper_Round_Medium.sf
+
+#begin Weapons/Sniper/Sniper_Round_Small.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sniper/Sniper_Round_Small.png
+
+#begin Weapons/Sniper/Sniper_Round_Small.sf
+/copy:Weapons/Sniper/Sniper_Round_Small.sf
+
+#begin Weapons/Sword/Big_Sword_Red.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sword/Big_Sword_Red.png
+
+#begin Weapons/Sword/big_sword_red.sf
+/copy:Weapons/Sword/big_sword_red.sf
+
+#begin Weapons/Sword/Big_Sword.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sword/Big_Sword.png
+
+#begin Weapons/Sword/big_sword.sf
+/copy:Weapons/Sword/big_sword.sf
+
+#begin Weapons/Sword/Normal_Sword.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Sword/Normal_Sword.png
+
+#begin Weapons/Sword/normal_sword.sf
+/copy:Weapons/Sword/normal_sword.sf
+
+#begin Audio/Props/drops/damage_boost.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/damage_boost.mp3
+
+#begin Audio/Props/drops/overshield.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/overshield.mp3
+
+#begin Audio/Props/drops/speed_boost.mp3
+/importer:Mp3Importer
+/processor:SoundEffectProcessor
+/processorParam:Quality=Best
+/build:Audio/Props/drops/speed_boost.mp3
+
+#begin FX/Explosion/Melee/Melee_Aura.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:FX/Explosion/Melee/Melee_Aura.png
+
+#begin FX/Explosion/Melee/Melee_Aura.sf
+/copy:FX/Explosion/Melee/Melee_Aura.sf
+
+#begin Props/Damage_Boost/Damage_Boost.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Damage_Boost/Damage_Boost.png
+
+#begin Props/Damage_Boost/Damage_Boost.sf
+/copy:Props/Damage_Boost/Damage_Boost.sf
+
+#begin Props/Overshield/Overshield_Drop.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Overshield/Overshield_Drop.png
+
+#begin Props/Overshield/Overshield_Drop.sf
+/copy:Props/Overshield/Overshield_Drop.sf
+
+#begin Props/Speed_Boost/Speed_Boost.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Props/Speed_Boost/Speed_Boost.png
+
+#begin Props/Speed_Boost/Speed_Boost.sf
+/copy:Props/Speed_Boost/Speed_Boost.sf
+
+#begin Weapons/Guardian/Guardian_Primary.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/Guardian_Primary.png
+
+#begin Weapons/Guardian/Guardian_Primary.sf
+/copy:Weapons/Guardian/Guardian_Primary.sf
+
+#begin Weapons/Guardian/Guardian_Secondary.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/Guardian_Secondary.png
+
+#begin Weapons/Guardian/Guardian_Secondary.sf
+/copy:Weapons/Guardian/Guardian_Secondary.sf
+
+#begin Weapons/Guardian/Guardian_Tertiary.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/Guardian_Tertiary.png
+
+#begin Weapons/Guardian/Guardian_Tertiary.sf
+/copy:Weapons/Guardian/Guardian_Tertiary.sf
+
+#begin Weapons/Guardian/Plasma_Guardian_Simple.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guardian/Plasma_Guardian_Simple.png
+
+#begin Weapons/Melee/Slash.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Melee/Slash.png
+
+#begin Weapons/Melee/Slash.sf
+/copy:Weapons/Melee/Slash.sf
+
+#begin Characters/Guilty_Spark/Guilty_Spark.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Guilty_Spark/Guilty_Spark.png
+
+#begin Characters/Guilty_Spark/Guilty_Spark.sf
+/copy:Characters/Guilty_Spark/Guilty_Spark.sf
+
+#begin Weapons/Guilty_Spark/Guardian_Primary.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guilty_Spark/Guardian_Primary.png
+
+#begin Weapons/Guilty_Spark/Guardian_Primary.sf
+/copy:Weapons/Guilty_Spark/Guardian_Primary.sf
+
+#begin Weapons/Guilty_Spark/plasma_orange_alt_medium.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Weapons/Guilty_Spark/plasma_orange_alt_medium.png
+
+#begin Weapons/Guilty_Spark/plasma_orange_alt_medium.sf
+/copy:Weapons/Guilty_Spark/plasma_orange_alt_medium.sf
+
+#begin Characters/Boss/guardian_boss_glitched.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Boss/guardian_boss_glitched.png
+
+#begin Characters/Boss/guardian_boss_glitched.sf
+/copy:Characters/Boss/guardian_boss_glitched.sf
+
+#begin Characters/Boss/guardian_mega_boss_glitched.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255, 0, 255, 255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Characters/Boss/guardian_mega_boss_glitched.png
+
+#begin Characters/Boss/guardian_mega_boss_glitched.sf
+/copy:Characters/Boss/guardian_mega_boss_glitched.sf
+

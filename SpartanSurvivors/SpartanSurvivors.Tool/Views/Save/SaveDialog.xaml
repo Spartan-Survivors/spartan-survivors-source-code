@@ -1,0 +1,54 @@
+﻿<Window x:Class="SpartanSurvivors.Tool.Views.SaveDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+        xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Style="{StaticResource CustomWindowStyle}"
+        Title="Save data" Height="236" Width="300"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="Rank" />
+                <ComboBox Grid.Column="1" x:Name="RankComboBox" 
+                          IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                          ItemsSource="{Binding Ranks}"
+                          DisplayMemberPath="Name"
+                          IsSynchronizedWithCurrentItem="True"
+                          SelectedValue="{Binding Data.RankLevel}" />
+            </Grid>
+
+            <controls:LabelNumberBox Label="Rank XP" Margin="0,0,0,12" Text="{Binding Data.RankXP, UpdateSourceTrigger=PropertyChanged}" />
+            <controls:LabelNumberBox Label="Upgrade Point" Margin="0,0,0,12" Text="{Binding Data.SpartanPoint, UpdateSourceTrigger=PropertyChanged}" />
+            <controls:LabelNumberBox Label="Upgrade Point Total" Margin="0,0,0,12" Text="{Binding Data.SpartanPointTotal, UpdateSourceTrigger=PropertyChanged}" />
+            <controls:LabelNumberBox Label="Volume" Margin="0,0,0,12" Text="{Binding Data.Volume, UpdateSourceTrigger=PropertyChanged}" />
+        </StackPanel>
+
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                        HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Save" Width="64" Margin="12,0" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Cancel" Width="64" IsCancel="True" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,25 @@
+.pausePartial {
+    border-radius: var(--radius-l);
+    padding: var(--space-xxl);
+    background: var(--background-90);
+}
+
+.topBar, .bottomBar {
+    height: 3px;
+    background-color: var(--primary);
+    z-index: 999;
+}
+
+.topBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.bottomBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}

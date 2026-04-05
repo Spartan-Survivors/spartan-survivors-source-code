@@ -1,0 +1,34 @@
+.UI {
+    background-color: #191B1F;
+    padding: 100px;
+}
+
+.section {
+    margin: 100px 0;
+}
+
+.flex {
+    display: flex;
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grid4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.grid7 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 24px;
+}
+
+.alignItemsCenter {
+    align-items: center;
+}

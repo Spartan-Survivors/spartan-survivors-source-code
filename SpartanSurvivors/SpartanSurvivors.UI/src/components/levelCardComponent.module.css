@@ -1,0 +1,66 @@
+.levelCardWrapper {
+    height: 100%;
+    aspect-ratio: 50/57;
+	position: relative;
+    max-height: 550px;
+}
+
+.levelCard {
+    position: absolute;
+	top: 0.625rem; bottom: 0.625rem; left: 1.875rem; right: 1.875rem;
+
+    background-color: var(--background-90);
+    padding: var(--space-xl);
+
+    margin-left: var(--space-m);
+    margin-right: var(--space-m);
+    border-radius: var(--radius-l);
+
+    z-index: 5;
+
+    display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 100%;
+}
+
+.levelCard img {
+    width: 100%;
+}
+
+.levelCardLockedImg {
+    filter: grayscale(1);
+}
+
+.levelCardDesc {
+    color: var(--text-primary) !important;
+}
+
+.levelCardBtn {
+    background-color: var(--ui-primary-light);
+}
+
+.difficulties {
+    display: flex;
+    gap: var(--space);
+    background-color: var(--background-90);
+    padding: var(--space-m);
+    border-radius: var(--radius);
+
+    position: absolute;
+    top: calc(var(--space-m) + var(--space-xl));
+    right: calc(var(--space-m) + var(--space-xl));
+}
+    .difficulties > img {
+        width: 1.25rem;
+    }
+
+@media only screen and (max-width: 600px) {
+
+    .levelCardWrapper {
+        width: 100%;
+        height: auto;
+        padding-top: 0;
+        max-width: 550px;
+    }
+
+}

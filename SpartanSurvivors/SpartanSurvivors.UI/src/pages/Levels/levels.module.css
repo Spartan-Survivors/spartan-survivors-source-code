@@ -1,0 +1,165 @@
+
+.menuWrapper {
+    left: 0;
+    right: 0;
+    height: 100%;
+}
+
+.menu {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+    .menuContent {
+        height: 94%;
+        width: 100%;
+        top: 50%;
+        max-height: 550px;
+    }
+
+    .menuFrame {
+        height: 89%;
+        aspect-ratio: 50/57;
+    
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        max-height: 550px;
+    }
+
+    .menuFrameTopLeft, .menuFrameTopRight, .menuFrameBottomLeft, .menuFrameBottomRight {
+        transition: all 0.2s ease-out;
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .menuFrameTopLeft {
+        position: absolute;
+        left: calc(-0.5 * var(--space-xl));
+        top: calc(-1.1 * var(--space-xl));
+        border-top: 3px solid var(--ui-secondary-light);
+        border-left: 3px solid var(--ui-secondary-light);
+        border-top-left-radius: var(--radius-xl);
+    }
+
+    .menuFrameTopRight {
+        position: absolute;
+        right: calc(-0.5 * var(--space-xl));
+        top: calc(-1.1 * var(--space-xl));
+        border-top: 3px solid var(--ui-secondary-light);
+        border-right: 3px solid var(--ui-secondary-light);
+        border-top-right-radius: var(--radius-xl);
+    }
+
+    .menuFrameBottomLeft {
+        position: absolute;
+        left: calc(-0.5 * var(--space-xl));
+        bottom: calc(-1.1 * var(--space-xl));
+        border-bottom: 3px solid var(--ui-secondary-light);
+        border-left: 3px solid var(--ui-secondary-light);
+        border-bottom-left-radius: var(--radius-xl);
+    }
+
+    .menuFrameBottomRight {
+        position: absolute;
+        right: calc(-0.5 * var(--space-xl));
+        bottom: calc(-1.1 * var(--space-xl));
+        border-bottom: 3px solid var(--ui-secondary-light);
+        border-right: 3px solid var(--ui-secondary-light);
+        border-bottom-right-radius: var(--radius-xl);
+    }
+
+    .menuFrameTopLeftActive, .menuFrameTopRightActive, .menuFrameBottomLeftActive, .menuFrameBottomRightActive {
+        transition: all 0.2s ease-out;
+        border-color: var(--primary);
+        filter: drop-shadow(0px 0px 10px var(--primary-70));
+    }
+
+    .menuFrameTopLeftActive {
+        left: 1.3rem;
+        top: calc(-1* 0.5rem);
+    }
+
+    .menuFrameTopRightActive {
+        right: 1.3rem;
+        top: calc(-1* 0.5rem);
+    }
+
+    .menuFrameBottomLeftActive {
+        left: 1.3rem;
+        bottom: calc(-1* 0.5rem);
+    }
+
+    .menuFrameBottomRightActive {
+        right: 1.3rem;
+        bottom: calc(-1* 0.5rem);
+    }
+
+.flickingPagination {
+    bottom: -30px !important;
+    position: fixed !important;
+}
+
+.menuContent > div {
+    height: 100%;
+}
+
+.menuContent > div > div {
+    height: 100%;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+    .menuFrame {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        max-width: 550px;
+    }
+
+    .menuFrameTopLeft {
+        left: calc(0.7 * var(--space-xl));
+        top: calc(-1.1 * var(--space-xl));
+    }
+
+    .menuFrameTopRight {
+        right: calc(0.7 * var(--space-xl));
+        top: calc(-1.1 * var(--space-xl));
+    }
+
+    .menuFrameBottomLeft {
+        left: calc(0.7 * var(--space-xl));
+        bottom: calc(-1.1 * var(--space-xl));
+    }
+
+    .menuFrameBottomRight {
+        right: calc(0.7 * var(--space-xl));
+        bottom: calc(-1.1 * var(--space-xl));
+    }
+
+    .menuFrameTopLeftActive {
+        left: 1.6rem;
+        top: calc(-1* 0.3rem);
+    }
+
+    .menuFrameTopRightActive {
+        right: 1.6rem;
+        top: calc(-1* 0.3rem);
+    }
+
+    .menuFrameBottomLeftActive {
+        left: 1.6rem;
+        bottom: calc(-1* 0.3rem);
+    }
+
+    .menuFrameBottomRightActive {
+        right: 1.6rem;
+        bottom: calc(-1* 0.3rem);
+    }
+}

@@ -1,0 +1,384 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.WeaponDialogNew"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:weapons="clr-namespace:SpartanSurvivors.Tool.Views.Weapons"
+             xmlns:conv="clr-namespace:SpartanSurvivors.Tool.Converters"
+             xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="1000">
+
+    <UserControl.InputBindings>
+        <KeyBinding Key="P" Modifiers="Ctrl" Command="{Binding PauseCommand}" />
+        <KeyBinding Key="Q" Modifiers="Ctrl" Command="{Binding ReloadCommand}" />
+    </UserControl.InputBindings>
+
+    <UserControl.Resources>
+        <conv:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+        <conv:IntToVisibilityConverter x:Key="IntToVisibilityConverterToZero" CompareTo="0" />
+        <conv:IntToVisibilityConverter x:Key="IntToVisibilityConverterToOne" CompareTo="1" />
+        <conv:IntToVisibilityConverter x:Key="IntToVisibilityConverterToTwo" CompareTo="2" />
+        <conv:IntToBoolConverter x:Key="IntToBoolConverterToZero" CompareTo="0" />
+        <conv:IntToBoolConverter x:Key="IntToBoolConverterToOne" CompareTo="1" />
+        <conv:IntToBoolConverter x:Key="IntToBoolConverterToTwo" CompareTo="2" />
+        <conv:IntSuperiorToVisibilityConverter x:Key="IntSuperiorToVisibilityConverterToOne" CompareTo="1" />
+        <conv:IntSuperiorToBoolConverter x:Key="IntSuperiorToBoolConverterToOne" CompareTo="1" />
+    </UserControl.Resources>
+    
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="LayoutGrid" Grid.Row="0">
+            <Grid Margin="0,0,10,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition x:Name="LayoutGridColPreview" Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Column="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,12">
+                        <RadioButton Click="OnMonoPreview_Button_Click" 
+                                     IsChecked="{Binding CurrentMonoViewports, Converter={StaticResource IntToBoolConverterToZero}}" Margin="0,0,24,0">Preview</RadioButton>
+                        <RadioButton Click="OnMonoSprite_Button_Click" 
+                                     IsChecked="{Binding CurrentMonoViewports, Converter={StaticResource IntToBoolConverterToOne}}" Margin="0,0,24,0">Sprite</RadioButton>
+                        <Grid Visibility="{Binding Weapon.Type, Converter={StaticResource IntToVisibilityConverterToZero}}">
+                            <RadioButton Click="OnMonoExplosion_Button_Click" 
+                                         IsChecked="{Binding CurrentMonoViewports, Converter={StaticResource IntToBoolConverterToTwo}}" Margin="0,0,24,0" Visibility="{Binding Weapon.Explosion, Converter={StaticResource BoolToVisibilityConverter}}">Explosion</RadioButton>
+                        </Grid>
+                    </StackPanel>
+
+                    <weapons:WeaponSimulationMono
+                        Visibility="{Binding CurrentMonoViewports, Converter={StaticResource IntToVisibilityConverterToZero}}"
+                        Grid.Row="1"
+                        x:Name="WeaponSimulationMono"
+                        Weapon="{Binding Weapon, UpdateSourceTrigger=PropertyChanged}" />
+                    <controls:SpriteViewerMono
+                        Visibility="{Binding CurrentMonoViewports, Converter={StaticResource IntToVisibilityConverterToOne}}"
+                        Grid.Row="1"
+                        Sprite="{Binding Weapon.EffectSprite}"
+                        Anim="anim"
+                        HitBoxes="{Binding HitBoxes}" />
+                    <controls:SpriteViewerMono 
+                        Visibility="{Binding CurrentMonoViewports, Converter={StaticResource IntToVisibilityConverterToTwo}}"
+                        Grid.Row="1"
+                        Sprite="{Binding Weapon.ExplosionSprite}"
+                        HitBoxes="{Binding ExplosionHitBoxes}"
+                        Anim="anim" />
+                </Grid>
+
+                <GridSplitter Grid.Column="1" HorizontalAlignment="Center"
+                      VerticalAlignment="Stretch"
+                      Margin="10,0"
+                      ShowsPreview="True" 
+                      DragCompleted="GridSplitter_DragCompleted"
+                      Width="2" />
+
+                <TabControl Grid.Column="2">
+                    <TabItem Header="General">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelTextBox Label="Name" Margin="0,0,0,12" Text="{Binding Weapon.Name}" />
+                                <controls:LabelTextBox Label="ID" Margin="0,0,0,12" Text="{Binding Weapon.StringId}" IsReadOnly="True" />
+                                <StackPanel Grid.Column="1" Margin="0,0,0,12">
+                                    <TextBlock Text="Description" Margin="0,0,0,12" />
+                                    <TextBox
+                                        Text="{Binding Weapon.Description}"
+                                        Height="50"
+                                        TextWrapping="Wrap"
+                                        AcceptsReturn="True"
+                                        VerticalScrollBarVisibility="Auto" />
+                                </StackPanel>
+                                <controls:LabelFileSelector Label="Icon" Text="{Binding Weapon.Sprite}" Margin="0,0,0,12" Extension="png|*.png" />
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding Weapon.EffectSprite}" AllowPNG="True" />
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Evolution" ToolTip="The next evolution of this weapon" />
+                                    <ComboBox Grid.Column="1" x:Name="EvolutionComboBox" 
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              SelectedValue="{Binding Weapon.EvolutionWeaponId, UpdateSourceTrigger=PropertyChanged}" 
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding Weapons}">
+                                        <ComboBox.Resources>
+                                            <Style BasedOn="{StaticResource {x:Type ComboBoxItem}}" TargetType="{x:Type ComboBoxItem}">
+                                                <Setter Property="Background" Value="{StaticResource ListBox.Static.Background}"></Setter>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding FirstLevel}" Value="True">
+                                                        <Setter Property="Background" Value="{StaticResource ListView.GridView.Grip.Background}"></Setter>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </ComboBox.Resources>
+                                    </ComboBox>
+                                </Grid>
+
+                                <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,20" />
+
+                                <controls:LabelNumberBox Label="Activation interval" Margin="0,0,0,12" Text="{Binding Weapon.ReloadDelay}" Unit="ms" />
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Type" />
+                                    <ComboBox Grid.Column="1" x:Name="TypeTextBox" 
+                                              SelectedValue="{Binding Weapon.Type}"
+                                              SelectedValuePath="Tag">
+                                        <ComboBoxItem Content="Projectile" Tag="0" />
+                                        <ComboBoxItem Content="Area" Tag="1" />
+                                    </ComboBox>
+                                </Grid>
+
+                                <GroupBox Header="Physical Properties" Margin="0,0,0,20">
+                                    <StackPanel Margin="12">
+                                        <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding Weapon.HitboxX}" HitboxY="{Binding Weapon.HitboxY}" HitboxChanged="onHitBox_TextBox_TextChanged" />
+                                        <controls:LabelNumberBox Label="Knockback" Margin="0,0,0,12" Text="{Binding Weapon.Knockback}" />
+                                        <controls:LabelNumberBox Label="Lifespan" Text="{Binding Weapon.Lifespan}" Unit="ms" />
+
+                                        <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,20" />
+
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <controls:LabelCheckBox Grid.Column="0" Label="Damage on collision" ToolTip="Damage on collision with an entity" 
+                                                                    IsChecked="{Binding Weapon.DamageOnCollision}" Margin="0,0,0,12" />
+                                            <controls:LabelCheckBox Grid.Column="1" Label="Block incoming projectiles"
+                                                                    IsChecked="{Binding Weapon.DestroyOtherProjectiles}" Margin="0,0,0,12" />
+                                            <controls:LabelCheckBox Grid.Column="2" Label="Explosion" ToolTip="Explosion at collision or at lifespan" 
+                                                                    Visibility="{Binding Weapon.Type, Converter={StaticResource IntToVisibilityConverterToZero}}"
+                                                                    IsChecked="{Binding Weapon.Explosion}" Margin="0,0,0,12" IsCheckedChanged="OnExplosion_CheckBox_Checked" />
+                                        </Grid>
+
+                                        <Grid Visibility="{Binding Weapon.Type, Converter={StaticResource IntToVisibilityConverterToZero}}">
+                                            <GroupBox x:Name="GroupBoxExplosion" Visibility="{Binding Weapon.Explosion, Converter={StaticResource BoolToVisibilityConverter}}" Header="Explosion">
+                                                <StackPanel Margin="12">
+                                                    <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding Weapon.ExplosionHitboxX}" HitboxY="{Binding Weapon.ExplosionHitboxY}" HitboxChanged="onHitBoxExplosion_TextBox_TextChanged" />
+                                                    <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding Weapon.ExplosionSprite}" />
+                                                    <controls:LabelAudioSelector Label="Audio" Margin="0,0,0,12" Text="{Binding Weapon.ExplosionSound}" />
+                                                    <controls:LabelCheckBox Label="Explosion on piercing" Margin="0,0,0,12" IsChecked="{Binding Weapon.ExplosionOnPiercing}" />
+                                                    <GroupBox x:Name="GroupBoxExplosionOnPiercing" Visibility="{Binding Weapon.ExplosionOnPiercing, Converter={StaticResource BoolToVisibilityConverter}}" Header="Explosion On Piercing">
+                                                        <StackPanel Margin="12">
+                                                            <controls:LabelNumberBox Label="Delay between occurrence" Text="{Binding Weapon.ExplosionOnPiercingDelay}" Unit="ms" />
+                                                        </StackPanel>
+                                                    </GroupBox>
+                                                    <controls:LabelCheckBox Label="Hide crater after Explosion" IsChecked="{Binding Weapon.HideExplosionCrater}" />
+                                                </StackPanel>
+                                            </GroupBox>
+                                        </Grid>
+                                    </StackPanel>
+                                </GroupBox>
+
+                                <GroupBox x:Name="GroupBoxProjectile" Visibility="{Binding Weapon.Type, Converter={StaticResource IntToVisibilityConverterToZero}}" Header="Projectile">
+                                    <StackPanel Margin="12">
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Trajectory" ToolTip="Trajectory" />
+                                            <ComboBox Grid.Column="1" x:Name="ProjectileTrajectoryTypeTextBox"
+                                                      SelectedValuePath="Tag"
+                                                      SelectedValue="{Binding Weapon.ProjectileTrajectoryType}"
+                                                      SelectionChanged="OnProjectileTrajectory_ComboBox_SelectionChanged">
+                                                <ComboBoxItem Content="Straight" Tag="0" />
+                                                <ComboBoxItem Content="Curve" Tag="1" />
+                                            </ComboBox>
+                                        </Grid>
+
+                                        <Grid Visibility="{Binding Weapon.ProjectileTrajectoryType, Converter={StaticResource IntToVisibilityConverterToOne}}">
+                                            <GroupBox x:Name="GroupBoxProjectileTrajectory" Header="Curve" Margin="0,0,0,12">
+                                                <StackPanel Margin="12">
+                                                    <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="*" />
+                                                            <ColumnDefinition Width="*" />
+                                                        </Grid.ColumnDefinitions>
+
+                                                        <TextBlock Grid.Column="0" Text="Direction" />
+                                                        <ComboBox Grid.Column="1" x:Name="ProjectileCurveBehaviorTypeTextBox" 
+                                                                  SelectedValuePath="Tag"
+                                                                  SelectedValue="{Binding Weapon.ProjectileBehaviorType}">
+                                                            <ComboBoxItem Content="Player’s aiming" Tag="3" />
+                                                            <ComboBoxItem Content="Player’s aiming alternative" Tag="4" />
+                                                        </ComboBox>
+                                                    </Grid>
+                                                    <controls:LabelHitboxInput Label="Bending point" HitboxX="{Binding Weapon.ProjectileCurveAngleX}" HitboxY="{Binding Weapon.ProjectileCurveAngleY}" />
+                                                </StackPanel>
+                                            </GroupBox>
+                                            <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,20" />
+                                        </Grid>
+
+                                        <Grid x:Name="ProjectileBehaviorTypeContainer" Visibility="{Binding Weapon.ProjectileTrajectoryType, Converter={StaticResource IntToVisibilityConverterToZero}}" VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Direction" ToolTip="Direction" />
+                                            <ComboBox Grid.Column="1" x:Name="ProjectileBehaviorTypeTextBox" 
+                                                      SelectedValuePath="Tag"
+                                                      SelectedValue="{Binding Weapon.ProjectileBehaviorType}">
+                                                <ComboBoxItem Content="Random direction" Tag="0" />
+                                                <ComboBoxItem Content="Random opponent" Tag="1" />
+                                                <ComboBoxItem Content="Closest opponent" Tag="2" />
+                                                <ComboBoxItem Content="Player’s AIM" Tag="3" />
+                                            </ComboBox>
+                                        </Grid>
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Projection type" />
+                                            <ComboBox Grid.Column="1" x:Name="ProjectionTypeTypeTextBox"
+                                                      SelectedValuePath="Tag"
+                                                      SelectedValue="{Binding Weapon.ProjectileType}"
+                                                      SelectionChanged="OnProjectionType_ComboBox_SelectionChanged">
+                                                <ComboBoxItem Content="Single" Tag="0" />
+                                                <ComboBoxItem Content="Burst" Tag="1" />
+                                            </ComboBox>
+                                        </Grid>
+
+                                        <StackPanel x:Name="BurstGroup" Visibility="Collapsed" d:Visibility="Visible" Orientation="Vertical">
+                                            <controls:LabelNumberBox Label="Number of burst" Margin="0,0,0,12" Text="{Binding Weapon.NumberOfBurst}" />
+                                            <controls:LabelNumberBox Label="Delay between burst" Margin="0,0,0,12" Text="{Binding Weapon.DelayBetweenBurst}" Unit="ms" />
+                                            <controls:LabelCheckBox Label="Emit Audio once per burst" ToolTip="Play the sound only once per burst and not per projectile" 
+                                                                    IsChecked="{Binding Weapon.SoundOncePerBurst}" Margin="0,0,0,12" />
+                                        </StackPanel>
+
+                                        <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,0,0,20" />
+
+                                        <controls:LabelNumberBox Label="Number of projectile" Margin="0,0,0,12" Text="{Binding Weapon.NumberOfProjectile}" />
+                                        <controls:LabelNumberBox Label="Damage" Margin="0,0,0,12" Text="{Binding Weapon.Damage}" />
+                                        <controls:LabelNumberBox Label="Delay between projectiles" Margin="0,0,0,12" Text="{Binding Weapon.DelayBetweenProjectiles}" Unit="ms" />
+                                        <controls:LabelNumberBox Label="Velocity" Margin="0,0,0,12" Text="{Binding Weapon.Speed}" Unit="wu" />
+                                        <controls:LabelNumberBox Label="Pierce" Margin="0,0,0,12" Text="{Binding Weapon.Pierce}" />
+                                        <controls:LabelNumberBox Label="Spreading cone" ToolTip="Spread in degree, 0 for no spread" Margin="0,0,0,12" Text="{Binding Weapon.Spread}" Unit="deg" />
+
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Spread distribution" />
+                                            <ComboBox Grid.Column="1" x:Name="SpreadDistributionTextBox" 
+                                                      SelectedValue="{Binding Weapon.SpreadDistribution}"
+                                                      SelectedValuePath="Tag">
+                                                <ComboBoxItem Content="Random" Tag="0" />
+                                                <ComboBoxItem Content="Equal distribution" Tag="1" IsEnabled="{Binding Weapon.NumberOfProjectile, Converter={StaticResource IntSuperiorToBoolConverterToOne}}" />
+                                            </ComboBox>
+                                        </Grid>
+
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Distribution order"/>
+                                            <ComboBox Grid.Column="1" x:Name="SpreadDistributionPositionTextBox" 
+                                                      SelectedValue="{Binding Weapon.SpreadDistributionPosition}"
+                                                      SelectedValuePath="Tag"
+                                                      IsEnabled="{Binding Weapon.NumberOfProjectile, Converter={StaticResource IntSuperiorToBoolConverterToOne}}">
+                                                <ComboBoxItem Content="Top" Tag="0" />
+                                                <ComboBoxItem Content="Middle" Tag="1" />
+                                                <ComboBoxItem Content="Bottom" Tag="2" />
+                                            </ComboBox>
+                                        </Grid>
+
+                                        <controls:LabelCheckBox Margin="0,0,0,12" Label="Distribution behavior 2" 
+                                                                ToolTip="A different behavior for the spread distribution, tends to prioritize the first shot in the direction of the player." IsChecked="{Binding Weapon.SpreadBehavior2}" />
+                                    </StackPanel>
+                                </GroupBox>
+
+                                <GroupBox x:Name="GroupBoxArea" Visibility="{Binding Weapon.Type, Converter={StaticResource IntToVisibilityConverterToOne}}" Header="Area">
+                                    <StackPanel Margin="12">
+                                        <controls:LabelNumberBox Label="Damage" Margin="0,0,0,12" Text="{Binding Weapon.Damage}" />
+                                        <controls:LabelHitboxInput Label="Offset" HitboxX="{Binding Weapon.OffsetX}" HitboxY="{Binding Weapon.OffsetY}" Margin="0,0,0,12" />
+
+                                        <controls:LabelCheckBox Label="Oriented" ToolTip="Add an offset in the direction of the entity who attack. For exemple, if look at right, the area is offset to the right from the center of the entity."
+                                                                IsChecked="{Binding Weapon.OrientedFromEntityDirection}" Margin="0,0,0,12" />
+                                        <controls:LabelCheckBox Label="Follow entity position" ToolTip="The area move with the entity emitter, not at a fixed position at spawn. The emitter rotation (direction it look) is also applied."
+                                                                IsChecked="{Binding Weapon.AreaFollowEntityPosition}" Margin="0,0,0,12" />
+                                        <controls:LabelCheckBox Label="Independent sprite lifespan" ToolTip="Sprite lifespan is independent of lifespan. If the box is checked, it means that the hitbox will exist for the defined lifetime. But the animation will stop when it is finished, regardless of the duration of the hitbox."
+                                                                IsChecked="{Binding Weapon.IndependentSpriteLifespan}" Margin="0,0,0,12" />
+                                    </StackPanel>
+                                </GroupBox>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </TabItem>
+
+                    <TabItem Header="Flags">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelCheckBox Label="First level weapon" ToolTip="Is this weapon a first level weapon, not an evolution of an existing one ?" 
+                                                        IsChecked="{Binding Weapon.FirstLevel}" Margin="0,0,0,12" />
+                                <controls:LabelCheckBox Label="Hit sprite disable" ToolTip="If checked, no sprite appear when the weapon hit an entity." 
+                                                        IsChecked="{Binding Weapon.IsHitSpriteDisable}" Margin="0,0,0,12" />
+                                <controls:LabelCheckBox Label="Is on top of everything" ToolTip="A high z-index is used to render the sprite. Above all other assets. By default (unchecked) it is behind the player." 
+                                                        IsChecked="{Binding Weapon.IsOnTopOfEverything}" Margin="0,0,0,12" />
+                                <controls:LabelCheckBox Label="Emit audio once per activation" 
+                                                        IsChecked="{Binding Weapon.IsAudioOncePerActivation}" Margin="0,0,0,12" />
+                                <controls:LabelCheckBox Label="Is human" 
+                                                        IsChecked="{Binding Weapon.IsHuman}" Margin="0,0,0,12" />
+                                <controls:LabelCheckBox Label="Is covenant" 
+                                                        IsChecked="{Binding Weapon.IsCovenant}" Margin="0,0,0,12" />
+                            </StackPanel>
+                        </ScrollViewer>
+                    </TabItem>
+
+                    <TabItem Header="Audio">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <StackPanel x:Name="SoundsInputList" Orientation="Vertical"></StackPanel>
+                                <Button Click="OnAddSound_Click_Button">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="pack://application:,,,/Resources/Icons/Add/Add_grey_8x_16x.png" />
+                                        <TextBlock Text="Add sound" />
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </TabItem>
+                </TabControl>
+            </Grid>
+        </Grid>
+
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                        HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Ok" Width="64" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Save &amp; Continue" Margin="12,0" Click="OnSaveAndContinue_Button_Click" />
+                <Button Content="Cancel" Width="64" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

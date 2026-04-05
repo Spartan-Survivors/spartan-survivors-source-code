@@ -1,0 +1,100 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <Configurations>Debug;Release;Debug Dev;Release without mgcb</Configurations>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release without mgcb|AnyCPU'">
+    <DefineConstants>$(DefineConstants);TOOLKIT</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Dev|AnyCPU'">
+    <DefineConstants>$(DefineConstants);TOOLKIT</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Resources\Icons\Build\**" />
+    <EmbeddedResource Remove="Resources\Icons\Build\**" />
+    <None Remove="Resources\Icons\Build\**" />
+    <Page Remove="Resources\Icons\Build\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Icons\Add\Add_grey_8x_16x.png" />
+    <None Remove="Resources\Icons\Audio\AudioMute_16x.png" />
+    <None Remove="Resources\Icons\Audio\AudioPlayback_16x.png" />
+    <None Remove="Resources\Icons\Close\Close_red_16x.png" />
+    <None Remove="Resources\Icons\Edit\Edit_grey_16x.png" />
+    <None Remove="Resources\Icons\FolderOpened\FolderOpened_16x.png" />
+    <None Remove="Resources\Icons\Refresh\Refresh_16x.png" />
+    <None Remove="Resources\Icons\Run\Run_16x.png" />
+    <None Remove="Resources\Icons\Save\Save_16x.png" />
+    <None Remove="Resources\Icons\Settings\Settings_16x.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Catel.MVVM" Version="6.0.7" />
+    <PackageReference Include="Dirkster.AvalonDock.Themes.VS2013" Version="4.72.1" />
+    <PackageReference Include="Dirkster.MRULib" Version="1.3.0" />
+    <PackageReference Include="DotNetKit.Wpf.AutoCompleteComboBox" Version="1.6.0" />
+    <PackageReference Include="DotNetProjects.Extended.Wpf.Toolkit" Version="5.0.129" />
+    <PackageReference Include="gong-wpf-dragdrop" Version="4.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="nkast.Kni.Platform.WinForms.DX11" Version="4.2.9001" />
+    <PackageReference Include="PixiEditor.ColorPicker" Version="3.4.2" />
+    <PackageReference Include="SharpDX.Direct3D9" Version="4.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BathrobeCore\BathrobeCore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Icons\Add\Add_grey_8x_16x.png" />
+    <Resource Include="Resources\Icons\Audio\AudioMute_16x.png" />
+    <Resource Include="Resources\Icons\Audio\AudioPlayback_16x.png" />
+    <Resource Include="Resources\Icons\Close\Close_red_16x.png" />
+    <Resource Include="Resources\Icons\Edit\Edit_grey_16x.png" />
+    <Resource Include="Resources\Icons\FolderOpened\FolderOpened_16x.png" />
+    <Resource Include="Resources\Icons\Refresh\Refresh_16x.png" />
+    <Resource Include="Resources\Icons\Run\Run_16x.png" />
+    <Resource Include="Resources\Icons\Save\Save_16x.png" />
+    <Resource Include="Resources\Icons\Settings\Settings_16x.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Content\EntityIcon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Exec Command="rd /s /q &quot;$(TargetDir)de&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)es&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)fr&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)it&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)ja&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)ko&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)ru&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)zh-Hans&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)zh-Hant&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)ca-ES&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)cs-CZ&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)hu&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)nl-BE&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)pl&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)pt&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)ro&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)sv&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)nl&quot;&#xD;&#xA;rd /s /q &quot;$(TargetDir)tr&quot;" />
+  </Target>
+
+  <Import Project="..\SpartanSurvivors.Shared\SpartanSurvivors.Shared.projitems" Label="Shared" />
+
+</Project>

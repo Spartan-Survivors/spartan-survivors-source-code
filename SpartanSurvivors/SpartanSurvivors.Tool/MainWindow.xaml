@@ -1,0 +1,158 @@
+﻿<Window x:Class="SpartanSurvivors.Tool.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SpartanSurvivors.Tool"
+        xmlns:views="clr-namespace:SpartanSurvivors.Tool.Views"
+        xmlns:conv="clr-namespace:SpartanSurvivors.Tool.Converters"
+        xmlns:convmru="clr-namespace:MRULib.Converters;assembly=MRULib"
+        xmlns:ctrl="clr-namespace:MRULib.Controls;assembly=MRULib"
+        mc:Ignorable="d"
+        Style="{StaticResource CustomWindowStyle}"
+        Title="{Binding Title}"
+        WindowStartupLocation="CenterScreen"
+        Height="450"
+        Width="800"
+        Loaded="MainWindow_OnLoaded"
+        Closing="MainWindow_OnClosing"
+        d:DataContext="{d:DesignInstance local:MainWindowViewModel, IsDesignTimeCreatable=False}">
+
+    <Window.DataContext>
+        <local:MainWindowViewModel />
+    </Window.DataContext>
+
+    <Window.InputBindings>
+        <KeyBinding Key="S" Modifiers="Ctrl" Command="{Binding SaveCommand}" />
+        <KeyBinding Key="R" Modifiers="Ctrl" Command="{Binding RunCommand}" />
+        <KeyBinding Key="OemComma" Modifiers="Ctrl" Command="{Binding OpenGameSettingsCommand}" />
+    </Window.InputBindings>
+
+    <Window.Resources>
+        <conv:IsNullToBoolConverter x:Key="IsNullToBoolConverter" />
+        <conv:NullToVisibilityConverter x:Key="NullToVisibilityConverter" />
+        <conv:IsNullToVisibilityConverter x:Key="IsNullToVisibilityConverter" />
+        <convmru:ZeroToVisibilityConverter x:Key="zeroToVisibilityConverter" />
+        <ctrl:BindingProxy x:Key="AppDataContextProxy" Data="{Binding}" />
+    </Window.Resources>
+
+    <DockPanel LastChildFill="True">
+        <Menu DockPanel.Dock="Top"
+              xmlns:scm="clr-namespace:System.ComponentModel;assembly=WindowsBase"
+              xmlns:dat="clr-namespace:System.Windows.Data;assembly=PresentationFramework">
+            <Menu.Resources>
+                <CollectionViewSource Source="{Binding MRUFileList.Entries}" x:Key="LastUpdateViewEntries"
+                                      IsLiveGroupingRequested="True"
+                                      IsLiveSortingRequested="True"
+                                      >
+                    <CollectionViewSource.SortDescriptions>
+                        <!--This will sort items-->
+                        <scm:SortDescription PropertyName="Value.LastUpdate" Direction="Descending"/>
+                    </CollectionViewSource.SortDescriptions>
+                </CollectionViewSource>
+            </Menu.Resources>
+
+            <MenuItem Header="_File">
+                <MenuItem Header="_New" Command="{Binding NewCommand}" />
+                <MenuItem Header="_Open..." Command="{Binding OpenCommand}" />
+                <MenuItem ItemsSource="{Binding Source={StaticResource LastUpdateViewEntries}}"
+                          Header="Recent Files"
+                          Visibility="{Binding Path=MRUFileList.Entries.Count, Mode=OneWay, Converter={StaticResource zeroToVisibilityConverter}}">
+                    <MenuItem.ItemContainerStyle>
+                        <Style TargetType="MenuItem" BasedOn="{StaticResource {x:Type MenuItem}}">
+                            <Setter Property="Header" Value="{Binding Value.DisplayPathFileName, Mode=OneWay}" />
+                            <Setter Property="Command" Value="{Binding Path=Data.OpenPathCommand, Source={StaticResource AppDataContextProxy}}" />
+                            <Setter Property="CommandParameter" Value="{Binding Value.PathFileName, Mode=OneWay}" />
+
+                            <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
+                            <Setter Property="ToolTip" Value="{Binding Value.PathFileName}" />
+                        </Style>
+                    </MenuItem.ItemContainerStyle>
+                </MenuItem>
+                <Separator />
+                <MenuItem Header="_Save" Command="{Binding SaveCommand}" InputGestureText="Ctrl+S" />
+                <MenuItem Header="Save _As..." Command="{Binding SaveAsCommand}" />
+                <Separator />
+                <MenuItem Header="Exit" Click="Exit_OnClick" />
+            </MenuItem>
+            <MenuItem Header="_Windows">
+                <MenuItem Header="Layouts" ItemsSource="{Binding Layouts, UpdateSourceTrigger=PropertyChanged}" />
+                <MenuItem Header="Manage" Command="{Binding ManageLayoutCommand}" />
+                <MenuItem Header="Save" Command="{Binding SaveLayoutCommand}" />
+                <Separator />
+                <MenuItem Header="Views" ItemsSource="{Binding Tools, UpdateSourceTrigger=PropertyChanged}">
+                    <MenuItem.ItemContainerStyle>
+                        <Style TargetType="MenuItem">
+                            <Setter Property="Header" Value="{Binding Title}" />
+                            <Setter Property="IsCheckable" Value="True" />
+                            <Setter Property="IsChecked" Value="{Binding Path=IsVisible, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                        </Style>
+                    </MenuItem.ItemContainerStyle>
+                </MenuItem>
+                <Separator />
+                <MenuItem Header="Reset" Command="{Binding ResetViewLayoutCommand}" />
+                <Separator />
+                <MenuItem Header="Components Library" Command="{Binding OpenUIWindowCommand}" />
+            </MenuItem>
+            <MenuItem Header="_Tools">
+                <MenuItem Header="Run game" InputGestureText="Ctrl+R" Command="{Binding RunCommand}" IsEnabled="{Binding Document, Converter={StaticResource IsNullToBoolConverter}}">
+                    <MenuItem.Icon>
+                        <Image Source="pack://application:,,,/Resources/Icons/Run/Run_16x.png" />
+                    </MenuItem.Icon>
+                </MenuItem>
+                <Separator />
+                <MenuItem Header="Open assets folder" Command="{Binding OpenAssetsFolderCommand}" />
+                <Separator />
+                <MenuItem Header="Open SpriteFactory" Command="{Binding SpriteFactoryCommand}" />
+                <MenuItem Header="Open Tiled" Command="{Binding TiledCommand}" />
+                <Separator />
+                <MenuItem Header="Build" Command="{Binding BuildCommand}" IsEnabled="{Binding Document, Converter={StaticResource IsNullToBoolConverter}}" />
+            </MenuItem>
+            <MenuItem Header="Game Save">
+                <MenuItem Header="Open folder" Command="{Binding SaveFolderCommand}" />
+                <MenuItem Header="Reset" Command="{Binding ResetSaveCommand}" />
+            </MenuItem>
+            <MenuItem Header="Game Settings" InputGestureText="Ctrl+," Command="{Binding OpenGameSettingsCommand}" IsEnabled="{Binding Document, Converter={StaticResource IsNullToBoolConverter}}" />
+        </Menu>
+
+        <ToolBarTray DockPanel.Dock="Top">
+            <ToolBar>
+                <Button Command="{Binding SaveCommand}" ToolTip="Save (Ctrl+S)" Padding="4">
+                    <Image Source="pack://application:,,,/Resources/Icons/Save/Save_16x.png" />
+                </Button>
+                <Button Command="{Binding OpenAssetsFolderCommand}" ToolTip="Open assets folder" Padding="4">
+                    <Image Source="pack://application:,,,/Resources/Icons/FolderOpened/FolderOpened_16x.png" />
+                </Button>
+            </ToolBar>
+            <ToolBar>
+                <ComboBox Style="{StaticResource {x:Type ComboBox}}"
+                          Width="80"
+                          SelectedValue="{Binding SelectedGameMode, UpdateSourceTrigger=PropertyChanged}"
+                          SelectedValuePath="Tag">
+                    <ComboBoxItem Content="Mobile" Tag="0" />
+                    <ComboBoxItem Content="Desktop" Tag="1" />
+                </ComboBox>
+                <Button Command="{Binding RunCommand}" ToolTip="Run (Ctrl+R)" Padding="4"
+                        IsEnabled="{Binding Document, Converter={StaticResource IsNullToBoolConverter}}">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="pack://application:,,,/Resources/Icons/Run/Run_16x.png" />
+                        <TextBlock Text="Run" Margin="4,0,0,0" />
+                    </StackPanel>
+                </Button>
+                <Button Command="{Binding OpenGameSettingsCommand}" ToolTip="Game Settings (Ctrl+,)" Padding="4"
+                        IsEnabled="{Binding Document, Converter={StaticResource IsNullToBoolConverter}}">
+                    <Image Source="pack://application:,,,/Resources/Icons/Settings/Settings_16x.png" />
+                </Button>
+            </ToolBar>
+        </ToolBarTray>
+
+        <Grid>
+            <Grid Visibility="{Binding Document, Converter={StaticResource NullToVisibilityConverter}}">
+                <views:SpartanSurvivorsToolView DataContext="{Binding SpartanSurvivorsTool}" />
+            </Grid>
+            <Grid Visibility="{Binding Document, Converter={StaticResource IsNullToVisibilityConverter}}">
+                <views:PathTrimmingHyperlinkView />
+            </Grid>
+        </Grid>
+    </DockPanel>
+</Window>

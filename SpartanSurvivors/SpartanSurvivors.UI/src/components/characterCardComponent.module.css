@@ -1,0 +1,65 @@
+.characterCard {
+    /* Override button style */
+    font-size: initial;
+	line-height: initial;
+	color: initial;
+	text-shadow: initial;
+	border: initial;
+	max-width: initial;
+	font-family: initial;
+    text-align: initial;
+
+    /* Style */
+    background-color: var(--background-90);
+    padding: var(--space-xl);
+    border-radius: var(--radius-l);
+    border: 2px solid transparent;
+
+    display: grid;
+    align-items: center;
+    grid-template-columns: 60px var(--space-xl) auto;
+    width: 100%;
+    box-sizing: border-box;
+
+    position: relative;
+}
+
+.isActive {
+    background-color: var(--background-90);
+    border: 2px solid var(--primary);
+}
+
+.characterCard:focus {
+    border-color: initial;
+	outline: none;
+	background-color: var(--ui-secondary);
+    border: 2px solid var(--ui-border);
+}
+
+.characterCard:hover {
+    background-color: var(--ui-secondary);
+}
+
+.characterCardImg {
+    width: 3.75rem;
+}
+
+.difficultyTracker {
+    position: absolute;
+    top: var(--space-m);
+    right: var(--space-m);
+    padding: var(--space);
+    
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    background-color: var(--background-90);
+    border-radius: var(--radius);
+}
+
+.difficultyIcon {
+    max-width: 12px;
+    max-height: 12px;
+    object-fit: contain;
+}

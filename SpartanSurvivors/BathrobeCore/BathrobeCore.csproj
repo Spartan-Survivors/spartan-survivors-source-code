@@ -1,0 +1,76 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0</TargetFrameworks>
+    <LangVersion>10.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Configurations>Debug;Release;Debug Dev;Release without mgcb</Configurations>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Dev|AnyCPU'">
+    <DefineConstants>$(DefineConstants);TOOLKIT</DefineConstants>
+    <IsTrimmable>False</IsTrimmable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release without mgcb|AnyCPU'">
+    <DefineConstants>$(DefineConstants);TOOLKIT</DefineConstants>
+    <IsTrimmable>False</IsTrimmable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DefineConstants>$(DefineConstants);ENABLE_ANALYTICS</DefineConstants>
+    <IsTrimmable>False</IsTrimmable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <IsTrimmable>False</IsTrimmable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Entities\**" />
+    <EmbeddedResource Remove="Entities\**" />
+    <None Remove="Entities\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="BitmapFont.cs" />
+    <Compile Remove="BitmapFontExtensions.cs" />
+    <Compile Remove="BitmapFontReader.cs" />
+    <Compile Remove="BitmapFontRegion.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Graphics\Effects\Resources\DefaultEffect.dx11.mgfxo" />
+    <None Remove="Graphics\Effects\Resources\DefaultEffect.fx" />
+    <None Remove="Graphics\Effects\Resources\DefaultEffect.ogl.mgfxo" />
+    <None Remove="Graphics\Effects\Resources\Macros.fxh" />
+    <None Remove="Graphics\Effects\Resources\Structures.fxh" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Graphics\Effects\Resources\DefaultEffect.dx11.mgfxo" />
+    <EmbeddedResource Include="Graphics\Effects\Resources\DefaultEffect.fx" />
+    <EmbeddedResource Include="Graphics\Effects\Resources\DefaultEffect.ogl.mgfxo" />
+    <EmbeddedResource Include="Graphics\Effects\Resources\Macros.fxh" />
+    <EmbeddedResource Include="Graphics\Effects\Resources\Structures.fxh" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1">
+      <PrivateAssets>All</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="nkast.Kni.Platform.WinForms.DX11" Version="4.2.9001" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ECS\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Aether.Physics2D\Physics2D\Aether.Physics2D.KNI.csproj" />
+  </ItemGroup>
+
+</Project>

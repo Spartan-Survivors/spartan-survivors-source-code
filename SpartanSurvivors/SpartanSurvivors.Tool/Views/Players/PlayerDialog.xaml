@@ -1,0 +1,223 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.PlayerDialog"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:colorpicker="clr-namespace:ColorPicker;assembly=ColorPicker"
+             xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="1000">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <Grid Margin="0,0,10,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="20" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0" Orientation="Vertical">
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                            <controls:SpriteViewerMono 
+                                Grid.Column="0"
+                                x:Name="MonoGameContent"
+                                Sprite="{Binding Player.Sprite}"
+                                Anim="walk"
+                                HitBoxes="{Binding HitBoxes}"
+                                Width="100"
+                                Height="100" />
+                        </StackPanel>
+
+                        <controls:LabelTextBox Label="Id" Margin="0,0,0,12" Text="{Binding Player.StringId}" IsReadOnly="True" />
+                        <controls:LabelTextBox Label="Name" Margin="0,0,0,12" Text="{Binding Player.Name}" />
+                        <controls:LabelCheckBox Label="Draft" Margin="0,0,0,12" IsChecked="{Binding Player.Draft}" />
+                        <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding Player.Sprite}" />
+                        <controls:LabelFileSelector Label="Icon" Text="{Binding Player.Icon}" Margin="0,0,0,12" />
+                        <controls:LabelFileSelector Label="Small icon" Text="{Binding Player.SmallIcon}" Margin="0,0,0,12" />
+                        <StackPanel Grid.Column="1" Margin="0,0,0,12">
+                            <TextBlock Text="Description" Margin="0,0,0,12" />
+                            <TextBox
+                             Text="{Binding Player.Description}"
+                             Height="60"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Visible" />
+                        </StackPanel>
+                        <controls:LabelSpriteFactorySelector Label="Hurt blood sprite" Margin="0,0,0,12" Text="{Binding Player.HurtBloodSprite}" />
+                        <controls:LabelFileSelector Label="Weapon sprite" ToolTip="The weapon in the hand of the player" Margin="0,0,0,12" Text="{Binding Player.WeaponSprite}" Extension="png|*.png" />
+                        <controls:LabelFileSelector Label="Weapon cursor" Margin="0,0,0,12" Text="{Binding Player.WeaponCursor}" />
+
+                        <GroupBox Header="Health and Shield" Margin="0,0,0,20">
+                            <StackPanel Margin="12">
+                                <controls:LabelNumberBox Label="Health" Text="{Binding Player.Health}" />
+                                <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,10" />
+                                <controls:LabelNumberBox Label="Shield" Margin="0,0,0,12" Text="{Binding Player.Shield}" />
+                                <controls:LabelNumberBox Label="Shield recharge delay" Margin="0,0,0,12" Text="{Binding Player.ShieldChargeDelay}" Unit="ms" />
+                                <controls:LabelNumberBox Label="Shield recuperation" Margin="0,0,0,12" Text="{Binding Player.ShieldRecuperation}" />
+                                <controls:LabelNumberBox Label="Shield speed" Text="{Binding Player.ShieldRecuperationSpeed}" Unit="ms" />
+                                <Border BorderBrush="{StaticResource TextBox.Static.Border}" BorderThickness="0.5" Margin="0,10" />
+                                <controls:LabelNumberBox Label="Damage Tint duration" Margin="0,0,0,12" Text="{Binding Player.TakeDamageDuration}" Unit="ms" />
+
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Damage Tint color [Shield]" ToolTip="Tint color with shield" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="PlayerDamageTintColorShield" Style="{StaticResource DefaultColorPickerStyle}"
+                                                                     ColorChanged="OnPlayerDamageTintColorShield_ColorPicker_ColorChanged"
+                                                                     ShowAlpha="False"
+                                                                     Width="40" Height="17" />
+                                </Grid>
+
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Damage Tint color [Life]" ToolTip="Tint color" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="PlayerDamageTintColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                                                     ColorChanged="OnPlayerDamageTintColor_ColorPicker_ColorChanged"
+                                                                     ShowAlpha="False"
+                                                                     Width="40" Height="17" />
+                                </Grid>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="2" Orientation="Vertical">
+                        <GroupBox Header="Audio" Margin="0,0,0,20">
+                            <StackPanel Margin="12">
+                                <controls:LabelAudioSelector Label="Player Shield Hurt Sound" Margin="0,0,0,12" Text="{Binding Player.ShieldHurtSound}" />
+                                <controls:LabelAudioSelector Label="Player Hurt Sound" Text="{Binding Player.HurtSound}" />
+                            </StackPanel>
+                        </GroupBox>
+                        
+                        <GroupBox Header="Physical properties" Margin="0,0,0,20">
+                            <StackPanel Margin="12">
+                                <controls:LabelNumberBox Label="Speed" Margin="0,0,0,12" Text="{Binding Player.Speed}" />
+                                <controls:LabelNumberBox Label="Mass" Margin="0,0,0,12" Text="{Binding Player.Mass}" />
+                                <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding Player.HitboxX}" HitboxY="{Binding Player.HitboxY}" HitboxChanged="onHitBox_TextBox_TextChanged" />
+                                <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox Sensor (yellow)" HitboxX="{Binding Player.HitboxSensorX}" HitboxY="{Binding Player.HitboxSensorY}" HitboxChanged="onHitBoxSensor_TextBox_TextChanged" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Gameplay" Margin="0,0,0,20">
+                            <StackPanel Margin="12">
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Default weapon" />
+                                    <ComboBox Grid.Column="1" x:Name="WeaponComboBox" 
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              SelectedValue="{Binding Player.Weapon}"
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding Weapons}">
+                                        <ComboBox.Resources>
+                                            <Style BasedOn="{StaticResource {x:Type ComboBoxItem}}" TargetType="{x:Type ComboBoxItem}">
+                                                <Setter Property="Background" Value="{StaticResource ListBox.Static.Background}"></Setter>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding FirstLevel}" Value="True">
+                                                        <Setter Property="Background" Value="{StaticResource ListView.GridView.Grip.Background}"></Setter>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </ComboBox.Resources>
+                                    </ComboBox>
+                                </Grid>
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Forbidden weapon" />
+                                    <ComboBox Grid.Column="1" x:Name="ForbiddenWeaponComboBox" 
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              SelectedValue="{Binding Player.ForbiddenWeapon}"
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding FirstLevelWeapons}">
+                                    </ComboBox>
+                                </Grid>
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Default perk" />
+                                    <ComboBox Grid.Column="1" x:Name="PerkComboBox" 
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              SelectedValue="{Binding Player.Perk}"
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding Perks}">
+                                        <ComboBox.Resources>
+                                            <Style BasedOn="{StaticResource {x:Type ComboBoxItem}}" TargetType="{x:Type ComboBoxItem}">
+                                                <Setter Property="Background" Value="{StaticResource ListBox.Static.Background}"></Setter>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding FirstLevel}" Value="True">
+                                                        <Setter Property="Background" Value="{StaticResource ListView.GridView.Grip.Background}"></Setter>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </ComboBox.Resources>
+                                    </ComboBox>
+                                </Grid>
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Forbidden perk" />
+                                    <ComboBox Grid.Column="1" x:Name="ForbiddenPerkComboBox" 
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              SelectedValue="{Binding Player.ForbiddenPerk}"
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding FirstLevelPerks}">
+                                    </ComboBox>
+                                </Grid>
+                                <controls:LabelNumberBox Label="Weapons limit" Margin="0,0,0,12" Text="{Binding Player.WeaponLimit}" />
+                                <controls:LabelNumberBox Label="Perks limit" Margin="0,0,0,12" Text="{Binding Player.PerkLimit}" />
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </ScrollViewer>
+
+        <Grid Grid.Row="1" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Ok" Width="64" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Save &amp; Continue" Margin="12,0" Click="OnSaveAndContinue_Button_Click" />
+                <Button Content="Cancel" Width="64" IsCancel="True" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

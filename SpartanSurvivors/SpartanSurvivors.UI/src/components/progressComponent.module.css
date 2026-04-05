@@ -1,0 +1,33 @@
+.progressComponent {
+    width: 100%;
+    height: 1.625rem;
+	background-color: var(--ui-primary);
+	border: 1px solid var(--ui-border);
+	border-radius: var(--radius-xxl);
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    position: relative;
+}
+    .progressComponent::after {
+        box-shadow: inset 0px 0px 0px 2px #010e21;
+        content: '';
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        border-radius: var(--radius-xxl);
+    }
+
+.progressComponentBar {
+    height: 100%;
+    width: 0;
+    background-color: var(--primary-70);
+    border-radius: var(--radius-xxl);
+}
+
+.enableTransition {
+    transition: all 0.5s ease-out;
+}

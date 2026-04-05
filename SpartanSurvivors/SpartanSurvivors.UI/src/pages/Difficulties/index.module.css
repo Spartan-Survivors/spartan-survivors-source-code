@@ -1,0 +1,104 @@
+.difficulties {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #012343 0%, #020E1A 100%);
+}
+
+.difficultyPartial {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) !important;
+    width: 100%;
+    max-width: 56rem;
+}
+
+.list {
+    display: flex;
+    gap: var(--space-xl);
+}
+
+.closeBtn {
+    display: block;
+}
+
+.topBar, .bottomBar {
+    height: 3px;
+    background-color: var(--primary);
+    z-index: 999;
+}
+
+.topBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.bottomBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+@media only screen and (max-width: 600px) {
+    .difficulties {
+        overflow: hidden;
+    }
+
+    .difficultyPartial {
+        position: initial;
+        left: initial;
+        top: initial;
+        transform: initial !important;
+        width: initial;
+        max-width: initial;
+
+        height: 100%;
+        margin: auto;
+        width: fit-content;
+    
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+        box-sizing: border-box;
+        padding-bottom: var(--space-xxl);
+    }
+
+    .listHeader {
+        margin-top: var(--space-xxxl);
+    }
+
+    .list {
+        flex-direction: column;
+        
+        overflow-y: auto;
+        padding-top: var(--space-xl);
+        padding-left: 16px; /* Same width has the scrollbar to the right */
+
+        -webkit-overflow-scrolling: touch;
+        --scrollbar-width: 0px;
+        --mask-height: 25px;
+
+        padding-bottom: calc(var(--mask-height) + 1.4rem);
+
+        --mask-image-content: linear-gradient(
+            to bottom,
+            transparent,
+            black var(--mask-height),
+            black calc(100% - var(--mask-height)),
+            transparent
+        );
+        --mask-size-content: calc(100% - var(--scrollbar-width)) 100%;
+        --mask-image-scrollbar: linear-gradient(black, black);
+        --mask-size-scrollbar: var(--scrollbar-width) 100%;
+
+        mask-image: var(--mask-image-content), var(--mask-image-scrollbar);
+        mask-size: var(--mask-size-content), var(--mask-size-scrollbar);
+
+        mask-position: 0 0, 100% 0;
+
+        mask-repeat: no-repeat, no-repeat;
+    }
+}

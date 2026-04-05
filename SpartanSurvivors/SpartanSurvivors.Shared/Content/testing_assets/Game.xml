@@ -1,0 +1,2458 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Game xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Tool">
+  <DefaultPerks xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <DefaultWeapons xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+    <d2p1:string>pistol_1</d2p1:string>
+    <d2p1:string>884da827-eaee-455b-bf30-fa0072799d64</d2p1:string>
+  </DefaultWeapons>
+  <Enemies xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs">
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>247</d2p1:BloodColorB>
+      <d2p1:BloodColorG>225</d2p1:BloodColorG>
+      <d2p1:BloodColorR>56</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>20</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>10</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Orange</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>60</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>mummy_1</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>232</d2p1:BloodColorB>
+      <d2p1:BloodColorG>234</d2p1:BloodColorG>
+      <d2p1:BloodColorR>70</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>20</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>10</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Orange 2</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>60</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>78f4033c-9b7f-4cc7-aad4-babe092a856b</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>234</d2p1:BloodColorB>
+      <d2p1:BloodColorG>191</d2p1:BloodColorG>
+      <d2p1:BloodColorR>62</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>40</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>10</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Red</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>100</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>03e2ac5d-1f59-4ef9-b416-2114841ba6d6</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>213</d2p1:BloodColorB>
+      <d2p1:BloodColorG>234</d2p1:BloodColorG>
+      <d2p1:BloodColorR>62</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>40</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>10</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Red Var 1</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>100</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>37eb8fad-b36b-47df-819c-723a8d63ad6f</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>244</d2p1:BloodColorB>
+      <d2p1:BloodColorG>255</d2p1:BloodColorG>
+      <d2p1:BloodColorR>71</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>20</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>10</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Orange B2 V1</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>60</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>93649aba-a733-4aeb-ad6d-4e31772f6a22</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>238</d2p1:BloodColorB>
+      <d2p1:BloodColorG>222</d2p1:BloodColorG>
+      <d2p1:BloodColorR>98</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>1000</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3.5</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>40</d2p1:KnockbackResistance>
+      <d2p1:Name>Grunt Black Shielded</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>50</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>8333bc74-ed39-42e1-af76-20c2e9cffe8f</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>238</d2p1:BloodColorB>
+      <d2p1:BloodColorG>222</d2p1:BloodColorG>
+      <d2p1:BloodColorR>98</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>30000</d2p1:Health>
+      <d2p1:HitboxX>5</d2p1:HitboxX>
+      <d2p1:HitboxY>7</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>40</d2p1:KnockbackResistance>
+      <d2p1:Name>Big Grunt Black Shielded</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>30</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>b89a06d8-1bcd-432d-ab28-6a642e7ef688</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>92</d2p1:BloodColorB>
+      <d2p1:BloodColorG>212</d2p1:BloodColorG>
+      <d2p1:BloodColorR>123</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>2</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>7</d2p1:Health>
+      <d2p1:HitboxX>2.5</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>1</d2p1:KnockbackResistance>
+      <d2p1:Name>Flood Pod</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>false</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>0</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>0</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId i:nil="true" />
+      <d2p1:Speed>80</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>27bc90bf-e6eb-4fd0-91dd-2ea5dff351f0</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+    <d2p1:Enemy>
+      <d2p1:BloodColorB>73</d2p1:BloodColorB>
+      <d2p1:BloodColorG>225</d2p1:BloodColorG>
+      <d2p1:BloodColorR>153</d2p1:BloodColorR>
+      <d2p1:BloodSplashSprite>FX/Blood_Splash/blood _splash_anim.sf</d2p1:BloodSplashSprite>
+      <d2p1:Damage>20</d2p1:Damage>
+      <d2p1:DamageCooldownDuration>300</d2p1:DamageCooldownDuration>
+      <d2p1:EnableWeapon>false</d2p1:EnableWeapon>
+      <d2p1:EquippedWeaponsIds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Health>7</d2p1:Health>
+      <d2p1:HitboxX>3</d2p1:HitboxX>
+      <d2p1:HitboxY>5</d2p1:HitboxY>
+      <d2p1:KnockbackResistance>1</d2p1:KnockbackResistance>
+      <d2p1:Name>Flood Carrier</d2p1:Name>
+      <d2p1:Note>A mummy!!</d2p1:Note>
+      <d2p1:Score>0</d2p1:Score>
+      <d2p1:SpawnUnitsOnDeath>true</d2p1:SpawnUnitsOnDeath>
+      <d2p1:SpawnUnitsOnDeathAmount>7</d2p1:SpawnUnitsOnDeathAmount>
+      <d2p1:SpawnUnitsOnDeathAnim>1</d2p1:SpawnUnitsOnDeathAnim>
+      <d2p1:SpawnUnitsOnDeathUnitId>27bc90bf-e6eb-4fd0-91dd-2ea5dff351f0</d2p1:SpawnUnitsOnDeathUnitId>
+      <d2p1:Speed>60</d2p1:Speed>
+      <d2p1:Sprites xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:StringId>b95260eb-00e6-4471-ab71-c64b5fa6013d</d2p1:StringId>
+      <d2p1:XP>1</d2p1:XP>
+      <d2p1:XPSpawnPercentage>50</d2p1:XPSpawnPercentage>
+    </d2p1:Enemy>
+  </Enemies>
+  <Garbage xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+    <d2p1:BigXpAnimTexture i:nil="true" />
+    <d2p1:BloodDecal>FX/Blood_Decal/blood_decal.png</d2p1:BloodDecal>
+    <d2p1:ButtonSound>Audio/UI/click.mp3</d2p1:ButtonSound>
+    <d2p1:DefaultExplosionCraterTexture>FX/00_Placeholders/Explosion_Crater/crater.png</d2p1:DefaultExplosionCraterTexture>
+    <d2p1:DefaultExplosionTexture>FX/00_Placeholders/Explosion_Medium/fx_bombsplosion_big_32.sf</d2p1:DefaultExplosionTexture>
+    <d2p1:DefaultPlayerId>7208f173-0655-41e8-b18f-37fd2d942d68</d2p1:DefaultPlayerId>
+    <d2p1:DropFalloutSound i:nil="true" />
+    <d2p1:DropFalloutSprite i:nil="true" />
+    <d2p1:DropHealthSound i:nil="true" />
+    <d2p1:DropHealthSprite i:nil="true" />
+    <d2p1:DropLevelUpSound i:nil="true" />
+    <d2p1:DropLevelUpSprite i:nil="true" />
+    <d2p1:DropSpawnSound i:nil="true" />
+    <d2p1:DropTeleportSound i:nil="true" />
+    <d2p1:DropTeleportSprite i:nil="true" />
+    <d2p1:EnemyHurtSound>Audio/Testing_Sounds/impact_hit.mp3</d2p1:EnemyHurtSound>
+    <d2p1:GameOverSound>Audio/Props/game_over.mp3</d2p1:GameOverSound>
+    <d2p1:GamepadDeadZone>0</d2p1:GamepadDeadZone>
+    <d2p1:ImpactEffect>FX/impact_hit/impact.sf</d2p1:ImpactEffect>
+    <d2p1:LevelUpSound>Audio/Props/level_up.mp3</d2p1:LevelUpSound>
+    <d2p1:MenuMusic>Audio/Musics/menu.mp3</d2p1:MenuMusic>
+    <d2p1:RankUpSound>Audio/Props/rank_up.mp3</d2p1:RankUpSound>
+    <d2p1:RespawnActivationThreshold>30</d2p1:RespawnActivationThreshold>
+    <d2p1:RespawnMaximum>10</d2p1:RespawnMaximum>
+    <d2p1:RespawnTimer>2</d2p1:RespawnTimer>
+    <d2p1:ScoreColorB>254</d2p1:ScoreColorB>
+    <d2p1:ScoreColorG>254</d2p1:ScoreColorG>
+    <d2p1:ScoreColorR>254</d2p1:ScoreColorR>
+    <d2p1:ScoreDuration>1200</d2p1:ScoreDuration>
+    <d2p1:ScoreScale>0.5</d2p1:ScoreScale>
+    <d2p1:ScoreYOffset>20</d2p1:ScoreYOffset>
+    <d2p1:VictorySound>Audio/Props/victory.mp3</d2p1:VictorySound>
+    <d2p1:XPMaximumOrb>50</d2p1:XPMaximumOrb>
+    <d2p1:XPTimerOrb>5</d2p1:XPTimerOrb>
+    <d2p1:XpAnimTexture>Props/Placeholders/XP_Gem/xp_gem.sf</d2p1:XpAnimTexture>
+    <d2p1:XpInitialStep>5</d2p1:XpInitialStep>
+    <d2p1:XpMultiplicator>2</d2p1:XpMultiplicator>
+    <d2p1:XpSound>Audio/Props/XP_Gem/sound.mp3</d2p1:XpSound>
+    <d2p1:DecalDuration>0</d2p1:DecalDuration>
+    <d2p1:DecalDurationLowRamDevice>0</d2p1:DecalDurationLowRamDevice>
+    <d2p1:EnemySoundLimiterType>0</d2p1:EnemySoundLimiterType>
+    <d2p1:EnemySoundLimiterValue>0</d2p1:EnemySoundLimiterValue>
+    <d2p1:Aiming>0</d2p1:Aiming>
+    <d2p1:GamepadAimingDeadZone>0</d2p1:GamepadAimingDeadZone>
+    <d2p1:WeaponVolume>0</d2p1:WeaponVolume>
+    <d2p1:VirtualWidth>0</d2p1:VirtualWidth>
+    <d2p1:VirtualHeight>0</d2p1:VirtualHeight>
+    <d2p1:VirtualWidthDesktop>0</d2p1:VirtualWidthDesktop>
+    <d2p1:VirtualHeightDesktop>0</d2p1:VirtualHeightDesktop>
+  </Garbage>
+  <Perks xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs">
+    <d2p1:Perk z:Id="i2" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>5</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i3" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>10</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i4" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>15</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i5" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>20</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i6" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>25</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i7" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i8" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i9" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i10" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i11" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i12" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i13" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i14" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i15" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i16" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i17" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i18" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i19" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i20" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i21" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i22" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>2</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i23" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>3</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i24" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>4</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i25" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>5</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i26" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>6</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i27" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i28" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i29" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i30" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i31" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i32" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i33" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i34" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i35" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i36" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i37" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i38" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i39" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i40" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i41" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i42" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i43" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i44" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i45" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i46" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i47" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i48" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i49" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i50" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+    <d2p1:Perk z:Id="i51" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:StringId i:nil="true" />
+      <d2p1:Name i:nil="true" />
+      <d2p1:Description i:nil="true" />
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:Global>false</d2p1:Global>
+      <d2p1:SP>0</d2p1:SP>
+      <d2p1:EvolutionPerkId></d2p1:EvolutionPerkId>
+      <d2p1:PlayerHealthAmountPercentage>0</d2p1:PlayerHealthAmountPercentage>
+      <d2p1:PlayerShieldAmountPercentage>0</d2p1:PlayerShieldAmountPercentage>
+      <d2p1:PlayerShieldRecuperationPercentage>0</d2p1:PlayerShieldRecuperationPercentage>
+      <d2p1:PlayerShieldRecuperationSpeedPercentage>0</d2p1:PlayerShieldRecuperationSpeedPercentage>
+      <d2p1:PlayerSpeedPercentage>0</d2p1:PlayerSpeedPercentage>
+      <d2p1:PlayerMagnetism>0</d2p1:PlayerMagnetism>
+      <d2p1:WeaponDamagePercentage>0</d2p1:WeaponDamagePercentage>
+      <d2p1:WeaponSpeedPercentage>0</d2p1:WeaponSpeedPercentage>
+      <d2p1:WeaponKnockbackPercentage>0</d2p1:WeaponKnockbackPercentage>
+      <d2p1:WeaponNumberOfProjectile>0</d2p1:WeaponNumberOfProjectile>
+      <d2p1:WeaponNumberOfProjectilePerBurst>0</d2p1:WeaponNumberOfProjectilePerBurst>
+      <d2p1:WeaponAoEPercentage>0</d2p1:WeaponAoEPercentage>
+      <d2p1:WeaponCooldownPercentage>0</d2p1:WeaponCooldownPercentage>
+      <d2p1:WaveDamagePercentage>0</d2p1:WaveDamagePercentage>
+      <d2p1:WaveSpeedPercentage>0</d2p1:WaveSpeedPercentage>
+      <d2p1:WaveKnockbackResistancePercentage>0</d2p1:WaveKnockbackResistancePercentage>
+      <d2p1:WaveFrequencySpawnPercentage>0</d2p1:WaveFrequencySpawnPercentage>
+      <d2p1:WaveAmountAverageAndMax>0</d2p1:WaveAmountAverageAndMax>
+      <d2p1:WaveDamageCooldownPercentage>0</d2p1:WaveDamageCooldownPercentage>
+      <d2p1:Upgrade>false</d2p1:Upgrade>
+    </d2p1:Perk>
+  </Perks>
+  <Players xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs">
+    <d2p1:Player>
+      <d2p1:Health>100</d2p1:Health>
+      <d2p1:HitboxSensorX>4</d2p1:HitboxSensorX>
+      <d2p1:HitboxSensorY>4</d2p1:HitboxSensorY>
+      <d2p1:HitboxX>2</d2p1:HitboxX>
+      <d2p1:HitboxY>4</d2p1:HitboxY>
+      <d2p1:HurtBloodSprite i:nil="true" />
+      <d2p1:HurtSound>Audio/Player/hurt.mp3</d2p1:HurtSound>
+      <d2p1:Mass>100</d2p1:Mass>
+      <d2p1:Name>Spartan</d2p1:Name>
+      <d2p1:PerkLimit>3</d2p1:PerkLimit>
+      <d2p1:Shield>150</d2p1:Shield>
+      <d2p1:ShieldHurtSound>Audio/Testing_Sounds/impact_hit.mp3</d2p1:ShieldHurtSound>
+      <d2p1:ShieldRecuperation>5</d2p1:ShieldRecuperation>
+      <d2p1:ShieldRecuperationSpeed>5000</d2p1:ShieldRecuperationSpeed>
+      <d2p1:Speed>19000</d2p1:Speed>
+      <d2p1:Sprite>Characters/Master_Chief/master_chief.sf</d2p1:Sprite>
+      <d2p1:StringId>7208f173-0655-41e8-b18f-37fd2d942d68</d2p1:StringId>
+      <d2p1:TakeDamageColorB>32</d2p1:TakeDamageColorB>
+      <d2p1:TakeDamageColorG>32</d2p1:TakeDamageColorG>
+      <d2p1:TakeDamageColorR>199</d2p1:TakeDamageColorR>
+      <d2p1:TakeDamageColorShieldB>33</d2p1:TakeDamageColorShieldB>
+      <d2p1:TakeDamageColorShieldG>206</d2p1:TakeDamageColorShieldG>
+      <d2p1:TakeDamageColorShieldR>241</d2p1:TakeDamageColorShieldR>
+      <d2p1:TakeDamageDeathDuration>0</d2p1:TakeDamageDeathDuration>
+      <d2p1:TakeDamageDuration>160</d2p1:TakeDamageDuration>
+      <d2p1:Weapon>884da827-eaee-455b-bf30-fa0072799d64</d2p1:Weapon>
+      <d2p1:WeaponLimit>3</d2p1:WeaponLimit>
+      <d2p1:WeaponSprite>weapon_ar_element.png</d2p1:WeaponSprite>
+      <d2p1:ForbiddenWeapon i:nil="true" />
+    </d2p1:Player>
+  </Players>
+  <Rank xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs" z:Id="i52" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+    <d2p1:DivideValue>1</d2p1:DivideValue>
+    <d2p1:Levels>
+      <d2p1:RankLevel>
+        <d2p1:Name>Recrue</d2p1:Name>
+        <d2p1:PerkId i:nil="true" />
+        <d2p1:SP>0</d2p1:SP>
+        <d2p1:Sprite>UI/img/ranks/sergeant.png</d2p1:Sprite>
+        <d2p1:Threshold>10</d2p1:Threshold>
+        <d2p1:WeaponId i:nil="true" />
+      </d2p1:RankLevel>
+      <d2p1:RankLevel>
+        <d2p1:Name>Major</d2p1:Name>
+        <d2p1:PerkId i:nil="true" />
+        <d2p1:SP>10</d2p1:SP>
+        <d2p1:Sprite>UI/img/ranks/sergeant2.png</d2p1:Sprite>
+        <d2p1:Threshold>10</d2p1:Threshold>
+        <d2p1:WeaponId i:nil="true" />
+      </d2p1:RankLevel>
+      <d2p1:RankLevel>
+        <d2p1:Name>Major 2</d2p1:Name>
+        <d2p1:PerkId i:nil="true" />
+        <d2p1:SP>10</d2p1:SP>
+        <d2p1:Sprite>UI/img/ranks/sergeant3.png</d2p1:Sprite>
+        <d2p1:Threshold>10</d2p1:Threshold>
+        <d2p1:WeaponId i:nil="true" />
+      </d2p1:RankLevel>
+      <d2p1:RankLevel>
+        <d2p1:Name>Major 3</d2p1:Name>
+        <d2p1:PerkId i:nil="true" />
+        <d2p1:SP>100</d2p1:SP>
+        <d2p1:Sprite>UI/img/ranks/sergeant4.png</d2p1:Sprite>
+        <d2p1:Threshold>10</d2p1:Threshold>
+        <d2p1:WeaponId i:nil="true" />
+      </d2p1:RankLevel>
+    </d2p1:Levels>
+    <d2p1:CalculationType>0</d2p1:CalculationType>
+  </Rank>
+  <Scenes xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs">
+    <d2p1:Scene z:Id="i53" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Description i:nil="true" />
+      <d2p1:Image>UI/img/levels/level2.png</d2p1:Image>
+      <d2p1:Map>Environments/level0.tmx</d2p1:Map>
+      <d2p1:Music>testing_assets/larper_test_mixage.mp3</d2p1:Music>
+      <d2p1:Name>Weapon :: Test Arena</d2p1:Name>
+      <d2p1:StringId>test62083882-d119-4e1c-9b52-1ce08c8efd94</d2p1:StringId>
+      <d2p1:Waves>
+        <d2p1:Wave z:Id="i54">
+          <d2p1:Curve>0</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>100000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Id="i55">
+              <d2p1:EnemyStringId>b89a06d8-1bcd-432d-ab28-6a642e7ef688</d2p1:EnemyStringId>
+              <d2p1:Name>Big Grunt Black Shielded</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+          </d2p1:Enemies>
+          <d2p1:Frequency>1000</d2p1:Frequency>
+          <d2p1:MaximumEntities>2</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>2</d2p1:MinimumEntities>
+          <d2p1:Name>Boss Wave Test</d2p1:Name>
+          <d2p1:StringId>773185b4-b737-4b3a-97b0-7963f9e1580c</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>0</d2p1:Zone>
+        </d2p1:Wave>
+      </d2p1:Waves>
+      <d2p1:Draft>false</d2p1:Draft>
+    </d2p1:Scene>
+    <d2p1:Scene z:Id="i56" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Description i:nil="true" />
+      <d2p1:Image>UI/img/levels/level1.png</d2p1:Image>
+      <d2p1:Map>Environments/level1.tmx</d2p1:Map>
+      <d2p1:Music>testing_assets/larper_test_mixage.mp3</d2p1:Music>
+      <d2p1:Name>Test</d2p1:Name>
+      <d2p1:StringId>test</d2p1:StringId>
+      <d2p1:Waves>
+        <d2p1:Wave z:Id="i57">
+          <d2p1:Curve>0</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>60000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Id="i58">
+              <d2p1:EnemyStringId>mummy_1</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Orange</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i59">
+              <d2p1:EnemyStringId>78f4033c-9b7f-4cc7-aad4-babe092a856b</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Orange 2</d2p1:Name>
+              <d2p1:Weight>2</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i60">
+              <d2p1:EnemyStringId>93649aba-a733-4aeb-ad6d-4e31772f6a22</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Orange B2 V1</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i61">
+              <d2p1:EnemyStringId>27bc90bf-e6eb-4fd0-91dd-2ea5dff351f0</d2p1:EnemyStringId>
+              <d2p1:Name>Flood Pod</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+          </d2p1:Enemies>
+          <d2p1:Frequency>300</d2p1:Frequency>
+          <d2p1:MaximumEntities>100</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>40</d2p1:MinimumEntities>
+          <d2p1:Name>La 1ére vague</d2p1:Name>
+          <d2p1:StringId>79c7be87-f1d5-476a-ad70-26356eddae76</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>0</d2p1:Zone>
+        </d2p1:Wave>
+        <d2p1:Wave z:Id="i62">
+          <d2p1:Curve>2</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>60000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Id="i63">
+              <d2p1:EnemyStringId>b95260eb-00e6-4471-ab71-c64b5fa6013d</d2p1:EnemyStringId>
+              <d2p1:Name>Flood Carrier</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+          </d2p1:Enemies>
+          <d2p1:Frequency>300</d2p1:Frequency>
+          <d2p1:MaximumEntities>100</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>40</d2p1:MinimumEntities>
+          <d2p1:Name>La seconde vague</d2p1:Name>
+          <d2p1:StringId>39a88955-bc88-49a1-9821-cb6c2c4daae6</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>0</d2p1:Zone>
+        </d2p1:Wave>
+        <d2p1:Wave z:Id="i64">
+          <d2p1:Curve>1</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>60000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Id="i65">
+              <d2p1:EnemyStringId>27bc90bf-e6eb-4fd0-91dd-2ea5dff351f0</d2p1:EnemyStringId>
+              <d2p1:Name>Flood Pod</d2p1:Name>
+              <d2p1:Weight>2</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i66">
+              <d2p1:EnemyStringId>b95260eb-00e6-4471-ab71-c64b5fa6013d</d2p1:EnemyStringId>
+              <d2p1:Name>Flood Carrier</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i67">
+              <d2p1:EnemyStringId>37eb8fad-b36b-47df-819c-723a8d63ad6f</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Red Var 1</d2p1:Name>
+              <d2p1:Weight>1</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i68">
+              <d2p1:EnemyStringId>78f4033c-9b7f-4cc7-aad4-babe092a856b</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Orange 2</d2p1:Name>
+              <d2p1:Weight>2</d2p1:Weight>
+            </d2p1:WaveEnemy>
+            <d2p1:WaveEnemy z:Id="i69">
+              <d2p1:EnemyStringId>93649aba-a733-4aeb-ad6d-4e31772f6a22</d2p1:EnemyStringId>
+              <d2p1:Name>Grunt Orange B2 V1</d2p1:Name>
+              <d2p1:Weight>2</d2p1:Weight>
+            </d2p1:WaveEnemy>
+          </d2p1:Enemies>
+          <d2p1:Frequency>1000</d2p1:Frequency>
+          <d2p1:MaximumEntities>80</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>10</d2p1:MinimumEntities>
+          <d2p1:Name>Wave 2</d2p1:Name>
+          <d2p1:StringId>a898a23c-f4d5-4795-ab83-f70ce5d92549</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>1</d2p1:Zone>
+        </d2p1:Wave>
+        <d2p1:Wave z:Id="i70">
+          <d2p1:Curve>1</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>60000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Ref="i65" />
+            <d2p1:WaveEnemy z:Ref="i66" />
+            <d2p1:WaveEnemy z:Ref="i67" />
+            <d2p1:WaveEnemy z:Ref="i68" />
+            <d2p1:WaveEnemy z:Ref="i69" />
+          </d2p1:Enemies>
+          <d2p1:Frequency>1000</d2p1:Frequency>
+          <d2p1:MaximumEntities>80</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>10</d2p1:MinimumEntities>
+          <d2p1:Name>Wave 2</d2p1:Name>
+          <d2p1:StringId>a898a23c-f4d5-4795-ab83-f70ce5d92549</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>1</d2p1:Zone>
+        </d2p1:Wave>
+        <d2p1:Wave z:Id="i71">
+          <d2p1:Curve>1</d2p1:Curve>
+          <d2p1:DropIds xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <d2p1:DropSpawnPercentage>0</d2p1:DropSpawnPercentage>
+          <d2p1:Duration>60000</d2p1:Duration>
+          <d2p1:EnableDrop>false</d2p1:EnableDrop>
+          <d2p1:Enemies>
+            <d2p1:WaveEnemy z:Ref="i65" />
+            <d2p1:WaveEnemy z:Ref="i66" />
+            <d2p1:WaveEnemy z:Ref="i67" />
+            <d2p1:WaveEnemy z:Ref="i68" />
+            <d2p1:WaveEnemy z:Ref="i69" />
+          </d2p1:Enemies>
+          <d2p1:Frequency>1000</d2p1:Frequency>
+          <d2p1:MaximumEntities>80</d2p1:MaximumEntities>
+          <d2p1:MinimumEntities>10</d2p1:MinimumEntities>
+          <d2p1:Name>Wave 2</d2p1:Name>
+          <d2p1:StringId>a898a23c-f4d5-4795-ab83-f70ce5d92549</d2p1:StringId>
+          <d2p1:Weather>0</d2p1:Weather>
+          <d2p1:Zone>1</d2p1:Zone>
+        </d2p1:Wave>
+      </d2p1:Waves>
+      <d2p1:Draft>false</d2p1:Draft>
+    </d2p1:Scene>
+  </Scenes>
+  <ShopPerks xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <TakeDamage xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs" z:Id="i72" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+    <d2p1:TakeDamageColorB>255</d2p1:TakeDamageColorB>
+    <d2p1:TakeDamageColorG>255</d2p1:TakeDamageColorG>
+    <d2p1:TakeDamageColorR>255</d2p1:TakeDamageColorR>
+    <d2p1:TakeDamageColorShieldB>0</d2p1:TakeDamageColorShieldB>
+    <d2p1:TakeDamageColorShieldG>0</d2p1:TakeDamageColorShieldG>
+    <d2p1:TakeDamageColorShieldR>0</d2p1:TakeDamageColorShieldR>
+    <d2p1:TakeDamageDeathDuration>4000</d2p1:TakeDamageDeathDuration>
+    <d2p1:TakeDamageDuration>160</d2p1:TakeDamageDuration>
+  </TakeDamage>
+  <Weapons xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs">
+    <d2p1:Weapon z:Id="i73" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>100</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>800</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>0</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>FX/00_Placeholders/Medium_Bullet/pump_shell.png</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>false</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>3</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>3</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound>Audio/Testing_Sounds/frag5.mp3</d2p1:ExplosionSound>
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>3</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>100</d2p1:Knockback>
+      <d2p1:Lifespan>3000</d2p1:Lifespan>
+      <d2p1:Name>Shotgun Test</d2p1:Name>
+      <d2p1:NumberOfBurst>1</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>1</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>100</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>3</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>1</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>1000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>true</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>100</d2p1:Speed>
+      <d2p1:Spread>0</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0</d2p1:SpreadRad>
+      <d2p1:Sprite>testing_assets/normal_bullet.png</d2p1:Sprite>
+      <d2p1:StringId>eb93dccf-1c84-4fbf-b7ca-2c584eac298e</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i74" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>100</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>800</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>0</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>FX/00_Placeholders/Medium_Bullet/pump_shell.png</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>false</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>3</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>3</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound>Audio/Testing_Sounds/frag5.mp3</d2p1:ExplosionSound>
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>3</d2p1:HitboxX>
+      <d2p1:HitboxY>7</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>100</d2p1:Knockback>
+      <d2p1:Lifespan>6000</d2p1:Lifespan>
+      <d2p1:Name>Sniper</d2p1:Name>
+      <d2p1:NumberOfBurst>1</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>1</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>30</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>1</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>1</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>4000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>true</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>100</d2p1:Speed>
+      <d2p1:Spread>0</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0</d2p1:SpreadRad>
+      <d2p1:Sprite>testing_assets/normal_bullet.png</d2p1:Sprite>
+      <d2p1:StringId>5ec069e7-cc67-45ad-9e2e-c2a78f0a8e10</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i75" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>20</d2p1:Damage>
+      <d2p1:DamageOnCollision>false</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>0</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>100</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>testing_assets/Grenade.png</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>true</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>8</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>8</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound i:nil="true" />
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>3</d2p1:HitboxX>
+      <d2p1:HitboxY>3</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>30</d2p1:Knockback>
+      <d2p1:Lifespan>1200</d2p1:Lifespan>
+      <d2p1:Name>Grenade :: MP</d2p1:Name>
+      <d2p1:NumberOfBurst>0</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>4</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>10</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>4</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>140</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>-400</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>1</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>0</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>4000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>false</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>50</d2p1:Speed>
+      <d2p1:Spread>36</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>1</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.62831855</d2p1:SpreadRad>
+      <d2p1:Sprite i:nil="true" />
+      <d2p1:StringId>68947bec-d532-469d-8a57-cf4b3b869f2c</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i76" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>20</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>0</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>60</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>FX/00_Placeholders/Medium_Bullet/medium_bullet_test.sf</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>false</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>0</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>0</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound i:nil="true" />
+      <d2p1:ExplosionSprite i:nil="true" />
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>4</d2p1:HitboxX>
+      <d2p1:HitboxY>2</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>50</d2p1:Knockback>
+      <d2p1:Lifespan>3000</d2p1:Lifespan>
+      <d2p1:Name>AR :: CP</d2p1:Name>
+      <d2p1:NumberOfBurst>0</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>10</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>0</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>2</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>0</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>2500</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>false</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>50</d2p1:Speed>
+      <d2p1:Spread>4</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.06981317</d2p1:SpreadRad>
+      <d2p1:Sprite>FX/00_Placeholders/Normal_Bullet/normal_bullet.sf</d2p1:Sprite>
+      <d2p1:StringId>pistol_1</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i77" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>60</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>0</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>1000</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>FX/00_Placeholders/rocket/rocket_projectile_test.sf</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>true</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>6</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>6</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound>Audio/Testing_Sounds/frag5.mp3</d2p1:ExplosionSound>
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>4</d2p1:HitboxX>
+      <d2p1:HitboxY>2</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>100</d2p1:Knockback>
+      <d2p1:Lifespan>6000</d2p1:Lifespan>
+      <d2p1:Name>Rocket Launcher :: HL</d2p1:Name>
+      <d2p1:NumberOfBurst>0</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>1</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>0</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>1</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>0</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>6000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>false</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+        <d4p1:string>Audio/Testing_Sounds/rocket1.mp3</d4p1:string>
+      </d2p1:Sounds>
+      <d2p1:Speed>40</d2p1:Speed>
+      <d2p1:Spread>4</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.06981317</d2p1:SpreadRad>
+      <d2p1:Sprite>FX/00_Placeholders/Normal_Bullet/normal_bullet.sf</d2p1:Sprite>
+      <d2p1:StringId>884da827-eaee-455b-bf30-fa0072799d64</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i78" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>20</d2p1:Damage>
+      <d2p1:DamageOnCollision>false</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>0</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>60</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>testing_assets/Mine.png</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>true</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>10</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>10</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound i:nil="true" />
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>true</d2p1:FirstLevel>
+      <d2p1:HitboxX>4</d2p1:HitboxX>
+      <d2p1:HitboxY>4</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>50</d2p1:Knockback>
+      <d2p1:Lifespan>4000</d2p1:Lifespan>
+      <d2p1:Name>Mine :: MP</d2p1:Name>
+      <d2p1:NumberOfBurst>0</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>1</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>1000</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>1</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>0</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>4000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>false</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>0</d2p1:Speed>
+      <d2p1:Spread>4</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.06981317</d2p1:SpreadRad>
+      <d2p1:Sprite>FX/00_Placeholders/Normal_Bullet/normal_bullet.sf</d2p1:Sprite>
+      <d2p1:StringId>0b153cf2-d699-465e-883f-fc8c76fa3877</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i79" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>1</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>0</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>10</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>FX/00_Placeholders/FlameParticles/FlameParticle.sf</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>false</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>0</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>0</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound i:nil="true" />
+      <d2p1:ExplosionSprite i:nil="true" />
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:HitboxX>5</d2p1:HitboxX>
+      <d2p1:HitboxY>5</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>4</d2p1:Knockback>
+      <d2p1:Lifespan>300</d2p1:Lifespan>
+      <d2p1:Name>FlameThrower LVL 1</d2p1:Name>
+      <d2p1:NumberOfBurst>0</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>300</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>10</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>3</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>0</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>14000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>false</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <d2p1:Speed>70</d2p1:Speed>
+      <d2p1:Spread>10</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.17453294</d2p1:SpreadRad>
+      <d2p1:Sprite>FX/00_Placeholders/FlameParticles/FlameParticle.sf</d2p1:Sprite>
+      <d2p1:StringId>4d8e8571-44cc-4c82-ae20-3b7294059d29</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+    <d2p1:Weapon z:Id="i80" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+      <d2p1:Damage>10</d2p1:Damage>
+      <d2p1:DamageOnCollision>true</d2p1:DamageOnCollision>
+      <d2p1:DelayBetweenBurst>800</d2p1:DelayBetweenBurst>
+      <d2p1:DelayBetweenProjectiles>0</d2p1:DelayBetweenProjectiles>
+      <d2p1:Description i:nil="true" />
+      <d2p1:EffectSprite>testing_assets/normal_bullet.png</d2p1:EffectSprite>
+      <d2p1:EvolutionWeaponId></d2p1:EvolutionWeaponId>
+      <d2p1:Explosion>true</d2p1:Explosion>
+      <d2p1:ExplosionHitboxX>3</d2p1:ExplosionHitboxX>
+      <d2p1:ExplosionHitboxY>3</d2p1:ExplosionHitboxY>
+      <d2p1:ExplosionSound>Audio/Testing_Sounds/frag5.mp3</d2p1:ExplosionSound>
+      <d2p1:ExplosionSprite>FX/00_Placeholders/rocket/explosion_small.sf</d2p1:ExplosionSprite>
+      <d2p1:FirstLevel>false</d2p1:FirstLevel>
+      <d2p1:HitboxX>2</d2p1:HitboxX>
+      <d2p1:HitboxY>2</d2p1:HitboxY>
+      <d2p1:IndependentSpriteLifespan>false</d2p1:IndependentSpriteLifespan>
+      <d2p1:IsHitSpriteDisable>false</d2p1:IsHitSpriteDisable>
+      <d2p1:IsOnTopOfEverything>false</d2p1:IsOnTopOfEverything>
+      <d2p1:Knockback>100</d2p1:Knockback>
+      <d2p1:Lifespan>6000</d2p1:Lifespan>
+      <d2p1:Name>Explosive Shotgun Test</d2p1:Name>
+      <d2p1:NumberOfBurst>1</d2p1:NumberOfBurst>
+      <d2p1:NumberOfProjectile>10</d2p1:NumberOfProjectile>
+      <d2p1:OffsetX>0</d2p1:OffsetX>
+      <d2p1:OffsetY>0</d2p1:OffsetY>
+      <d2p1:OrientedFromEntityDirection>false</d2p1:OrientedFromEntityDirection>
+      <d2p1:Pierce>0</d2p1:Pierce>
+      <d2p1:ProjectileBehaviorType>3</d2p1:ProjectileBehaviorType>
+      <d2p1:ProjectileCurveAngleX>0</d2p1:ProjectileCurveAngleX>
+      <d2p1:ProjectileCurveAngleY>0</d2p1:ProjectileCurveAngleY>
+      <d2p1:ProjectileTrajectoryType>0</d2p1:ProjectileTrajectoryType>
+      <d2p1:ProjectileType>1</d2p1:ProjectileType>
+      <d2p1:ReloadDelay>1000</d2p1:ReloadDelay>
+      <d2p1:SoundOncePerBurst>true</d2p1:SoundOncePerBurst>
+      <d2p1:Sounds xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+        <d4p1:string>testing_assets/shotgun_1.mp3</d4p1:string>
+      </d2p1:Sounds>
+      <d2p1:Speed>100</d2p1:Speed>
+      <d2p1:Spread>20</d2p1:Spread>
+      <d2p1:SpreadBehavior2>false</d2p1:SpreadBehavior2>
+      <d2p1:SpreadDistribution>0</d2p1:SpreadDistribution>
+      <d2p1:SpreadDistributionPosition>0</d2p1:SpreadDistributionPosition>
+      <d2p1:SpreadRad>0.34906587</d2p1:SpreadRad>
+      <d2p1:Sprite>testing_assets/normal_bullet.png</d2p1:Sprite>
+      <d2p1:StringId>c858ed4b-f5f8-4481-84eb-92d6ebe925b2</d2p1:StringId>
+      <d2p1:Type>0</d2p1:Type>
+      <d2p1:AreaFollowEntityPosition>false</d2p1:AreaFollowEntityPosition>
+      <d2p1:AreaContinuousDamage>false</d2p1:AreaContinuousDamage>
+    </d2p1:Weapon>
+  </Weapons>
+  <XPOrb xmlns:d2p1="http://schemas.datacontract.org/2004/07/SpartanSurvivors.Structs" z:Id="i81" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/">
+    <d2p1:HitboxX>1</d2p1:HitboxX>
+    <d2p1:HitboxY>1</d2p1:HitboxY>
+  </XPOrb>
+</Game>

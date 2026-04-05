@@ -1,0 +1,546 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.GameSettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:colorpicker="clr-namespace:ColorPicker;assembly=ColorPicker"
+             xmlns:controls="clr-namespace:SpartanSurvivors.Tool.Controls"
+             xmlns:conv="clr-namespace:SpartanSurvivors.Tool.Converters"
+             d:DataContext="{d:DesignInstance Type=local:SpartanSurvivorsToolViewModel}"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <UserControl.Resources>
+        <conv:IntToVisibilityConverter x:Key="IntToVisibilityConverterToZero" CompareTo="0" />
+        <conv:IntToVisibilityConverter x:Key="IntToVisibilityConverterToOne" CompareTo="1" />
+        <Style x:Key="NoHoverListBoxItemStyle" TargetType="ListBoxItem">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="Transparent" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <TabControl Grid.Row="0" TabStripPlacement="Left" HorizontalContentAlignment="Left" Style="{StaticResource TabControlMenu}">
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Gameplay">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="General">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Virtual Screen" />
+                                    <Grid Grid.Column="1">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBox Grid.Column="0" Text="{Binding ProjectContext.Garbage.VirtualWidth}" />
+                                        <TextBlock Grid.Column="1" Text="x" Margin="4,0" />
+                                        <TextBox Grid.Column="2" Text="{Binding ProjectContext.Garbage.VirtualHeight}" />
+                                    </Grid>
+                                </Grid>
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Virtual Screen (Desktop)" />
+                                    <Grid Grid.Column="1">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBox Grid.Column="0" Text="{Binding ProjectContext.Garbage.VirtualWidthDesktop}" />
+                                        <TextBlock Grid.Column="1" Text="x" Margin="4,0" />
+                                        <TextBox Grid.Column="2" Text="{Binding ProjectContext.Garbage.VirtualHeightDesktop}" />
+                                    </Grid>
+                                </Grid>
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Player" />
+                                    <ComboBox Grid.Column="1" x:Name="PlayerComboBox"
+                                              ItemsSource="{Binding ProjectContext.Players}"
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              IsSynchronizedWithCurrentItem="True"
+                                              SelectedValue="{Binding ProjectContext.Garbage.DefaultPlayerId}" />
+                                </Grid>
+                                <controls:LabelNumberBox Label="Gamepad Dead Zone" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.GamepadDeadZone}" />
+                                <controls:LabelNumberBox Label="Aiming Dead Zone" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.GamepadAimingDeadZone}" />
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Melee weapon" />
+                                    <ComboBox Grid.Column="1" x:Name="WeaponMelee" 
+                                              IsTextSearchEnabled="True" IsTextSearchCaseSensitive="False" IsEditable="True"
+                                              DisplayMemberPath="Name"
+                                              SelectedValuePath="StringId"
+                                              SelectedValue="{Binding ProjectContext.Garbage.MeleeWeapon}"
+                                              controls:ComboBoxItemsSourceDecorator.ItemsSource="{Binding ProjectContext.WeaponsFilteredFirstLevel}">
+                                    </ComboBox>
+                                </Grid>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Damage taken [Entities]" Margin="0,20,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Tint" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="DamageTintColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                                                     ColorChanged="OnDamageTintColor_ColorPicker_ColorChanged"
+                                                                     ShowAlpha="False"
+                                                                     Height="17" />
+                                </Grid>
+                                <controls:LabelNumberBox Label="Tint duration" Margin="0,0,0,12" Text="{Binding ProjectContext.TakeDamage.TakeDamageDuration}" Unit="ms" />
+                                <controls:LabelNumberBox Label="Tint duration at death" Text="{Binding ProjectContext.TakeDamage.TakeDamageDeathDuration}" Unit="ms" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Scoring" Margin="0,20,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Color" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="ScoreColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                                                     ColorChanged="OnScoreColor_ColorPicker_ColorChanged"
+                                                                     ShowAlpha="False"
+                                                                     Height="17" />
+                                </Grid>
+                                <controls:LabelNumberBox Label="Duration" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.ScoreDuration}" />
+                                <controls:LabelNumberBox Label="Offset [Y]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.ScoreYOffset}" />
+                                <controls:LabelNumberBox Label="Scale" Text="{Binding ProjectContext.Garbage.ScoreScale}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Decals" Margin="0,20,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelNumberBox Label="Duration" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DecalDuration}" Unit="ms" />
+                                <controls:LabelNumberBox Label="Duration [Low Device]" Text="{Binding ProjectContext.Garbage.DecalDurationLowRamDevice}" Unit="ms" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Despawn [Entities]" Margin="0,20,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelNumberBox Label="Maximum" ToolTip="The maximum of enemies the system can respawn per wave (can be less if no candidate are available)" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.RespawnMaximum}" />
+                                <controls:LabelNumberBox Label="Activation threshold" ToolTip="The minimum number of enemies needed to execute a wave of respawn" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.RespawnActivationThreshold}" />
+                                <controls:LabelNumberBox Label="Activation timer" ToolTip="The time between a wave of respawn" Text="{Binding ProjectContext.Garbage.RespawnTimer}" Unit="ms" />
+                            </StackPanel>
+                        </GroupBox>
+
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Sound Design">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Audio mix">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSlider Margin="0,0,0,12" Label="Music [Menu]" Minimum="0" Maximum="1" TickFrequency="0.1" Value="{Binding ProjectContext.Garbage.MixerMusicMenu}" />
+                                <controls:LabelSlider Margin="0,0,0,12" Label="Music [Scene]" Minimum="0" Maximum="1" TickFrequency="0.1" Value="{Binding ProjectContext.Garbage.MixerMusicScene}" />
+                                <controls:LabelSlider Margin="0,0,0,12" Label="User Interface SFX" Minimum="0" Maximum="1" TickFrequency="0.1" Value="{Binding ProjectContext.Garbage.MixerUI}" />
+                                <controls:LabelSlider Margin="0,0,0,12" Label="Weapon [Main]" Minimum="0" Maximum="1" TickFrequency="0.1" Value="{Binding ProjectContext.Garbage.MixerWeaponMain}" />
+                                <controls:LabelSlider Label="Weapon [Additional]" Minimum="0" Maximum="1" TickFrequency="0.1" Value="{Binding ProjectContext.Garbage.MixerWeaponAdditional}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Sound Limiter" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <GroupBox Header="Hurt &amp; Death [Enemy]">
+                                    <StackPanel Orientation="Vertical" Margin="12">
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Type" />
+                                            <ComboBox Grid.Column="1" SelectedValue="{Binding ProjectContext.Garbage.EnemySoundLimiterType}" SelectedValuePath="Tag">
+                                                <ComboBoxItem Content="Number of sound instance" Tag="0" />
+                                                <ComboBoxItem Content="Timer between sound" Tag="1" />
+                                            </ComboBox>
+                                        </Grid>
+                                        <controls:LabelNumberBox Visibility="{Binding ProjectContext.Garbage.EnemySoundLimiterType, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource IntToVisibilityConverterToZero}}"
+                                                                 Label="Instance" Text="{Binding ProjectContext.Garbage.EnemySoundLimiterValue}" />
+                                        <controls:LabelNumberBox Visibility="{Binding ProjectContext.Garbage.EnemySoundLimiterType, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource IntToVisibilityConverterToOne}}"
+                                                                 Label="Timer" Text="{Binding ProjectContext.Garbage.EnemySoundLimiterValue}" Unit="ms" />
+                                    </StackPanel>
+                                </GroupBox>
+
+                                <GroupBox Header="Hurt [Player]" Margin="0,12,0,0">
+                                    <StackPanel Orientation="Vertical" Margin="12">
+                                        <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0" Text="Type" />
+                                            <ComboBox Grid.Column="1" SelectedValue="{Binding ProjectContext.Garbage.PlayerSoundLimiterType}" SelectedValuePath="Tag">
+                                                <ComboBoxItem Content="Number of sound instance" Tag="0" />
+                                                <ComboBoxItem Content="Timer between sound" Tag="1" />
+                                            </ComboBox>
+                                        </Grid>
+                                        <controls:LabelNumberBox Visibility="{Binding ProjectContext.Garbage.PlayerSoundLimiterType, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource IntToVisibilityConverterToZero}}"
+                                                                 Label="Instance" Text="{Binding ProjectContext.Garbage.PlayerSoundLimiterValue}" />
+                                        <controls:LabelNumberBox Visibility="{Binding ProjectContext.Garbage.PlayerSoundLimiterType, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource IntToVisibilityConverterToOne}}"
+                                                                 Label="Timer" Text="{Binding ProjectContext.Garbage.PlayerSoundLimiterValue}" Unit="ms" />
+                                    </StackPanel>
+                                </GroupBox>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Gameplay SFX" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelAudioSelector Label="XP Pick Up" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.XpSound}" />
+                                <controls:LabelAudioSelector Label="Enemy Hit" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.EnemyHurtSound}" />
+                                <controls:LabelAudioSelector Label="Enemy Death" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.EnemyDeathSound}" />
+                                <controls:LabelAudioSelector Label="Player eliminated" Text="{Binding ProjectContext.Garbage.PlayerEliminatedSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="User Interface SFX" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelAudioSelector Label="Menu Music" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.MenuMusic}" />
+                                <controls:LabelAudioSelector Label="Button" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.ButtonSound}" />
+                                <controls:LabelAudioSelector Label="Level Up [In-Game]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.LevelUpSound}" />
+                                <controls:LabelAudioSelector Label="Rank Up [Career]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.RankUpSound}" />
+                                <controls:LabelAudioSelector Label="Victory" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.VictorySound}" />
+                                <controls:LabelAudioSelector Label="Game Over" Text="{Binding ProjectContext.Garbage.GameOverSound}" />
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="XP &amp; Progression">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Career Progression">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <Grid VerticalAlignment="Center" Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Method" />
+                                    <ComboBox Grid.Column="1"
+                                              SelectedValue="{Binding ProjectContext.Rank.CalculationType}"
+                                              SelectedValuePath="Tag">
+                                        <ComboBoxItem Content="By kills" Tag="0" />
+                                        <ComboBoxItem Content="By score" Tag="1" />
+                                    </ComboBox>
+                                </Grid>
+                                <controls:LabelNumberBox Label="Divider" Text="{Binding ProjectContext.Rank.DivideValue}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Level Up" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelNumberBox Label="Initial XP Threshold" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.XpInitialStep}" />
+                                <controls:LabelNumberBox Label="Multiplicator" Text="{Binding ProjectContext.Garbage.XpMultiplicator}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="XP Orbs" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <GroupBox Header="Standard Orbs">
+                                    <StackPanel Orientation="Vertical" Margin="12">
+                                        <Button HorizontalAlignment="Right" Margin="0,0,0,12" Content="+ ADD" FontWeight="Bold" Click="OnAddXPOrbRange_Click_Button" />
+
+                                        <controls:LabelHitboxInput  Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding ProjectContext.XPOrb.HitboxX}" HitboxY="{Binding ProjectContext.XPOrb.HitboxY}" />
+                                        <controls:LabelSpriteFactorySelector Label="Sprite [Default]" Text="{Binding ProjectContext.Garbage.XpAnimTexture}" />
+
+                                        <StackPanel x:Name="XPRangeInputList" Orientation="Vertical"></StackPanel>
+                                    </StackPanel>
+                                </GroupBox>
+
+                                <GroupBox Header="Merged Orb" Margin="0,12,0,0">
+                                    <StackPanel Orientation="Vertical" Margin="12">
+                                        <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding ProjectContext.XPOrb.MergedHitboxX}" HitboxY="{Binding ProjectContext.XPOrb.MergedHitboxY}" />
+                                        <controls:LabelSpriteFactorySelector Label="Sprite" Text="{Binding ProjectContext.Garbage.BigXpAnimTexture}" />
+                                    </StackPanel>
+                                </GroupBox>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Orbs Merging" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelNumberBox Label="Maximum Orbs" ToolTip="Maximum orb the system can merge at once" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.XPMaximumOrb}" />
+                                <controls:LabelNumberBox Label="Timer" ToolTip="The timer between activation of a merge" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.XPTimerOrb}" Unit="ms" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Orbs limiter" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelNumberBox Label="Maximum XP orbs" ToolTip="The maximum number of XP orbs that can be present on the ground. 0 corresponds to infinite." Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.MaximumXP}" />
+                                <controls:LabelNumberBox Label="Forcing XP orbs to merge" ToolTip="The XP orb level at which orbs are forcibly grouped together (including the visible area of the screen). 0 corresponds to never." Text="{Binding ProjectContext.Garbage.ForceXPMergeLimit}" />
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Graphic Assets">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Gameplay">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Impact" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.ImpactEffect}" />
+                                <controls:LabelSpriteFactorySelector Label="Explosion [Default]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DefaultExplosionTexture}" />
+                                <controls:LabelFileSelector Label="Explosion Crater [Default]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DefaultExplosionCraterTexture}" Extension="png|*.png" />
+                                <controls:LabelSpriteFactorySelector Label="Blood Splash [Default]" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.BloodSplash}" />
+                                <controls:LabelFileSelector Label="Blood Decal" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.BloodDecal}" Extension="png|*.png" />
+                                <controls:LabelSpriteFactorySelector Label="Player eliminated" Text="{Binding ProjectContext.Garbage.PlayerEliminatedSprite}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Navigation" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelFileSelector Label="Cursor" Text="{Binding ProjectContext.Garbage.CustomCursor}" />
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Weapons Management">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Available by default">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <ListBox ItemsSource="{Binding WeaponsManagement}" 
+                                         ItemContainerStyle="{StaticResource NoHoverListBoxItemStyle}"
+                                         ScrollViewer.HorizontalScrollBarVisibility="Disabled" 
+                                         Background="Transparent" BorderThickness="0">
+                                    <ListBox.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <WrapPanel Orientation="Horizontal" ItemWidth="400" ItemHeight="35" />
+                                        </ItemsPanelTemplate>
+                                    </ListBox.ItemsPanel>
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate>
+                                            <CheckBox Content="{Binding Weapon.Name}" IsChecked="{Binding IsSelected, Mode=TwoWay}"/>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Perks Management">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Available by default">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <ListBox ItemsSource="{Binding PerksManagement}" 
+                                         ItemContainerStyle="{StaticResource NoHoverListBoxItemStyle}"
+                                         ScrollViewer.HorizontalScrollBarVisibility="Disabled" 
+                                         Background="Transparent" BorderThickness="0">
+                                    <ListBox.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <WrapPanel Orientation="Horizontal" ItemWidth="400" ItemHeight="35" />
+                                        </ItemsPanelTemplate>
+                                    </ListBox.ItemsPanel>
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate>
+                                            <CheckBox Content="{Binding Perk.Name}" IsChecked="{Binding IsSelected, Mode=TwoWay}"/>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Upgrades Management">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="Available">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <ListBox ItemsSource="{Binding UpgradesManagement}" 
+                                         ItemContainerStyle="{StaticResource NoHoverListBoxItemStyle}"
+                                         ScrollViewer.HorizontalScrollBarVisibility="Disabled" 
+                                         Background="Transparent" BorderThickness="0">
+                                    <ListBox.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <WrapPanel Orientation="Horizontal" ItemWidth="400" ItemHeight="35" />
+                                        </ItemsPanelTemplate>
+                                    </ListBox.ItemsPanel>
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate>
+                                            <CheckBox Content="{Binding Perk.Name}" IsChecked="{Binding IsSelected, Mode=TwoWay}"/>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <TabItem Style="{StaticResource TabItemMenu}" Header="Drops Management">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Orientation="Vertical" Margin="20">
+                        <GroupBox Header="General">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelHitboxInput Margin="0,0,0,12" Label="Hitbox" HitboxX="{Binding ProjectContext.Garbage.DropHitboxX}" HitboxY="{Binding ProjectContext.Garbage.DropHitboxY}" />
+                                <controls:LabelAudioSelector Label="Spawn SFX" Text="{Binding ProjectContext.Garbage.DropSpawnSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Health Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropHealthSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Text="{Binding ProjectContext.Garbage.DropHealthSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Level Up Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropLevelUpSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Text="{Binding ProjectContext.Garbage.DropLevelUpSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Fallout Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropFalloutSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Text="{Binding ProjectContext.Garbage.DropFalloutSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Teleport Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropTeleportSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Text="{Binding ProjectContext.Garbage.DropTeleportSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Magnet Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropMagnetSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Text="{Binding ProjectContext.Garbage.DropMagnetSound}" />
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Damage Boost Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropDamageSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropDamageSound}" />
+                                <controls:LabelSlider Label="Damage boosting" Margin="0,0,0,12" Minimum="0" Maximum="100" TickFrequency="1" Value="{Binding ProjectContext.Garbage.DropDamageValue}" Unit="%" />
+                                <controls:LabelNumberBox Label="Duration" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropDamageDuration}" Unit="ms" />
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Filter" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="DropDamageColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                         ColorChanged="OnDropDamageColor_ColorPicker_ColorChanged"
+                                         ShowAlpha="True"
+                                         Height="17" />
+                                </Grid>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Speed Boost Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropSpeedSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropSpeedSound}" />
+                                <controls:LabelSlider Label="Speed boosting" Margin="0,0,0,12" Minimum="0" Maximum="100" TickFrequency="1" Value="{Binding ProjectContext.Garbage.DropSpeedValue}" Unit="%" />
+                                <controls:LabelNumberBox Label="Duration" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropSpeedDuration}" Unit="ms" />
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Filter" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="DropSpeedColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                         ColorChanged="OnDropSpeedColor_ColorPicker_ColorChanged"
+                                         ShowAlpha="True"
+                                         Height="17" />
+                                </Grid>
+                            </StackPanel>
+                        </GroupBox>
+
+                        <GroupBox Header="Overshield Drop" Margin="0,12,0,0">
+                            <StackPanel Orientation="Vertical" Margin="12">
+                                <controls:LabelSpriteFactorySelector Label="Sprite" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropOvershieldSprite}" />
+                                <controls:LabelAudioSelector Label="SFX" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropOvershieldSound}" />
+                                <controls:LabelNumberBox Label="Overshield value" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropOvershieldValue}" />
+                                <controls:LabelNumberBox Label="Decay value" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropOvershieldDecay}" />
+                                <controls:LabelNumberBox Label="Decay timer" Margin="0,0,0,12" Text="{Binding ProjectContext.Garbage.DropOvershieldTimer}" Unit="ms" />
+                                <Grid VerticalAlignment="Center">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Grid.Column="0" Text="Filter" />
+                                    <colorpicker:PortableColorPicker Grid.Column="1" x:Name="DropOvershieldColor" Style="{StaticResource DefaultColorPickerStyle}"
+                                         ColorChanged="OnDropOvershieldColor_ColorPicker_ColorChanged"
+                                         ShowAlpha="False"
+                                         Height="17" />
+                                </Grid>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
+
+        <Grid Grid.Row="1" Margin="0,10,20,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top"
+                HorizontalAlignment="Right" Margin="0,0,0,20">
+                <Button Content="Ok" Width="64" IsDefault="True" Click="OnOk_Button_Click" />
+                <Button Content="Save" Width="64" Margin="12,0" Click="OnSaveAndContinue_Button_Click" />
+                <Button Content="Cancel" Width="64" Click="IsCancel" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

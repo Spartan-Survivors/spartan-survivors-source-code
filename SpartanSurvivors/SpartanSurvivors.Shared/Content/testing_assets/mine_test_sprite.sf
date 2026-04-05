@@ -1,0 +1,1 @@
+{"textureAtlas":{"texture":"testing_assets\\mine_test_sprite.png","regionWidth":30,"regionHeight":30},"cycles":{"anim":{"frames":[0,1],"isLooping":true,"frameDuration":0.16}}}

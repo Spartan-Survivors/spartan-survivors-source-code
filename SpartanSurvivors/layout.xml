@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LayoutRoot>
+  <RootPanel Orientation="Horizontal">
+    <LayoutAnchorablePaneGroup Orientation="Vertical">
+      <LayoutAnchorablePane>
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Scenes" IsSelected="True" ContentId="scenesWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Enemies" ContentId="enemiesWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Characters" ContentId="playersWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Weapons" ContentId="weaponsWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Perks" ContentId="perksWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Rank" ContentId="rankWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="General" ContentId="generalWindow" />
+        <LayoutAnchorable AutoHideMinWidth="100" AutoHideMinHeight="100" Title="Log Output" ContentId="logOuputWindow" />
+      </LayoutAnchorablePane>
+    </LayoutAnchorablePaneGroup>
+  </RootPanel>
+  <TopSide />
+  <RightSide />
+  <LeftSide />
+  <BottomSide />
+  <FloatingWindows />
+  <Hidden />
+</LayoutRoot>

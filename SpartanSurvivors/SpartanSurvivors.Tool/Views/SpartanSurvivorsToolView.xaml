@@ -1,0 +1,58 @@
+﻿<UserControl x:Class="SpartanSurvivors.Tool.Views.SpartanSurvivorsToolView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SpartanSurvivors.Tool.Views"
+             xmlns:utl="clr-namespace:SpartanSurvivors.Tool.Utilities"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800"
+             d:DataContext="{d:DesignInstance local:SpartanSurvivorsToolViewModel, IsDesignTimeCreatable=False}">
+    <Grid>
+        <DockingManager x:Name="dockManager">
+            <DockingManager.Theme>
+                <Vs2013DarkTheme/>
+            </DockingManager.Theme>
+            <LayoutRoot>
+                <LayoutPanel Orientation="Horizontal">
+                    <LayoutAnchorablePaneGroup Orientation="Vertical">
+                        <LayoutAnchorablePane x:Name="layoutAnchorablePane">
+                            <LayoutAnchorable x:Name="ScenesWindow" ContentId="scenesWindow" Title="Scenes" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:ScenesView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="EnemiesWindow" ContentId="enemiesWindow" Title="Enemies" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:EnemiesView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="PlayersWindow" ContentId="playersWindow" Title="Characters" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:PlayersView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="WeaponsWindow" ContentId="weaponsWindow" Title="Weapons" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:WeaponsView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="PerksWindow" ContentId="perksWindow" Title="Perks" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:PerksView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="RankWindow" ContentId="rankWindow" Title="Rank" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:RankView />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="LogOuputWindow" ContentId="logOuputWindow" Title="Log Output" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:LogOutput />
+                            </LayoutAnchorable>
+                            <LayoutAnchorable x:Name="DifficultiesWindow" ContentId="difficultiesWindow" Title="Difficulties" 
+                                              CanClose="False" CanHide="True" CanFloat="True" CanMove="True">
+                                <local:DifficultiesView />
+                            </LayoutAnchorable>
+                        </LayoutAnchorablePane>
+                    </LayoutAnchorablePaneGroup>
+                </LayoutPanel>
+            </LayoutRoot>
+        </DockingManager>
+    </Grid>
+</UserControl>
